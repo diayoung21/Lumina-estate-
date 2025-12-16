@@ -1,7 +1,14 @@
 import { GoogleGenAI, Type } from "@google/genai";
 import { SearchFilters } from '../types';
 
-const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
+const getAiClient = () => {
+  const apiKey = process.env.API_KEY || process.env.GEMINI_API_KEY;
+  if (!apiKey) {
+    console.warn("Gemini API Key is missing. AI features will be disabled.");
+    return null;
+  }
+  return new GoogleGenAI({ apiKey });
+};
 
 const SYSTEM_INSTRUCTION = `
 You are a high-end real estate concierge named "Lumina AI". 
@@ -22,6 +29,14 @@ Also provide a short "reasoning" string explaining why you chose these filters o
 
 export const getSmartFilters = async (userPrompt: string): Promise<{ filters: Partial<SearchFilters>, reasoning: string }> => {
   try {
+    const ai = getAiClient();
+    if (!ai) {
+       return {
+        filters: { query: userPrompt, listingType: 'all' },
+        reasoning: "I'm currently running in offline mode because my API key is missing. I've done a basic search for you!"
+      };
+    }
+
     const response = await ai.models.generateContent({
       model: "gemini-2.5-flash",
       contents: userPrompt,
