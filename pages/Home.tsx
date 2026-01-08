@@ -1,23 +1,22 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Search, ArrowRight, Shield, Globe, Star } from 'lucide-react';
-import { PROPERTIES } from '../constants';
+import { useProperties } from '../context/PropertyContext';
 import PropertyCard from '../components/PropertyCard';
 
 const Home: React.FC = () => {
   const navigate = useNavigate();
   const [searchTerm, setSearchTerm] = React.useState('');
+  const { properties } = useProperties();
 
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();
     if (searchTerm) {
-      // Pass search term via state or url params. For simplicity, we just nav.
-      // In a real app we'd use context or URL query params more robustly.
       navigate('/explore');
     }
   };
 
-  const featuredProperties = PROPERTIES.slice(0, 3);
+  const featuredProperties = properties.slice(0, 3);
 
   return (
     <div className="min-h-screen">
@@ -25,9 +24,9 @@ const Home: React.FC = () => {
       <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
         {/* Background Image with Overlay */}
         <div className="absolute inset-0 z-0">
-          <img
-            src="/images/hero-luxury.png"
-            alt="Luxury Home"
+          <img 
+            src="https://images.unsplash.com/photo-1600596542815-60c37c663d1e?ixlib=rb-4.0.3&auto=format&fit=crop&w=2940&q=80" 
+            alt="Luxury Home" 
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-slate-900/40 backdrop-blur-[2px]"></div>
@@ -46,15 +45,15 @@ const Home: React.FC = () => {
           <form onSubmit={handleSearch} className="max-w-2xl mx-auto bg-white p-2 rounded-2xl shadow-2xl flex flex-col md:flex-row gap-2">
             <div className="flex-1 flex items-center px-4 h-14 bg-slate-50 rounded-xl border border-transparent focus-within:border-primary-500 focus-within:bg-white transition-all">
               <Search className="h-5 w-5 text-slate-400 mr-3" />
-              <input
-                type="text"
-                placeholder="City, Neighborhood, or Address"
+              <input 
+                type="text" 
+                placeholder="City, Neighborhood, or Address" 
                 className="w-full bg-transparent border-none outline-none text-slate-900 placeholder-slate-400"
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
               />
             </div>
-            <button
+            <button 
               type="submit"
               className="h-14 px-8 bg-primary-600 hover:bg-primary-700 text-white font-medium rounded-xl transition-all flex items-center justify-center gap-2 text-lg shadow-lg hover:shadow-primary-600/25"
             >
@@ -72,7 +71,7 @@ const Home: React.FC = () => {
               <h2 className="text-3xl font-serif font-bold text-slate-900 mb-2">Featured Residences</h2>
               <p className="text-slate-500">Handpicked properties just for you</p>
             </div>
-            <button
+            <button 
               onClick={() => navigate('/explore')}
               className="group flex items-center text-primary-600 font-medium hover:text-primary-700 transition-colors"
             >
@@ -80,7 +79,7 @@ const Home: React.FC = () => {
               <ArrowRight className="ml-2 h-4 w-4 transform group-hover:translate-x-1 transition-transform" />
             </button>
           </div>
-
+          
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {featuredProperties.map(prop => (
               <PropertyCard key={prop.id} property={prop} />

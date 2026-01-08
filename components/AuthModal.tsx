@@ -129,7 +129,7 @@ export const AuthModal: React.FC = () => {
                     value={formData.email}
                     onChange={e => setFormData({...formData, email: e.target.value})}
                     className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:ring-2 focus:ring-primary-500 focus:bg-white transition-all outline-none"
-                    placeholder={isAdminMode ? "admin@lumina.com" : "you@example.com"}
+                    placeholder={isAdminMode ? "" : "you@example.com"}
                 />
                 </div>
             </div>
