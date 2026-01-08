@@ -1,362 +1,189 @@
 import React, { useEffect, useState } from 'react';
-import { useParams, Link } from 'react-router-dom';
-import { PROPERTIES } from '../constants';
-import { MapPin, Bed, Bath, Expand, Check, Phone, Mail, ChevronLeft, Star, X, Send, Loader2, MessageCircle } from 'lucide-react';
+import { useParams, Link, useNavigate } from 'react-router-dom';
+import { useProperties } from '../context/PropertyContext';
+import { MapPin, Bed, Bath, Expand, Check, ChevronLeft, Star, X, ZoomIn, ZoomOut, ChevronRight, Maximize2, Trash2, Edit3, ShieldAlert, MessageCircle, Mail } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 
 const PropertyDetails: React.FC = () => {
   const { id } = useParams<{ id: string }>();
-  const property = PROPERTIES.find(p => p.id === id);
+  const navigate = useNavigate();
+  const { getProperty, removeProperty } = useProperties();
+  const property = id ? getProperty(id) : undefined;
   const { isAuthenticated, openModal, user } = useAuth();
 
-  const [isContactOpen, setIsContactOpen] = useState(false);
-  const [contactForm, setContactForm] = useState({
-    name: '',
-    email: '',
-    message: ''
-  });
-  const [submitStatus, setSubmitStatus] = useState<'idle' | 'submitting' | 'success'>('idle');
+  const [isLightboxOpen, setIsLightboxOpen] = useState(false);
+  const [activeImageIndex, setActiveImageIndex] = useState(0);
+  const [isZoomed, setIsZoomed] = useState(false);
 
-  // Hardcoded WhatsApp number for all agent contacts
-  const WHATSAPP_NUMBER = '2349074138310';
+  const SIGNAL_LINK = 'https://signal.me/#eu/0ecK4QVK483K-L7C1dooKdZXjEZGitrxAhmWuTVY_1DsHJAuN-ZHxo22U2f7LFT6';
+  const allImages = property ? [property.imageUrl, ...(property.images || [])] : [];
 
-  // Initialize message and update recently viewed
+  const isAdmin = user?.role === 'admin';
+
   useEffect(() => {
     if (property) {
-      // Set default message
-      setContactForm(prev => ({
-        ...prev,
-        message: `Hi, I'm interested in ${property.title} located at ${property.address}. Is it still available?`
-      }));
-
-      // Pre-fill user details if logged in
-      if (user) {
-         setContactForm(prev => ({
-            ...prev,
-            name: user.name,
-            email: user.email
-         }));
-      }
-
       try {
         const stored = localStorage.getItem('lumina_recently_viewed');
         let recent: string[] = stored ? JSON.parse(stored) : [];
-        
-        // Remove current if exists (to avoid duplicates and move to top)
         recent = recent.filter(pid => pid !== property.id);
-        
-        // Add to beginning
         recent.unshift(property.id);
-        
-        // Limit to 5 items
         recent = recent.slice(0, 5);
-        
         localStorage.setItem('lumina_recently_viewed', JSON.stringify(recent));
       } catch (e) {
         console.error('Failed to save recent view', e);
       }
     }
-  }, [property, user]);
+  }, [property]);
 
-  const handleWhatsAppClick = () => {
-    if (!isAuthenticated) {
-      openModal();
-      return;
-    }
-    
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (!isLightboxOpen) return;
+      if (e.key === 'Escape') setIsLightboxOpen(false);
+      if (e.key === 'ArrowRight') handleNextImage();
+      if (e.key === 'ArrowLeft') handlePrevImage();
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [isLightboxOpen, activeImageIndex, allImages.length]);
+
+  const handleNextImage = () => {
+    setIsZoomed(false);
+    setActiveImageIndex((prev) => (prev + 1) % allImages.length);
+  };
+
+  const handlePrevImage = () => {
+    setIsZoomed(false);
+    setActiveImageIndex((prev) => (prev - 1 + allImages.length) % allImages.length);
+  };
+
+  const openLightbox = (index: number) => {
+    setActiveImageIndex(index);
+    setIsLightboxOpen(true);
+    setIsZoomed(false);
+  };
+
+  const handleSignalClick = () => {
+    if (!isAuthenticated) { openModal(); return; }
     if (!property) return;
-    const message = `Hi, I'm interested in ${property.title} located at ${property.address}.`;
-    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
-    window.open(url, '_blank');
+    window.open(SIGNAL_LINK, '_blank');
   };
 
-  const handleOpenContactForm = () => {
-    if (!isAuthenticated) {
-      openModal();
-      return;
+  const handleDeleteProperty = () => {
+    if (!property) return;
+    if (window.confirm(`Are you sure you want to PERMANENTLY delete "${property.title}"? This action cannot be undone.`)) {
+      removeProperty(property.id);
+      navigate('/explore');
     }
-    setIsContactOpen(true);
-  };
-
-  const handleContactSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    setSubmitStatus('submitting');
-    
-    // Construct WhatsApp message with form details
-    const text = `*New Inquiry from Lumina Estates*\n\n*Property:* ${property?.title}\n*Address:* ${property?.address}\n\n*Client Details:*\n*Name:* ${contactForm.name}\n*Email:* ${contactForm.email}\n*Message:* ${contactForm.message}`;
-    
-    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
-    
-    // Open WhatsApp immediately
-    window.open(url, '_blank');
-
-    // Show success state in UI
-    setSubmitStatus('success');
-    
-    // Reset and close after showing success
-    setTimeout(() => {
-      setIsContactOpen(false);
-      setSubmitStatus('idle');
-      if (property) {
-          setContactForm({
-              name: user?.name || '',
-              email: user?.email || '',
-              message: `Hi, I'm interested in ${property.title} located at ${property.address}. Is it still available?`
-          });
-      }
-    }, 2500);
   };
 
   if (!property) {
     return (
       <div className="min-h-screen flex flex-col items-center justify-center bg-slate-50">
         <h2 className="text-2xl font-bold text-slate-900 mb-4">Property Not Found</h2>
-        <Link to="/explore" className="text-primary-600 hover:text-primary-700 font-medium flex items-center gap-2">
-          <ChevronLeft className="h-4 w-4" /> Back to Listings
-        </Link>
+        <Link to="/explore" className="text-primary-600 hover:text-primary-700 font-medium flex items-center gap-2"><ChevronLeft className="h-4 w-4" /> Back to Listings</Link>
       </div>
     );
   }
 
   const formatPrice = (price: number) => {
-    return new Intl.NumberFormat('en-US', {
-      style: 'currency',
-      currency: 'USD',
-      maximumFractionDigits: 0,
-    }).format(price);
+    return new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(price);
   };
 
   return (
     <div className="min-h-screen bg-slate-50 pb-20">
-      {/* Image Gallery Header */}
-      <div className="h-[50vh] md:h-[60vh] relative bg-slate-900 group">
-        <img 
-          src={property.imageUrl} 
-          alt={property.title} 
-          className="w-full h-full object-cover opacity-90"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent"></div>
-        <div className="absolute top-6 left-6 z-10">
-           <Link to="/explore" className="inline-flex items-center gap-2 px-4 py-2 bg-white/20 backdrop-blur-md hover:bg-white hover:text-slate-900 text-white rounded-lg transition-all text-sm font-medium">
-             <ChevronLeft className="h-4 w-4" />
-             Back
-           </Link>
+      {/* Admin Action Bar */}
+      {isAdmin && (
+        <div className="bg-slate-900 text-white py-3 px-4 flex items-center justify-between sticky top-16 z-[45] shadow-lg border-b border-slate-700">
+           <div className="flex items-center gap-2">
+              <div className="p-1.5 bg-primary-600 rounded">
+                <ShieldAlert className="h-4 w-4 text-white" />
+              </div>
+              <span className="text-xs font-bold uppercase tracking-widest text-slate-300">Admin Controls</span>
+           </div>
+           <div className="flex items-center gap-3">
+              <Link 
+                to="/admin" 
+                state={{ editProperty: property }}
+                className="flex items-center gap-2 px-3 py-1.5 bg-white/10 hover:bg-white/20 rounded-md transition-all text-xs font-bold"
+              >
+                <Edit3 className="h-3.5 w-3.5" /> Edit Listing
+              </Link>
+              <button 
+                onClick={handleDeleteProperty}
+                className="flex items-center gap-2 px-3 py-1.5 bg-red-600/20 hover:bg-red-600 text-red-500 hover:text-white rounded-md transition-all text-xs font-bold border border-red-600/30"
+              >
+                <Trash2 className="h-3.5 w-3.5" /> Delete Permanently
+              </button>
+           </div>
         </div>
-        <div className="absolute bottom-0 left-0 right-0 p-6 md:p-12">
+      )}
+
+      <div className="h-[50vh] md:h-[60vh] relative bg-slate-900 group overflow-hidden">
+        <img src={property.imageUrl} alt={property.title} className="w-full h-full object-cover opacity-90 transition-transform duration-700 group-hover:scale-105" />
+        <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent"></div>
+        <div className="absolute top-6 left-6 z-10 flex gap-2">
+           <Link to="/explore" className="inline-flex items-center gap-2 px-4 py-2 bg-white/20 backdrop-blur-md hover:bg-white hover:text-slate-900 text-white rounded-lg transition-all text-sm font-medium"><ChevronLeft className="h-4 w-4" /> Back</Link>
+        </div>
+        <button onClick={() => openLightbox(0)} className="absolute top-6 right-6 z-10 p-3 bg-white/10 backdrop-blur-md hover:bg-white hover:text-slate-900 text-white rounded-full transition-all shadow-xl" title="Inspect Images"><Maximize2 className="h-5 w-5" /></button>
+        <div className="absolute bottom-0 left-0 right-0 p-6 md:p-12 pointer-events-none">
           <div className="max-w-7xl mx-auto">
              <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
                 <div className="text-white">
                   <div className="flex items-center gap-2 mb-2">
                      <span className="px-3 py-1 bg-primary-600 rounded-full text-xs font-bold uppercase tracking-wider">{property.listingType === 'buy' ? 'For Sale' : 'For Rent'}</span>
-                     <span className="px-3 py-1 bg-white/20 backdrop-blur-sm rounded-full text-xs font-bold uppercase tracking-wider flex items-center gap-1">
-                        <Star className="h-3 w-3 fill-yellow-400 text-yellow-400" /> {property.rating}
-                     </span>
+                     <span className="px-3 py-1 bg-white/20 backdrop-blur-sm rounded-full text-xs font-bold uppercase tracking-wider flex items-center gap-1"><Star className="h-3 w-3 fill-yellow-400 text-yellow-400" /> {property.rating}</span>
                   </div>
-                  <h1 className="text-3xl md:text-5xl font-serif font-bold mb-2">{property.title}</h1>
-                  <div className="flex items-center text-slate-300 text-lg">
-                    <MapPin className="h-5 w-5 mr-2" />
-                    {property.address}
-                  </div>
+                  <h1 className="text-3xl md:text-5xl font-serif font-bold mb-2 pointer-events-auto">{property.title}</h1>
+                  <div className="flex items-center text-slate-300 text-lg"><MapPin className="h-5 w-5 mr-2" /> {property.address}</div>
                 </div>
-                <div className="text-white md:text-right">
-                  <p className="text-3xl md:text-5xl font-bold">{formatPrice(property.price)}<span className="text-lg md:text-2xl font-normal opacity-80">{property.listingType === 'rent' && '/mo'}</span></p>
-                </div>
+                <div className="text-white md:text-right pointer-events-auto"><p className="text-3xl md:text-5xl font-bold">{formatPrice(property.price)}<span className="text-lg md:text-2xl font-normal opacity-80">{property.listingType === 'rent' && '/mo'}</span></p></div>
              </div>
           </div>
         </div>
       </div>
-
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-          
-          {/* Main Content */}
           <div className="lg:col-span-2 space-y-8">
-            
-            {/* Quick Stats */}
             <div className="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 flex justify-between">
-               <div className="text-center flex-1 border-r border-slate-100 last:border-0">
-                  <div className="flex items-center justify-center gap-2 text-slate-400 mb-1">
-                     <Bed className="h-5 w-5" /> Beds
-                  </div>
-                  <span className="text-2xl font-bold text-slate-900">{property.bedrooms}</span>
-               </div>
-               <div className="text-center flex-1 border-r border-slate-100 last:border-0">
-                  <div className="flex items-center justify-center gap-2 text-slate-400 mb-1">
-                     <Bath className="h-5 w-5" /> Baths
-                  </div>
-                  <span className="text-2xl font-bold text-slate-900">{property.bathrooms}</span>
-               </div>
-               <div className="text-center flex-1 border-r border-slate-100 last:border-0">
-                  <div className="flex items-center justify-center gap-2 text-slate-400 mb-1">
-                     <Expand className="h-5 w-5" /> Sqft
-                  </div>
-                  <span className="text-2xl font-bold text-slate-900">{property.sqft}</span>
-               </div>
+               <div className="text-center flex-1 border-r border-slate-100 last:border-0"><div className="flex items-center justify-center gap-2 text-slate-400 mb-1"><Bed className="h-5 w-5" /> Beds</div><span className="text-2xl font-bold text-slate-900">{property.bedrooms}</span></div>
+               <div className="text-center flex-1 border-r border-slate-100 last:border-0"><div className="flex items-center justify-center gap-2 text-slate-400 mb-1"><Bath className="h-5 w-5" /> Baths</div><span className="text-2xl font-bold text-slate-900">{property.bathrooms}</span></div>
+               <div className="text-center flex-1 border-r border-slate-100 last:border-0"><div className="flex items-center justify-center gap-2 text-slate-400 mb-1"><Expand className="h-5 w-5" /> Sqft</div><span className="text-2xl font-bold text-slate-900">{property.sqft}</span></div>
             </div>
-
-            {/* Description */}
-            <div className="bg-white rounded-2xl p-8 shadow-sm border border-slate-100">
-               <h2 className="text-xl font-bold text-slate-900 mb-4 font-serif">About this home</h2>
-               <p className="text-slate-600 leading-relaxed text-lg">
-                 {property.description}
-               </p>
-            </div>
-
-            {/* Amenities */}
-            <div className="bg-white rounded-2xl p-8 shadow-sm border border-slate-100">
-              <h2 className="text-xl font-bold text-slate-900 mb-6 font-serif">Amenities</h2>
-              <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
-                {property.amenities.map((amenity, idx) => (
-                  <div key={idx} className="flex items-center gap-3 text-slate-600">
-                    <div className="h-8 w-8 rounded-full bg-primary-50 flex items-center justify-center text-primary-600">
-                      <Check className="h-4 w-4" />
-                    </div>
-                    <span>{amenity}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            {/* Gallery Grid (Small) */}
+            <div className="bg-white rounded-2xl p-8 shadow-sm border border-slate-100"><h2 className="text-xl font-bold text-slate-900 mb-4 font-serif">About this home</h2><p className="text-slate-600 leading-relaxed text-lg">{property.description}</p></div>
+            <div className="bg-white rounded-2xl p-8 shadow-sm border border-slate-100"><h2 className="text-xl font-bold text-slate-900 mb-6 font-serif">Amenities</h2><div className="grid grid-cols-2 md:grid-cols-3 gap-4">{property.amenities.map((amenity, idx) => (<div key={idx} className="flex items-center gap-3 text-slate-600"><div className="h-8 w-8 rounded-full bg-primary-50 flex items-center justify-center text-primary-600"><Check className="h-4 w-4" /></div><span>{amenity}</span></div>))}</div></div>
              <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
-                {property.images.map((img, idx) => (
-                  <img key={idx} src={img} alt={`Gallery ${idx}`} className="rounded-xl h-48 w-full object-cover hover:opacity-90 transition-opacity cursor-pointer" />
-                ))}
+                {property.images?.map((img, idx) => (<div key={idx} className="relative rounded-xl overflow-hidden h-48 group cursor-pointer" onClick={() => openLightbox(idx + 1)}><img src={img} alt="" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" /><div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center"><Maximize2 className="text-white h-6 w-6" /></div></div>))}
              </div>
           </div>
-
-          {/* Sidebar Agent */}
           <div className="lg:col-span-1 space-y-6">
             <div className="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 sticky top-24">
               <h3 className="text-lg font-bold text-slate-900 mb-6 font-serif">Contact Agent</h3>
-              
               <div className="flex items-center gap-4 mb-6">
-                <img 
-                  src={property.agent.image} 
-                  alt={property.agent.name} 
-                  className="w-16 h-16 rounded-full object-cover border-2 border-slate-100"
-                />
-                <div>
-                  <h4 className="font-bold text-slate-900">{property.agent.name}</h4>
-                  <p className="text-sm text-slate-500">Senior Real Estate Agent</p>
-                </div>
+                <img src={property.agent.image} alt="" className="w-16 h-16 rounded-full object-cover border-2 border-slate-100" />
+                <div><h4 className="font-bold text-slate-900">{property.agent.name}</h4><p className="text-sm text-slate-500">Senior Real Estate Agent</p></div>
               </div>
-
               <div className="space-y-3 mb-6">
-                 {/* WhatsApp Button */}
-                 <button 
-                    onClick={handleWhatsAppClick}
-                    className="w-full bg-[#25D366] hover:bg-[#128C7E] text-white font-medium py-3 rounded-xl transition-all flex items-center justify-center gap-2"
-                 >
-                    <MessageCircle className="h-5 w-5" /> Chat on WhatsApp
-                 </button>
-                 
-                 <button 
-                    onClick={handleOpenContactForm}
-                    className="w-full bg-white border border-slate-200 hover:bg-slate-50 text-slate-900 font-medium py-3 rounded-xl transition-all flex items-center justify-center gap-2"
-                 >
-                    <Mail className="h-4 w-4" /> Send Message
-                 </button>
-              </div>
-
-              <div className="text-xs text-slate-400 text-center">
-                Response time: typically within 1 hour
+                 <button onClick={handleSignalClick} className="w-full bg-[#2c6bed] hover:bg-[#2051b3] text-white font-medium py-3 rounded-xl transition-all flex items-center justify-center gap-2 shadow-sm shadow-blue-200"><MessageCircle className="h-5 w-5" /> Chat on Signal</button>
+                 <button onClick={handleSignalClick} className="w-full bg-white border border-slate-200 hover:bg-slate-50 text-slate-900 font-medium py-3 rounded-xl transition-all flex items-center justify-center gap-2"><Mail className="h-4 w-4" /> Send Message</button>
               </div>
             </div>
           </div>
-
         </div>
       </div>
-
-      {/* Contact Form Modal */}
-      {isContactOpen && (
-        <div className="fixed inset-0 z-[80] flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm animate-in fade-in duration-200">
-            <div className="bg-white rounded-2xl shadow-2xl w-full max-w-md overflow-hidden relative animate-in zoom-in-95 duration-200">
-                {/* Header */}
-                <div className="flex items-center justify-between p-4 border-b border-slate-100 bg-slate-50">
-                    <h3 className="font-serif font-bold text-slate-900">Contact Agent</h3>
-                    <button 
-                      onClick={() => !submitStatus.includes('submitting') && setIsContactOpen(false)} 
-                      className="text-slate-400 hover:text-slate-600 transition-colors"
-                    >
-                        <X className="h-5 w-5" />
-                    </button>
-                </div>
-                
-                {submitStatus === 'success' ? (
-                    <div className="p-10 text-center animate-in fade-in zoom-in duration-300">
-                        <div className="w-20 h-20 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
-                            <Check className="h-10 w-10" />
-                        </div>
-                        <h4 className="text-2xl font-serif font-bold text-slate-900 mb-3">Redirecting...</h4>
-                        <p className="text-slate-500 mb-2">
-                           Opening WhatsApp to send your message.
-                        </p>
-                    </div>
-                ) : (
-                    <form onSubmit={handleContactSubmit} className="p-6 space-y-4">
-                        <div className="flex items-center gap-3 mb-4 p-3 bg-slate-50 rounded-lg border border-slate-100">
-                             <img src={property.agent.image} className="w-12 h-12 rounded-full object-cover" alt="Agent" />
-                             <div>
-                                <p className="text-sm font-bold text-slate-900">{property.agent.name}</p>
-                                <p className="text-xs text-slate-500 line-clamp-1">Inquiry for {property.title}</p>
-                             </div>
-                        </div>
-                        
-                        <div>
-                            <label className="block text-sm font-semibold text-slate-700 mb-1.5">Your Name</label>
-                            <input 
-                                required
-                                type="text" 
-                                value={contactForm.name}
-                                onChange={e => setContactForm({...contactForm, name: e.target.value})}
-                                className="w-full px-4 py-2.5 border border-slate-200 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition-all"
-                                placeholder="Enter your full name"
-                            />
-                        </div>
-                        <div>
-                            <label className="block text-sm font-semibold text-slate-700 mb-1.5">Email Address</label>
-                            <input 
-                                required
-                                type="email" 
-                                value={contactForm.email}
-                                onChange={e => setContactForm({...contactForm, email: e.target.value})}
-                                className="w-full px-4 py-2.5 border border-slate-200 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition-all"
-                                placeholder="you@example.com"
-                            />
-                        </div>
-                        <div>
-                            <label className="block text-sm font-semibold text-slate-700 mb-1.5">Message</label>
-                            <textarea 
-                                required
-                                rows={4}
-                                value={contactForm.message}
-                                onChange={e => setContactForm({...contactForm, message: e.target.value})}
-                                className="w-full px-4 py-2.5 border border-slate-200 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition-all resize-none text-slate-600"
-                                placeholder="I am interested in this property..."
-                            ></textarea>
-                        </div>
-                        
-                        <div className="pt-2">
-                          <button 
-                              type="submit" 
-                              disabled={submitStatus === 'submitting'}
-                              className="w-full bg-[#25D366] hover:bg-[#128C7E] text-white font-bold py-3.5 rounded-xl transition-all flex items-center justify-center gap-2 disabled:opacity-70 disabled:cursor-not-allowed shadow-lg hover:shadow-green-600/30"
-                          >
-                              {submitStatus === 'submitting' ? (
-                                  <>
-                                      <Loader2 className="h-5 w-5 animate-spin" /> Opening WhatsApp...
-                                  </>
-                              ) : (
-                                  <>
-                                      <MessageCircle className="h-5 w-5" /> Continue to WhatsApp
-                                  </>
-                              )}
-                          </button>
-                        </div>
-                    </form>
-                )}
-            </div>
+      {isLightboxOpen && (
+        <div className="fixed inset-0 z-[200] bg-slate-950 flex flex-col items-center justify-center animate-in fade-in duration-300">
+           <div className="absolute top-0 inset-x-0 h-20 px-6 flex items-center justify-between z-10 bg-gradient-to-b from-black/60 to-transparent">
+              <div className="text-white/80 font-medium tracking-wide">{activeImageIndex + 1} / {allImages.length}</div>
+              <div className="flex items-center gap-4">
+                 <button onClick={() => setIsZoomed(!isZoomed)} className="p-3 text-white/70 hover:text-white bg-white/5 hover:bg-white/10 rounded-full transition-all">{isZoomed ? <ZoomOut className="h-5 w-5" /> : <ZoomIn className="h-5 w-5" />}</button>
+                 <button onClick={() => setIsLightboxOpen(false)} className="p-3 text-white/70 hover:text-white bg-white/5 hover:bg-white/10 rounded-full transition-all"><X className="h-6 w-6" /></button>
+              </div>
+           </div>
+           <div className={`w-full h-full flex items-center justify-center p-4 transition-all duration-300 ${isZoomed ? 'cursor-zoom-out' : 'cursor-zoom-in'}`} onClick={() => !isZoomed ? setIsZoomed(true) : setIsZoomed(false)}>
+              <img src={allImages[activeImageIndex]} alt="" className={`max-w-full max-h-full transition-all duration-500 ease-out select-none shadow-2xl rounded-sm ${isZoomed ? 'scale-[2.0] object-contain overflow-auto' : 'scale-100 object-contain'}`} style={{ transformOrigin: 'center' }} onClick={(e) => e.stopPropagation()} />
+           </div>
+           <button onClick={(e) => { e.stopPropagation(); handlePrevImage(); }} className="absolute left-4 top-1/2 -translate-y-1/2 p-4 text-white/40 hover:text-white bg-white/5 hover:bg-white/10 rounded-full transition-all group z-20"><ChevronLeft className="h-8 w-8 transition-transform group-hover:-translate-x-1" /></button>
+           <button onClick={(e) => { e.stopPropagation(); handleNextImage(); }} className="absolute right-4 top-1/2 -translate-y-1/2 p-4 text-white/40 hover:text-white bg-white/5 hover:bg-white/10 rounded-full transition-all group z-20"><ChevronRight className="h-8 w-8 transition-transform group-hover:translate-x-1" /></button>
         </div>
       )}
     </div>

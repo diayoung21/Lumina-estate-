@@ -49,8 +49,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const login = async (email: string, password: string) => {
     return new Promise<void>((resolve, reject) => {
         setTimeout(() => {
-            // ADMIN LOGIN CHECK
-            if (email === 'admin@lumina.com' && password === 'admin123') {
+            // UPDATED ADMIN LOGIN CHECK
+            if (email === 'dia@lumina.com' && password === 'Roy2alty1') {
               const adminUser: User = { name: 'System Administrator', email, role: 'admin' };
               setUser(adminUser);
               localStorage.setItem('lumina_user', JSON.stringify(adminUser));

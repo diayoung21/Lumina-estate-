@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Property } from '../types';
-import { MapPin, Bed, Bath, Expand, Heart } from 'lucide-react';
+import { MapPin, Bed, Bath, Expand, Heart, Star } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 
@@ -54,7 +54,6 @@ const PropertyCard: React.FC<PropertyCardProps> = ({ property }) => {
       localStorage.setItem('lumina_saved_properties', JSON.stringify(savedIds));
       setIsLiked(!isLiked);
       
-      // Dispatch storage event to notify other components if needed
       window.dispatchEvent(new Event('storage'));
     } catch (e) {
       console.error('Error updating saved properties', e);
@@ -70,68 +69,87 @@ const PropertyCard: React.FC<PropertyCardProps> = ({ property }) => {
   };
 
   return (
-    <Link to={`/property/${property.id}`} className="group block bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 relative">
+    <Link to={`/property/${property.id}`} className="group block bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-slate-100 relative translate-y-0 hover:-translate-y-2">
       <div className="relative aspect-[4/3] overflow-hidden bg-slate-100">
+        {/* Shimmer Effect */}
+        {!imageLoaded && (
+          <div className="absolute inset-0 z-10 bg-slate-200 overflow-hidden">
+            <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent -translate-x-full animate-[shimmer_1.5s_infinite]"></div>
+          </div>
+        )}
+        
         <img
           src={property.imageUrl}
           alt={property.title}
           loading="lazy"
           onLoad={() => setImageLoaded(true)}
-          className={`w-full h-full object-cover transform group-hover:scale-105 transition-all duration-700 ease-in-out ${
-            imageLoaded ? 'opacity-100 blur-0' : 'opacity-0 blur-sm'
-          }`}
+          className={`w-full h-full object-cover transform transition-all duration-700 group-hover:scale-110 ${imageLoaded ? 'opacity-100 scale-100' : 'opacity-0 scale-105'}`}
         />
-        <div className="absolute top-3 left-3 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider text-slate-800 shadow-sm z-10">
-          {property.listingType === 'buy' ? 'For Sale' : 'For Rent'}
-        </div>
         
+        <div className="absolute top-4 left-4 z-20 flex gap-2">
+          <span className="px-3 py-1 bg-white/90 backdrop-blur-md rounded-full text-[10px] font-bold uppercase tracking-wider text-slate-900 shadow-sm">
+            {property.listingType === 'buy' ? 'For Sale' : 'For Rent'}
+          </span>
+        </div>
+
         <button 
           onClick={toggleLike}
-          className={`absolute top-3 right-3 p-2 rounded-full backdrop-blur-md transition-all duration-200 shadow-sm z-10 ${
-            isLiked 
-              ? 'bg-white text-red-500 scale-110' 
-              : 'bg-white/20 text-white hover:bg-white hover:text-red-500'
-          }`}
-          aria-label={isLiked ? "Remove from saved" : "Save property"}
+          className="absolute top-4 right-4 z-20 p-2.5 bg-white/90 backdrop-blur-md rounded-full shadow-md hover:bg-white transition-all transform active:scale-90"
         >
-          <Heart className={`h-4 w-4 ${isLiked ? 'fill-current' : ''}`} />
+          <Heart className={`h-4 w-4 transition-colors ${isLiked ? 'fill-red-500 text-red-500' : 'text-slate-400 group-hover:text-red-500'}`} />
         </button>
 
-        <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/60 to-transparent p-4 z-10">
-          <p className="text-white font-bold text-xl drop-shadow-md">
-            {formatPrice(property.price)}
-            {property.listingType === 'rent' && <span className="text-sm font-normal opacity-90">/mo</span>}
-          </p>
+        <div className="absolute bottom-4 left-4 z-20">
+          <div className="bg-slate-900/80 backdrop-blur-sm px-2 py-1 rounded-lg text-white flex items-center gap-1 text-xs">
+            <Star className="h-3 w-3 fill-yellow-400 text-yellow-400" />
+            <span className="font-bold">{property.rating}</span>
+          </div>
         </div>
       </div>
-      
-      <div className="p-4">
-        <div className="flex items-start justify-between mb-2">
-           <h3 className="font-serif text-lg font-semibold text-slate-900 line-clamp-1 group-hover:text-primary-600 transition-colors">
+
+      <div className="p-6">
+        <div className="flex justify-between items-start mb-2">
+          <h3 className="text-lg font-bold text-slate-900 group-hover:text-primary-600 transition-colors line-clamp-1 flex-1">
             {property.title}
           </h3>
         </div>
         
-        <div className="flex items-center text-slate-500 text-sm mb-4">
-          <MapPin className="h-4 w-4 mr-1 flex-shrink-0" />
+        <div className="flex items-center text-slate-500 text-xs mb-4">
+          <MapPin className="h-3 w-3 mr-1 flex-shrink-0" />
           <span className="truncate">{property.location}</span>
         </div>
-        
-        <div className="flex items-center justify-between text-sm text-slate-600 pt-4 border-t border-slate-100">
-          <div className="flex items-center gap-1">
-            <Bed className="h-4 w-4 text-slate-400" />
-            <span className="font-medium">{property.bedrooms}</span> <span className="text-xs">Beds</span>
+
+        <div className="flex items-center justify-between pt-4 border-t border-slate-50">
+          <div className="flex gap-4">
+            <div className="flex items-center text-slate-600">
+              <Bed className="h-4 w-4 mr-1.5 text-slate-400" />
+              <span className="text-sm font-medium">{property.bedrooms}</span>
+            </div>
+            <div className="flex items-center text-slate-600">
+              <Bath className="h-4 w-4 mr-1.5 text-slate-400" />
+              <span className="text-sm font-medium">{property.bathrooms}</span>
+            </div>
+            <div className="flex items-center text-slate-600">
+              <Expand className="h-4 w-4 mr-1.5 text-slate-400" />
+              <span className="text-sm font-medium">{property.sqft}</span>
+            </div>
           </div>
-          <div className="flex items-center gap-1">
-            <Bath className="h-4 w-4 text-slate-400" />
-            <span className="font-medium">{property.bathrooms}</span> <span className="text-xs">Baths</span>
-          </div>
-          <div className="flex items-center gap-1">
-            <Expand className="h-4 w-4 text-slate-400" />
-            <span className="font-medium">{property.sqft}</span> <span className="text-xs">Sqft</span>
+          
+          <div className="text-right">
+            <p className="text-lg font-bold text-primary-600">
+              {formatPrice(property.price)}
+              {property.listingType === 'rent' && <span className="text-xs font-normal text-slate-400 ml-0.5">/mo</span>}
+            </p>
           </div>
         </div>
       </div>
+      
+      <style>{`
+        @keyframes shimmer {
+          0% { transform: translateX(-100%); }
+          100% { transform: translateX(100%); }
+        }
+      `}</style>
     </Link>
   );
 };
