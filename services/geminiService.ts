@@ -1,19 +1,7 @@
 import { GoogleGenAI, Type } from "@google/genai";
 import { SearchFilters } from '../types';
 
-// Initialize safely
-let ai: GoogleGenAI | null = null;
-const apiKey = process.env.API_KEY;
-
-if (apiKey) {
-  try {
-    ai = new GoogleGenAI({ apiKey });
-  } catch (error) {
-    console.error("Failed to initialize Gemini Client:", error);
-  }
-} else {
-  console.warn("Gemini API Key is missing. AI features will be disabled.");
-}
+const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
 
 const SYSTEM_INSTRUCTION = `
 You are a high-end real estate concierge named "Lumina AI". 
@@ -33,13 +21,6 @@ Also provide a short "reasoning" string explaining why you chose these filters o
 `;
 
 export const getSmartFilters = async (userPrompt: string): Promise<{ filters: Partial<SearchFilters>, reasoning: string }> => {
-  if (!ai) {
-    return {
-      filters: { query: userPrompt },
-      reasoning: "I'm currently offline (API Key missing), but I've applied a basic search for you."
-    };
-  }
-
   try {
     const response = await ai.models.generateContent({
       model: "gemini-2.5-flash",
@@ -54,8 +35,8 @@ export const getSmartFilters = async (userPrompt: string): Promise<{ filters: Pa
               type: Type.OBJECT,
               properties: {
                 listingType: { type: Type.STRING, enum: ['buy', 'rent', 'all'] },
-                propertyType: {
-                  type: Type.ARRAY,
+                propertyType: { 
+                  type: Type.ARRAY, 
                   items: { type: Type.STRING, enum: ['apartment', 'house', 'loft', 'penthouse'] }
                 },
                 minPrice: { type: Type.NUMBER, nullable: true },
@@ -75,7 +56,7 @@ export const getSmartFilters = async (userPrompt: string): Promise<{ filters: Pa
 
     const text = response.text;
     if (!text) throw new Error("No response from AI");
-
+    
     return JSON.parse(text);
   } catch (error) {
     console.error("Gemini API Error:", error);

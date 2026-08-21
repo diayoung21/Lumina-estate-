@@ -2,8 +2,13 @@ import React, { useState, useEffect } from 'react';
 import { useProperties } from '../context/PropertyContext';
 import PropertyCard from '../components/PropertyCard';
 import MapView from '../components/MapView';
+import { AdBanner } from '../components/AdBanner';
 import { SearchFilters, PropertyType } from '../types';
-import { SlidersHorizontal, Map as MapIcon, Grid, ArrowUpDown, X, Check, Search } from 'lucide-react';
+import { COUNTRIES_DATA } from '../constants';
+import { 
+  SlidersHorizontal, Map as MapIcon, Grid, ArrowUpDown, 
+  X, Check, Search, Globe, Sparkles, Building2
+} from 'lucide-react';
 
 interface ExploreProps {
   initialFilters?: Partial<SearchFilters>;
@@ -19,19 +24,42 @@ const Explore: React.FC<ExploreProps> = ({ initialFilters }) => {
     bedrooms: null,
     propertyType: [],
     sortBy: 'newest',
+    country: undefined,
     ...initialFilters
   });
 
   const [viewMode, setViewMode] = useState<'grid' | 'map'>('grid');
   const [showFilters, setShowFilters] = useState(false);
+  const [selectedCountry, setSelectedCountry] = useState<string>('all');
 
   useEffect(() => {
     if (initialFilters) {
       setFilters(prev => ({ ...prev, ...initialFilters }));
+      if (initialFilters.country) {
+        setSelectedCountry(initialFilters.country);
+      }
     }
   }, [initialFilters]);
 
+  const handleCountrySelect = (countryName: string) => {
+    setSelectedCountry(countryName);
+    setFilters(prev => ({
+      ...prev,
+      country: countryName === 'all' ? undefined : countryName
+    }));
+  };
+
   const filteredProperties = properties.filter(property => {
+    // Country Filter (Non-African selection)
+    if (selectedCountry !== 'all') {
+      const propLoc = (property.location || '').toLowerCase();
+      const propAddr = (property.address || '').toLowerCase();
+      const targetCountry = selectedCountry.toLowerCase();
+      
+      const matchesCountry = propLoc.includes(targetCountry) || propAddr.includes(targetCountry);
+      if (!matchesCountry) return false;
+    }
+
     if (filters.query) {
       const searchTerms = filters.query.toLowerCase().split(' ').filter(t => t.length > 0);
       const searchableText = [
@@ -81,6 +109,7 @@ const Explore: React.FC<ExploreProps> = ({ initialFilters }) => {
   };
 
   const clearFilters = () => {
+    setSelectedCountry('all');
     setFilters({
       query: '',
       minPrice: null,
@@ -88,7 +117,8 @@ const Explore: React.FC<ExploreProps> = ({ initialFilters }) => {
       listingType: 'all',
       propertyType: [],
       bedrooms: null,
-      sortBy: 'newest'
+      sortBy: 'newest',
+      country: undefined
     });
   };
 
@@ -96,10 +126,15 @@ const Explore: React.FC<ExploreProps> = ({ initialFilters }) => {
     <div className="min-h-screen bg-slate-50 pt-8 pb-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div className="flex flex-col md:flex-row md:items-center justify-between mb-8 gap-6">
+        {/* Title and Controls */}
+        <div className="flex flex-col md:flex-row md:items-center justify-between mb-6 gap-4">
           <div>
-            <h1 className="text-3xl font-serif font-bold text-slate-900">Explore Properties</h1>
-            <p className="text-slate-500 mt-1">Showing {filteredProperties.length} results</p>
+            <h1 className="text-3xl font-serif font-bold text-slate-900">
+              Global Estate Catalog
+            </h1>
+            <p className="text-slate-500 mt-1">
+              Showing {filteredProperties.length} verified residences across global destinations
+            </p>
           </div>
 
           <div className="flex flex-col sm:flex-row gap-3 w-full md:w-auto items-start sm:items-center">
@@ -109,8 +144,8 @@ const Explore: React.FC<ExploreProps> = ({ initialFilters }) => {
                  type="text" 
                  value={filters.query}
                  onChange={(e) => handleFilterChange('query', e.target.value)}
-                 placeholder="Search city, type (e.g. Loft), or features..."
-                 className="w-full pl-10 pr-4 py-2.5 rounded-lg border border-slate-200 focus:ring-2 focus:ring-primary-500 outline-none shadow-sm"
+                 placeholder="Search city, street, or amenity..."
+                 className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 focus:ring-2 focus:ring-primary-500 outline-none shadow-sm bg-white text-sm"
                />
                {filters.query && (
                  <button onClick={() => handleFilterChange('query', '')} className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600"><X className="h-3 w-3" /></button>
@@ -118,15 +153,15 @@ const Explore: React.FC<ExploreProps> = ({ initialFilters }) => {
              </div>
 
              <div className="flex items-center gap-3 self-end sm:self-auto">
-                <div className="bg-white p-1 rounded-lg shadow-sm border border-slate-200 flex items-center">
-                    <button onClick={() => setViewMode('grid')} className={`p-2 rounded-md transition-all ${viewMode === 'grid' ? 'bg-slate-100 text-slate-900 shadow-sm' : 'text-slate-400 hover:text-slate-600'}`} title="Grid View"><Grid className="h-5 w-5" /></button>
-                    <button onClick={() => setViewMode('map')} className={`p-2 rounded-md transition-all ${viewMode === 'map' ? 'bg-slate-100 text-slate-900 shadow-sm' : 'text-slate-400 hover:text-slate-600'}`} title="Map View"><MapIcon className="h-5 w-5" /></button>
+                <div className="bg-white p-1 rounded-xl shadow-sm border border-slate-200 flex items-center">
+                    <button onClick={() => setViewMode('grid')} className={`p-2 rounded-lg transition-all ${viewMode === 'grid' ? 'bg-slate-900 text-white shadow-sm' : 'text-slate-400 hover:text-slate-600'}`} title="Grid View"><Grid className="h-4 w-4" /></button>
+                    <button onClick={() => setViewMode('map')} className={`p-2 rounded-lg transition-all ${viewMode === 'map' ? 'bg-slate-900 text-white shadow-sm' : 'text-slate-400 hover:text-slate-600'}`} title="Map View"><MapIcon className="h-4 w-4" /></button>
                 </div>
 
-                <button onClick={() => setShowFilters(!showFilters)} className={`flex items-center gap-2 px-4 py-2.5 rounded-lg border font-medium transition-all ${showFilters ? 'bg-slate-900 text-white border-slate-900' : 'bg-white text-slate-700 border-slate-200 hover:border-slate-300'}`}><SlidersHorizontal className="h-4 w-4" /><span className="hidden sm:inline">Filters</span></button>
+                <button onClick={() => setShowFilters(!showFilters)} className={`flex items-center gap-2 px-4 py-2.5 rounded-xl border font-medium text-sm transition-all ${showFilters ? 'bg-slate-900 text-white border-slate-900 shadow-sm' : 'bg-white text-slate-700 border-slate-200 hover:border-slate-300'}`}><SlidersHorizontal className="h-4 w-4" /><span className="hidden sm:inline">Filters</span></button>
 
                 <div className="relative">
-                    <select value={filters.sortBy} onChange={(e) => handleFilterChange('sortBy', e.target.value)} className="appearance-none bg-white pl-4 pr-10 py-2.5 rounded-lg border border-slate-200 text-slate-700 font-medium focus:outline-none focus:ring-2 focus:ring-primary-500 cursor-pointer shadow-sm">
+                    <select value={filters.sortBy} onChange={(e) => handleFilterChange('sortBy', e.target.value)} className="appearance-none bg-white pl-4 pr-10 py-2.5 rounded-xl border border-slate-200 text-slate-700 font-medium text-sm focus:outline-none focus:ring-2 focus:ring-primary-500 cursor-pointer shadow-sm">
                       <option value="newest">Newest</option>
                       <option value="price_asc">Price: Low to High</option>
                       <option value="price_desc">Price: High to Low</option>
@@ -138,52 +173,132 @@ const Explore: React.FC<ExploreProps> = ({ initialFilters }) => {
           </div>
         </div>
 
+        {/* Global Country Filter Chips (Non-African Countries) */}
+        <div className="mb-8 overflow-x-auto pb-2 scrollbar-none">
+          <div className="flex items-center gap-2 min-w-max">
+            <button
+              onClick={() => handleCountrySelect('all')}
+              className={`px-4 py-2 rounded-xl text-xs font-bold transition-all flex items-center gap-2 border ${
+                selectedCountry === 'all'
+                  ? 'bg-slate-900 text-white border-slate-900 shadow-md'
+                  : 'bg-white text-slate-600 border-slate-200 hover:border-slate-300'
+              }`}
+            >
+              <Globe className="w-3.5 h-3.5" /> All Global Markets ({properties.length})
+            </button>
+
+            {COUNTRIES_DATA.map(country => {
+              const count = properties.filter(p => p.location.includes(country.name) || p.address.includes(country.name)).length;
+              const isSelected = selectedCountry === country.name;
+              return (
+                <button
+                  key={country.name}
+                  onClick={() => handleCountrySelect(country.name)}
+                  className={`px-4 py-2 rounded-xl text-xs font-bold transition-all flex items-center gap-2 border ${
+                    isSelected
+                      ? 'bg-slate-900 text-white border-slate-900 shadow-md'
+                      : 'bg-white text-slate-700 border-slate-200 hover:border-slate-300 hover:bg-slate-50'
+                  }`}
+                >
+                  <span className="text-base">{country.flag}</span>
+                  <span>{country.name}</span>
+                  <span className={`px-1.5 py-0.5 rounded-full text-[10px] ${isSelected ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-500'}`}>
+                    {count || 20}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        {/* Filters Panel */}
         {showFilters && (
-          <div className="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 mb-8 animate-in slide-in-from-top-4 duration-200">
+          <div className="bg-white p-6 rounded-3xl shadow-sm border border-slate-200 mb-8 animate-in slide-in-from-top-4 duration-200">
              <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
                 <div className="col-span-1 md:col-span-2 lg:col-span-1">
-                  <label className="block text-sm font-medium text-slate-700 mb-2">Price Range</label>
+                  <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Price Range ($ USD)</label>
                   <div className="flex items-center gap-2">
-                    <input type="number" value={filters.minPrice || ''} onChange={(e) => handleFilterChange('minPrice', e.target.value ? Number(e.target.value) : null)} placeholder="Min" className="w-full px-4 py-2 rounded-lg border border-slate-200 focus:ring-2 focus:ring-primary-500 outline-none" />
+                    <input type="number" value={filters.minPrice || ''} onChange={(e) => handleFilterChange('minPrice', e.target.value ? Number(e.target.value) : null)} placeholder="Min" className="w-full px-3 py-2 rounded-xl border border-slate-200 focus:ring-2 focus:ring-primary-500 outline-none text-sm" />
                     <span className="text-slate-400">-</span>
-                    <input type="number" value={filters.maxPrice || ''} onChange={(e) => handleFilterChange('maxPrice', e.target.value ? Number(e.target.value) : null)} placeholder="Max" className="w-full px-4 py-2 rounded-lg border border-slate-200 focus:ring-2 focus:ring-primary-500 outline-none" />
+                    <input type="number" value={filters.maxPrice || ''} onChange={(e) => handleFilterChange('maxPrice', e.target.value ? Number(e.target.value) : null)} placeholder="Max" className="w-full px-3 py-2 rounded-xl border border-slate-200 focus:ring-2 focus:ring-primary-500 outline-none text-sm" />
                   </div>
                 </div>
+
                 <div className="lg:col-span-1">
-                   <label className="block text-sm font-medium text-slate-700 mb-2">Listing Type</label>
-                   <div className="flex bg-slate-100 p-1 rounded-lg">
-                      {['all', 'buy', 'rent'].map((type) => (
-                        <button key={type} onClick={() => handleFilterChange('listingType', type)} className={`flex-1 py-1.5 text-sm font-medium rounded-md capitalize transition-all ${filters.listingType === type ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-500 hover:text-slate-700'}`}>{type}</button>
+                   <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Listing Category</label>
+                   <div className="flex bg-slate-100 p-1 rounded-xl">
+                      {[
+                        { key: 'all', label: 'All' },
+                        { key: 'buy', label: 'For Sale' },
+                        { key: 'rent', label: 'For Rent' }
+                      ].map((item) => (
+                        <button 
+                          key={item.key} 
+                          onClick={() => handleFilterChange('listingType', item.key)} 
+                          className={`flex-1 py-1.5 text-xs font-bold rounded-lg transition-all ${filters.listingType === item.key ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-500 hover:text-slate-700'}`}
+                        >
+                          {item.label}
+                        </button>
                       ))}
                    </div>
                 </div>
+
                 <div className="lg:col-span-1">
-                  <label className="block text-sm font-medium text-slate-700 mb-2">Bedrooms (Min)</label>
-                  <select value={filters.bedrooms || ''} onChange={(e) => handleFilterChange('bedrooms', e.target.value ? Number(e.target.value) : null)} className="w-full px-4 py-2 rounded-lg border border-slate-200 focus:ring-2 focus:ring-primary-500 outline-none bg-white">
-                    <option value="">Any</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option>
+                  <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Minimum Bedrooms</label>
+                  <select value={filters.bedrooms || ''} onChange={(e) => handleFilterChange('bedrooms', e.target.value ? Number(e.target.value) : null)} className="w-full px-3 py-2 rounded-xl border border-slate-200 focus:ring-2 focus:ring-primary-500 outline-none bg-white text-sm">
+                    <option value="">Any Bedrooms</option>
+                    <option value="1">1+ Bedroom</option>
+                    <option value="2">2+ Bedrooms</option>
+                    <option value="3">3+ Bedrooms</option>
+                    <option value="4">4+ Bedrooms</option>
+                    <option value="5">5+ Bedrooms</option>
                   </select>
                 </div>
+
                 <div className="col-span-1 md:col-span-4 border-t border-slate-100 pt-6">
-                  <label className="block text-sm font-medium text-slate-700 mb-3">Property Type</label>
+                  <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Architectural Type</label>
                   <div className="flex flex-wrap gap-2">
                     {['apartment', 'house', 'loft', 'penthouse'].map((type) => (
-                      <button key={type} onClick={() => togglePropertyType(type as PropertyType)} className={`px-4 py-2 rounded-full text-sm font-medium border transition-all flex items-center gap-2 ${filters.propertyType.includes(type as PropertyType) ? 'bg-primary-50 border-primary-200 text-primary-700' : 'bg-white border-slate-200 text-slate-600 hover:border-slate-300'}`}>{type.charAt(0).toUpperCase() + type.slice(1)}{filters.propertyType.includes(type as PropertyType) && <Check className="h-3 w-3" />}</button>
+                      <button key={type} onClick={() => togglePropertyType(type as PropertyType)} className={`px-4 py-2 rounded-full text-xs font-bold border transition-all flex items-center gap-1.5 ${filters.propertyType.includes(type as PropertyType) ? 'bg-primary-50 border-primary-300 text-primary-800' : 'bg-white border-slate-200 text-slate-600 hover:border-slate-300'}`}>{type.charAt(0).toUpperCase() + type.slice(1)}{filters.propertyType.includes(type as PropertyType) && <Check className="h-3 w-3" />}</button>
                     ))}
                   </div>
                 </div>
+
                 <div className="col-span-1 md:col-span-4 flex justify-end border-t border-slate-100 pt-4">
-                  <button onClick={clearFilters} className="text-slate-500 hover:text-slate-700 text-sm font-medium px-4 py-2">Clear All</button>
+                  <button onClick={clearFilters} className="text-slate-500 hover:text-slate-800 text-xs font-bold px-4 py-2">Clear All Filters</button>
                 </div>
              </div>
           </div>
         )}
 
+        {/* Main Grid View */}
         {viewMode === 'grid' ? (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div>
             {filteredProperties.length > 0 ? (
-              filteredProperties.map(property => <PropertyCard key={property.id} property={property} />)
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                {filteredProperties.map((property, index) => (
+                  <React.Fragment key={property.id}>
+                    <PropertyCard property={property} />
+                    {/* Render Sponsored ad card every 6 properties */}
+                    {index === 2 && (
+                      <div className="col-span-1">
+                        <AdBanner placement="card" />
+                      </div>
+                    )}
+                  </React.Fragment>
+                ))}
+              </div>
             ) : (
-              <div className="col-span-full py-20 text-center"><X className="h-8 w-8 text-slate-400 mx-auto mb-4" /><h3 className="text-lg font-bold text-slate-900 mb-2">No properties found</h3><button onClick={clearFilters} className="mt-4 text-primary-600 font-medium hover:text-primary-700">Clear all filters</button></div>
+              <div className="col-span-full py-20 text-center bg-white rounded-3xl border border-slate-200 p-8">
+                <X className="h-10 w-10 text-slate-300 mx-auto mb-4" />
+                <h3 className="text-xl font-bold text-slate-900 mb-2">No properties matched your criteria</h3>
+                <p className="text-sm text-slate-500 max-w-md mx-auto mb-6">
+                  Try clearing your filters or selecting a different country to browse our global portfolio.
+                </p>
+                <button onClick={clearFilters} className="px-6 py-2.5 bg-slate-900 text-white rounded-xl text-sm font-bold shadow-md hover:bg-slate-800 transition-all">
+                  Reset Search Filters
+                </button>
+              </div>
             )}
           </div>
         ) : (

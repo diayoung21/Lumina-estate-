@@ -1,5 +1,8 @@
 {
   "name": "Lumina Estates",
-  "description": "A premium real estate platform for buying and renting luxury apartments, featuring an AI-powered concierge for personalized property matching.",
-  "requestFramePermissions": []
+  "description": "A premium global real estate platform for buying and renting luxury apartments across international destinations, featuring an AI concierge, comprehensive property directory, advertising suite with USDT checkout, and direct device uploads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }

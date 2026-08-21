@@ -3,6 +3,7 @@ import { useParams, Link, useNavigate } from 'react-router-dom';
 import { useProperties } from '../context/PropertyContext';
 import { MapPin, Bed, Bath, Expand, Check, ChevronLeft, Star, X, ZoomIn, ZoomOut, ChevronRight, Maximize2, Trash2, Edit3, ShieldAlert, MessageCircle, Mail } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
+import { AdBanner } from '../components/AdBanner';
 
 const PropertyDetails: React.FC = () => {
   const { id } = useParams<{ id: string }>();
@@ -15,7 +16,8 @@ const PropertyDetails: React.FC = () => {
   const [activeImageIndex, setActiveImageIndex] = useState(0);
   const [isZoomed, setIsZoomed] = useState(false);
 
-  const SIGNAL_LINK = 'https://signal.me/#eu/0ecK4QVK483K-L7C1dooKdZXjEZGitrxAhmWuTVY_1DsHJAuN-ZHxo22U2f7LFT6';
+  const ZANGI_NUMBER = '5241372520';
+  const ZANGI_LINK = `https://services.zangi.com/dl/conversation/${ZANGI_NUMBER}`;
   const allImages = property ? [property.imageUrl, ...(property.images || [])] : [];
 
   const isAdmin = user?.role === 'admin';
@@ -62,10 +64,12 @@ const PropertyDetails: React.FC = () => {
     setIsZoomed(false);
   };
 
-  const handleSignalClick = () => {
+  const handleZangiChat = () => {
     if (!isAuthenticated) { openModal(); return; }
     if (!property) return;
-    window.open(SIGNAL_LINK, '_blank');
+    const targetNumber = property.agent?.phone || ZANGI_NUMBER;
+    const cleanNumber = targetNumber.replace(/\D/g, '') || ZANGI_NUMBER;
+    window.open(`https://services.zangi.com/dl/conversation/${cleanNumber}`, '_blank', 'noopener,noreferrer');
   };
 
   const handleDeleteProperty = () => {
@@ -134,7 +138,7 @@ const PropertyDetails: React.FC = () => {
                      <span className="px-3 py-1 bg-white/20 backdrop-blur-sm rounded-full text-xs font-bold uppercase tracking-wider flex items-center gap-1"><Star className="h-3 w-3 fill-yellow-400 text-yellow-400" /> {property.rating}</span>
                   </div>
                   <h1 className="text-3xl md:text-5xl font-serif font-bold mb-2 pointer-events-auto">{property.title}</h1>
-                  <div className="flex items-center text-slate-300 text-lg"><MapPin className="h-5 w-5 mr-2" /> {property.address}</div>
+                  <div className="flex items-center text-slate-300 text-lg"><MapPin className="h-5 w-5 mr-2" /> {property.address}, {property.location}</div>
                 </div>
                 <div className="text-white md:text-right pointer-events-auto"><p className="text-3xl md:text-5xl font-bold">{formatPrice(property.price)}<span className="text-lg md:text-2xl font-normal opacity-80">{property.listingType === 'rent' && '/mo'}</span></p></div>
              </div>
@@ -156,15 +160,39 @@ const PropertyDetails: React.FC = () => {
              </div>
           </div>
           <div className="lg:col-span-1 space-y-6">
-            <div className="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 sticky top-24">
-              <h3 className="text-lg font-bold text-slate-900 mb-6 font-serif">Contact Agent</h3>
-              <div className="flex items-center gap-4 mb-6">
-                <img src={property.agent.image} alt="" className="w-16 h-16 rounded-full object-cover border-2 border-slate-100" />
-                <div><h4 className="font-bold text-slate-900">{property.agent.name}</h4><p className="text-sm text-slate-500">Senior Real Estate Agent</p></div>
+            <div className="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 sticky top-24 space-y-6">
+              <div>
+                <h3 className="text-lg font-bold text-slate-900 mb-4 font-serif">Listing Agent</h3>
+                <div className="flex items-center gap-4 mb-6">
+                  <img src={property.agent.image} alt="" className="w-16 h-16 rounded-full object-cover border-2 border-slate-100 shadow-sm" />
+                  <div>
+                    <h4 className="font-bold text-slate-900">{property.agent.name}</h4>
+                    <p className="text-xs text-slate-500">Certified Luxury Specialist</p>
+                    <div className="flex items-center gap-1.5 mt-1.5 text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200/60">
+                      <MessageCircle className="h-3.5 w-3.5 text-emerald-600" />
+                      <span>Zangi: {property.agent.phone || '5241372520'}</span>
+                    </div>
+                  </div>
+                </div>
+                <div className="space-y-3">
+                   <button 
+                     onClick={handleZangiChat} 
+                     className="w-full bg-[#10B981] hover:bg-[#059669] text-white font-bold py-3.5 px-4 rounded-xl transition-all flex items-center justify-center gap-2.5 shadow-md shadow-emerald-500/20 active:scale-[0.98]"
+                   >
+                     <MessageCircle className="h-5 w-5 fill-white/20" /> Chat on Zangi (5241372520)
+                   </button>
+                   <button 
+                     onClick={handleZangiChat} 
+                     className="w-full bg-white border border-slate-200 hover:bg-slate-50 text-slate-900 font-bold py-3 px-4 rounded-xl transition-all flex items-center justify-center gap-2 active:scale-[0.98]"
+                   >
+                     <MessageCircle className="h-4 w-4 text-emerald-600" /> Direct Zangi Inquiry
+                   </button>
+                </div>
               </div>
-              <div className="space-y-3 mb-6">
-                 <button onClick={handleSignalClick} className="w-full bg-[#2c6bed] hover:bg-[#2051b3] text-white font-medium py-3 rounded-xl transition-all flex items-center justify-center gap-2 shadow-sm shadow-blue-200"><MessageCircle className="h-5 w-5" /> Chat on Signal</button>
-                 <button onClick={handleSignalClick} className="w-full bg-white border border-slate-200 hover:bg-slate-50 text-slate-900 font-medium py-3 rounded-xl transition-all flex items-center justify-center gap-2"><Mail className="h-4 w-4" /> Send Message</button>
+
+              {/* Sidebar Ad Placement */}
+              <div className="pt-6 border-t border-slate-100">
+                <AdBanner placement="sidebar" />
               </div>
             </div>
           </div>
