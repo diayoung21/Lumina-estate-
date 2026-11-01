@@ -72,8 +72,14 @@ const AboutUs: React.FC = () => {
       {/* Meet the Owner */}
       <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-           <div className="mb-8">
-              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="Díã" className="w-32 h-32 rounded-full mx-auto border-4 border-primary-50 shadow-xl object-cover" />
+           <div className="mb-8 relative inline-block">
+              <div className="w-36 h-36 md:w-44 md:h-44 rounded-full mx-auto border-4 border-primary-100 shadow-2xl overflow-hidden bg-slate-900 ring-4 ring-primary-500/20">
+                <img 
+                  src="/assets/aistudio/IMG-20260910-WA0063_06f2d3a1.jpg" 
+                  alt="Díã - Founder & CEO" 
+                  className="w-full h-full object-cover object-[center_53%] scale-[1.32] transition-transform duration-500 hover:scale-[1.38]" 
+                />
+              </div>
            </div>
            <h2 className="text-3xl font-serif font-bold text-slate-900 mb-2">Díã</h2>
            <p className="text-primary-600 font-bold uppercase tracking-widest text-xs mb-6">Founder & CEO</p>

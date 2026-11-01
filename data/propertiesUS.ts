@@ -41,8 +41,9 @@ export const US_PROPERTIES: Property[] = [
     sqft: 11400,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1613490493576-2f5033197093?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: '/images/hero-mansion.png',
     images: [
+      '/images/hero-mansion.png',
       'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80',
       'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80',
       'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80'
@@ -51,7 +52,8 @@ export const US_PROPERTIES: Property[] = [
     rating: 4.9,
     coordinates: { lat: 34.0936, lng: -118.4485 },
     agent: { name: 'Marcus Sterling', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
-    postedAt: '2024-01-20T14:30:00Z'
+    postedAt: '2024-01-20T14:30:00Z',
+    isFeatured: true
   },
   {
     id: 'us-s-3',

@@ -79,7 +79,7 @@ const AdminPanel: React.FC = () => {
     coordinates: { lat: 40.7128, lng: -74.0060 },
     agent: {
       name: 'System Admin',
-      phone: '5241372520',
+      phone: 'https://signal.me/#eu/6cP4k7FZy7keYG_FQ4UnhptgOlsK5ATjj_F_r7nA5Ef1Y5QBmpNKV7XaxnjjDMd8',
       image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80'
     }
   };
@@ -1510,13 +1510,13 @@ const AdminPanel: React.FC = () => {
                 </div>
 
                 <div className="space-y-1.5">
-                  <label className="text-xs font-bold text-slate-700 uppercase tracking-wider">Agent Phone / Zangi</label>
+                  <label className="text-xs font-bold text-slate-700 uppercase tracking-wider">Agent Contact / Signal Link</label>
                   <input 
                     type="text" 
                     value={propertyForm.agent?.phone || ''}
                     onChange={e => setPropertyForm({...propertyForm, agent: { ...propertyForm.agent!, phone: e.target.value }})}
                     className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm outline-none"
-                    placeholder="5241372520"
+                    placeholder="https://signal.me/#eu/6cP4k7FZy7keYG_FQ4UnhptgOlsK5ATjj_F_r7nA5Ef1Y5QBmpNKV7XaxnjjDMd8"
                   />
                 </div>
               </div>

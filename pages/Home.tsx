@@ -27,15 +27,19 @@ const Home: React.FC = () => {
     <div className="min-h-screen bg-slate-50">
       
       {/* Hero Section */}
-      <section className="relative h-[640px] flex items-center justify-center overflow-hidden">
+      <section className="relative h-[660px] flex items-center justify-center overflow-hidden">
         {/* Background Image with Overlay */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1600596542815-60c37c663d1e?ixlib=rb-4.0.3&auto=format&fit=crop&w=2940&q=80" 
-            alt="Luxury Estate" 
-            className="w-full h-full object-cover"
+            src="/images/hero-mansion.png" 
+            alt="Lumina Luxury Cliffside Estate" 
+            className="w-full h-full object-cover scale-105"
+            onError={(e) => {
+              // Fallback to high-res architectural estate if local image isn't available
+              e.currentTarget.src = "https://images.unsplash.com/photo-1600596542815-60c37c663d1e?auto=format&fit=crop&w=2940&q=80";
+            }}
           />
-          <div className="absolute inset-0 bg-slate-950/50 backdrop-blur-[2px]"></div>
+          <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/45 to-slate-950/30"></div>
         </div>
 
         {/* Content */}

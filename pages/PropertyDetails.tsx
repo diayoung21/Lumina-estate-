@@ -1,9 +1,10 @@
 import React, { useEffect, useState } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { useProperties } from '../context/PropertyContext';
-import { MapPin, Bed, Bath, Expand, Check, ChevronLeft, Star, X, ZoomIn, ZoomOut, ChevronRight, Maximize2, Trash2, Edit3, ShieldAlert, MessageCircle, Mail } from 'lucide-react';
+import { MapPin, Bed, Bath, Expand, Check, ChevronLeft, Star, X, ZoomIn, ZoomOut, ChevronRight, Maximize2, Trash2, Edit3, ShieldAlert, MessageCircle, Mail, Share2, QrCode } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { AdBanner } from '../components/AdBanner';
+import { ShareModal } from '../components/ShareModal';
 
 const PropertyDetails: React.FC = () => {
   const { id } = useParams<{ id: string }>();
@@ -15,9 +16,9 @@ const PropertyDetails: React.FC = () => {
   const [isLightboxOpen, setIsLightboxOpen] = useState(false);
   const [activeImageIndex, setActiveImageIndex] = useState(0);
   const [isZoomed, setIsZoomed] = useState(false);
+  const [isShareModalOpen, setIsShareModalOpen] = useState(false);
 
-  const ZANGI_NUMBER = '5241372520';
-  const ZANGI_LINK = `https://services.zangi.com/dl/conversation/${ZANGI_NUMBER}`;
+  const SIGNAL_LINK = 'https://signal.me/#eu/6cP4k7FZy7keYG_FQ4UnhptgOlsK5ATjj_F_r7nA5Ef1Y5QBmpNKV7XaxnjjDMd8';
   const allImages = property ? [property.imageUrl, ...(property.images || [])] : [];
 
   const isAdmin = user?.role === 'admin';
@@ -64,12 +65,13 @@ const PropertyDetails: React.FC = () => {
     setIsZoomed(false);
   };
 
-  const handleZangiChat = () => {
+  const handleSignalChat = () => {
     if (!isAuthenticated) { openModal(); return; }
     if (!property) return;
-    const targetNumber = property.agent?.phone || ZANGI_NUMBER;
-    const cleanNumber = targetNumber.replace(/\D/g, '') || ZANGI_NUMBER;
-    window.open(`https://services.zangi.com/dl/conversation/${cleanNumber}`, '_blank', 'noopener,noreferrer');
+    const targetLink = property.agent?.phone?.startsWith('http') 
+      ? property.agent.phone 
+      : SIGNAL_LINK;
+    window.open(targetLink, '_blank', 'noopener,noreferrer');
   };
 
   const handleDeleteProperty = () => {
@@ -128,7 +130,23 @@ const PropertyDetails: React.FC = () => {
         <div className="absolute top-6 left-6 z-10 flex gap-2">
            <Link to="/explore" className="inline-flex items-center gap-2 px-4 py-2 bg-white/20 backdrop-blur-md hover:bg-white hover:text-slate-900 text-white rounded-lg transition-all text-sm font-medium"><ChevronLeft className="h-4 w-4" /> Back</Link>
         </div>
-        <button onClick={() => openLightbox(0)} className="absolute top-6 right-6 z-10 p-3 bg-white/10 backdrop-blur-md hover:bg-white hover:text-slate-900 text-white rounded-full transition-all shadow-xl" title="Inspect Images"><Maximize2 className="h-5 w-5" /></button>
+        <div className="absolute top-6 right-6 z-10 flex items-center gap-2.5">
+          <button 
+            onClick={() => setIsShareModalOpen(true)} 
+            className="flex items-center gap-2 px-4 py-2 bg-white/20 backdrop-blur-md hover:bg-white hover:text-slate-900 text-white rounded-lg transition-all text-sm font-medium shadow-lg group active:scale-95" 
+            title="Share Property & QR Code"
+          >
+            <Share2 className="h-4 w-4 transition-transform group-hover:scale-110" />
+            <span>Share</span>
+          </button>
+          <button 
+            onClick={() => openLightbox(0)} 
+            className="p-2.5 bg-white/20 backdrop-blur-md hover:bg-white hover:text-slate-900 text-white rounded-lg transition-all shadow-lg active:scale-95" 
+            title="Inspect Images"
+          >
+            <Maximize2 className="h-4 w-4" />
+          </button>
+        </div>
         <div className="absolute bottom-0 left-0 right-0 p-6 md:p-12 pointer-events-none">
           <div className="max-w-7xl mx-auto">
              <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
@@ -168,24 +186,30 @@ const PropertyDetails: React.FC = () => {
                   <div>
                     <h4 className="font-bold text-slate-900">{property.agent.name}</h4>
                     <p className="text-xs text-slate-500">Certified Luxury Specialist</p>
-                    <div className="flex items-center gap-1.5 mt-1.5 text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200/60">
-                      <MessageCircle className="h-3.5 w-3.5 text-emerald-600" />
-                      <span>Zangi: {property.agent.phone || '5241372520'}</span>
+                    <div className="flex items-center gap-1.5 mt-1.5 text-xs font-semibold text-blue-700 bg-blue-50 px-2.5 py-1 rounded-lg border border-blue-200/60">
+                      <MessageCircle className="h-3.5 w-3.5 text-blue-600" />
+                      <span>Signal: Verified Broker</span>
                     </div>
                   </div>
                 </div>
                 <div className="space-y-3">
                    <button 
-                     onClick={handleZangiChat} 
-                     className="w-full bg-[#10B981] hover:bg-[#059669] text-white font-bold py-3.5 px-4 rounded-xl transition-all flex items-center justify-center gap-2.5 shadow-md shadow-emerald-500/20 active:scale-[0.98]"
+                     onClick={handleSignalChat} 
+                     className="w-full bg-[#2C6BED] hover:bg-[#1E58D2] text-white font-bold py-3.5 px-4 rounded-xl transition-all flex items-center justify-center gap-2.5 shadow-md shadow-blue-500/20 active:scale-[0.98]"
                    >
-                     <MessageCircle className="h-5 w-5 fill-white/20" /> Chat on Zangi (5241372520)
+                     <MessageCircle className="h-5 w-5 fill-white/20" /> Chat on Signal
                    </button>
                    <button 
-                     onClick={handleZangiChat} 
+                     onClick={handleSignalChat} 
                      className="w-full bg-white border border-slate-200 hover:bg-slate-50 text-slate-900 font-bold py-3 px-4 rounded-xl transition-all flex items-center justify-center gap-2 active:scale-[0.98]"
                    >
-                     <MessageCircle className="h-4 w-4 text-emerald-600" /> Direct Zangi Inquiry
+                     <MessageCircle className="h-4 w-4 text-[#2C6BED]" /> Direct Signal Inquiry
+                   </button>
+                   <button 
+                     onClick={() => setIsShareModalOpen(true)} 
+                     className="w-full bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold py-3 px-4 rounded-xl transition-all flex items-center justify-center gap-2 text-sm border border-slate-200/80 active:scale-[0.98]"
+                   >
+                     <Share2 className="h-4 w-4 text-primary-600" /> Share & QR Code
                    </button>
                 </div>
               </div>
@@ -214,6 +238,13 @@ const PropertyDetails: React.FC = () => {
            <button onClick={(e) => { e.stopPropagation(); handleNextImage(); }} className="absolute right-4 top-1/2 -translate-y-1/2 p-4 text-white/40 hover:text-white bg-white/5 hover:bg-white/10 rounded-full transition-all group z-20"><ChevronRight className="h-8 w-8 transition-transform group-hover:translate-x-1" /></button>
         </div>
       )}
+
+      {/* Share & QR Code Modal */}
+      <ShareModal 
+        isOpen={isShareModalOpen} 
+        onClose={() => setIsShareModalOpen(false)} 
+        property={property} 
+      />
     </div>
   );
 };
