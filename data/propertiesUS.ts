@@ -15,16 +15,16 @@ export const US_PROPERTIES: Property[] = [
     sqft: 6200,
     type: 'penthouse',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/48/3f/0a/483f0aa74e9cbd1b4dc6cd4598362221.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/39/4b/44/394b44acbe400dee67337260cbca3548.jpg',
+      'https://i.pinimg.com/736x/1d/5e/3e/1d5e3edc4d90b803f2eb7b2fc5257a19.jpg',
+      'https://i.pinimg.com/736x/60/b6/d8/60b6d87259a689e64f235d266f9dbf94.jpg'
     ],
     amenities: ['Central Park Views', 'Private Elevator', '24/7 Concierge', 'Wine Cellar', 'Spa'],
     rating: 5.0,
     coordinates: { lat: 40.7689, lng: -73.9818 },
-    agent: { name: 'Sarah Jenkins', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Sarah Jenkins', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-15T09:00:00Z',
     isFeatured: true
   },
@@ -41,17 +41,16 @@ export const US_PROPERTIES: Property[] = [
     sqft: 11400,
     type: 'house',
     listingType: 'buy',
-    imageUrl: '/images/hero-mansion.png',
+    imageUrl: 'https://i.pinimg.com/736x/2b/3f/77/2b3f77f7ae0b30958ddac4a42bd153d3.jpg',
     images: [
-      '/images/hero-mansion.png',
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/76/af/4b/76af4bf9d800da6b5196e2cf5b1b3b28.jpg',
+      'https://i.pinimg.com/736x/7f/7b/72/7f7b725eb33ba386f844f8d0b110ef02.jpg',
+      'https://i.pinimg.com/736x/bc/44/db/bc44db472126aaddc1a9bea1c28c48d3.jpg'
     ],
     amenities: ['Infinity Pool', 'Home Cinema', 'City Views', 'Smart Home', 'Wine Room'],
     rating: 4.9,
     coordinates: { lat: 34.0936, lng: -118.4485 },
-    agent: { name: 'Marcus Sterling', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Marcus Sterling', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-20T14:30:00Z',
     isFeatured: true
   },
@@ -68,16 +67,16 @@ export const US_PROPERTIES: Property[] = [
     sqft: 7800,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/c2/fa/dc/c2fadc1dfd55564829959d010ba585b8.jpg',
     images: [
-      'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/c2/e9/97/c2e997d7ccad0f136e215843263f7d69.jpg',
+      'https://i.pinimg.com/736x/e7/84/05/e7840579d13a7efa5ee51dfd4413e9ea.jpg',
+      'https://i.pinimg.com/736x/39/4c/af/394cafe99b437026af67cec887e340a9.jpg'
     ],
     amenities: ['Yacht Dock', 'Ocean Access', 'Gated Security', 'Outdoor Kitchen', 'Infinity Pool'],
     rating: 5.0,
     coordinates: { lat: 25.7781, lng: -80.1518 },
-    agent: { name: 'Sofia Rodriguez', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Sofia Rodriguez', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-01T10:15:00Z'
   },
   {
@@ -93,16 +92,16 @@ export const US_PROPERTIES: Property[] = [
     sqft: 5400,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1572120360610-d971b9d7767c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/c0/73/6f/c0736fc3bbfddbbd847d7668809b8dba.jpg',
     images: [
-      'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/35/6f/f6/356ff6138bf6ee63e9c5a9e5e33255d5.jpg',
+      'https://i.pinimg.com/736x/92/a0/12/92a0126d59c97e2006a69b2a988495f1.jpg',
+      'https://i.pinimg.com/736x/b3/8f/d4/b38fd48b5b98396aea3f180044ecdd6c.jpg'
     ],
     amenities: ['Golden Gate View', 'Wine Cellar', 'Elevator', 'Private Garden'],
     rating: 4.8,
     coordinates: { lat: 37.7915, lng: -122.4412 },
-    agent: { name: 'Michael Chang', phone: '5241372520', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Michael Chang', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-18T11:00:00Z'
   },
   {
@@ -118,16 +117,16 @@ export const US_PROPERTIES: Property[] = [
     sqft: 8200,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/81/d8/2c/81d82c9f5f3872886a2a243f01ab7492.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/98/6e/35/986e3589eca9c571c8735acbb14a8a46.jpg',
+      'https://i.pinimg.com/736x/cc/1b/1d/cc1b1d7b9cc7406cc6ad6a905ce0aecf.jpg',
+      'https://i.pinimg.com/736x/d2/21/9d/d2219d967240a6418f686854ff273335.jpg'
     ],
     amenities: ['Ski-In/Ski-Out', 'Hot Tub', 'Heated Driveway', 'Mountain Views', 'Sauna'],
     rating: 4.9,
     coordinates: { lat: 39.1985, lng: -106.8285 },
-    agent: { name: 'David Vance', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'David Vance', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-05T16:00:00Z'
   },
   {
@@ -143,15 +142,16 @@ export const US_PROPERTIES: Property[] = [
     sqft: 6100,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/c1/3c/49/c13c4997c6cf2224bdf354a4d88dc388.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/4f/e4/7a/4fe47adc8b53a3d2acde49382e37b989.jpg',
+      'https://i.pinimg.com/736x/6c/ec/3f/6cec3fe04da40068a9700ace3b34cdd4.jpg',
+      'https://i.pinimg.com/736x/9b/db/51/9bdb518f0344ea9339a47e9df26ee042.jpg'
     ],
     amenities: ['Rooftop Terrace', 'Heated Garage', 'Library', 'Smart Security'],
     rating: 4.7,
     coordinates: { lat: 41.9085, lng: -87.6278 },
-    agent: { name: 'Claire Sullivan', phone: '5241372520', image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Claire Sullivan', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-25T13:20:00Z'
   },
   {
@@ -167,15 +167,16 @@ export const US_PROPERTIES: Property[] = [
     sqft: 6900,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/4e/79/8f/4e798f6564d0cdbb4172e08281ca7653.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/5a/0f/61/5a0f6192b037d72e8756a09a12648625.jpg',
+      'https://i.pinimg.com/736x/ea/1a/60/ea1a60142f6d2c64f7fc3d686dc9a589.jpg',
+      'https://i.pinimg.com/736x/0d/3d/0d/0d3d0d65dc4665f56ab64e68250371c7.jpg'
     ],
     amenities: ['Lake Frontage', 'Boat Dock', 'Guest House', 'Infinity Pool'],
     rating: 4.9,
     coordinates: { lat: 30.3345, lng: -97.7985 },
-    agent: { name: 'Emily Davis', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Emily Davis', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-08T09:40:00Z'
   },
   {
@@ -191,15 +192,16 @@ export const US_PROPERTIES: Property[] = [
     sqft: 6400,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/96/c6/53/96c653b0e6c91e9a5a6fbaa7dc675bfd.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687644-c7171b42498b?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/f4/af/be/f4afbe82d35c205c721e8ff49318f834.jpg',
+      'https://i.pinimg.com/736x/ac/64/f3/ac64f348a9bc999cc12b438f197511c8.jpg',
+      'https://i.pinimg.com/736x/88/79/3a/88793a16ba16bcc15cf63807c6a21b5e.jpg'
     ],
     amenities: ['Direct Beach Access', 'Ocean Views', 'Saltwater Pool', 'Lanai'],
     rating: 5.0,
     coordinates: { lat: 21.2642, lng: -157.7845 },
-    agent: { name: 'Keanu Reeves', phone: '5241372520', image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Keanu Reeves', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-12T15:10:00Z'
   },
   {
@@ -215,15 +217,16 @@ export const US_PROPERTIES: Property[] = [
     sqft: 4800,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/8f/12/09/8f120964e51530e59f8ff8d8a135fdc4.jpg',
     images: [
-      'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/19/f0/f6/19f0f6b4008fa78a65affd7c90cf3929.jpg',
+      'https://i.pinimg.com/736x/73/b9/c3/73b9c3448df244087e1f8934e758c29f.jpg',
+      'https://i.pinimg.com/736x/93/3b/65/933b65488218729d57641ff5753643b0.jpg'
     ],
     amenities: ['Roof Garden', 'Historic Charm', 'Elevator', 'Wine Storage'],
     rating: 4.8,
     coordinates: { lat: 42.3585, lng: -71.0695 },
-    agent: { name: 'James O\'Connell', phone: '5241372520', image: 'https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'James O\'Connell', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-28T10:00:00Z'
   },
   {
@@ -239,15 +242,16 @@ export const US_PROPERTIES: Property[] = [
     sqft: 3800,
     type: 'loft',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1502005229762-ee1b2b8ab98f?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/06/23/35/062335ebd00c6cc2463814d8eb7b7846.jpg',
     images: [
-      'https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/00/b9/d7/00b9d739914ba288f132d3985b76d3df.jpg',
+      'https://i.pinimg.com/736x/d5/bc/81/d5bc814f23d2e8c8fff8e729eb38f6d5.jpg',
+      'https://i.pinimg.com/736x/b5/49/ba/b549ba5958c440e9dc54c49f2a6c407f.jpg'
     ],
     amenities: ['Cast Iron Architecture', 'Keyed Elevator', 'High Ceilings', 'Fireplace'],
     rating: 4.9,
     coordinates: { lat: 40.7245, lng: -73.9995 },
-    agent: { name: 'Sarah Jenkins', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Sarah Jenkins', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-10T12:00:00Z'
   },
 
@@ -265,15 +269,16 @@ export const US_PROPERTIES: Property[] = [
     sqft: 3200,
     type: 'penthouse',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/56/99/a8/5699a809f2fdc524ae134b954de2645b.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687644-c7171b42498b?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/58/6d/b1/586db1706db023479081f393aed8456d.jpg',
+      'https://i.pinimg.com/736x/14/97/8f/14978f47fac73e9e50286e22647cf7eb.jpg',
+      'https://i.pinimg.com/736x/1a/e7/34/1ae734bd71d40c8654df77c33d5f7b7c.jpg'
     ],
     amenities: ['Doorman', 'Indoor Lap Pool', 'Valet Parking', 'River Views'],
     rating: 4.9,
     coordinates: { lat: 40.7175, lng: -74.0062 },
-    agent: { name: 'Sarah Jenkins', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Sarah Jenkins', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-02T11:00:00Z'
   },
   {
@@ -289,15 +294,16 @@ export const US_PROPERTIES: Property[] = [
     sqft: 4600,
     type: 'house',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/03/b2/56/03b2568a22fc9202131a49f26a2dbbc2.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/92/d2/6f/92d26f8af59b26a4135ed229690bc576.jpg',
+      'https://i.pinimg.com/736x/0e/29/9c/0e299cf4b0405abcf902872152c882a6.jpg',
+      'https://i.pinimg.com/736x/e3/9f/a9/e39fa931a24505e65f3bf80c0ee46f6b.jpg'
     ],
     amenities: ['City Lights View', 'Zero-Edge Pool', 'Spa', 'Furnished'],
     rating: 4.8,
     coordinates: { lat: 34.0985, lng: -118.3842 },
-    agent: { name: 'Marcus Sterling', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Marcus Sterling', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-30T15:00:00Z'
   },
   {
@@ -313,15 +319,16 @@ export const US_PROPERTIES: Property[] = [
     sqft: 1450,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/50/a7/ed/50a7ed87c95f5b550d1fd694dde34f9c.jpg',
     images: [
-      'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/ff/e5/07/ffe50754e4631417d1c9b83afd9c97de.jpg',
+      'https://i.pinimg.com/736x/65/0b/0b/650b0b51497d0a2420a188a3808355c9.jpg',
+      'https://i.pinimg.com/736x/2d/dc/0a/2ddc0a3bddbe41f06dda34f065bfc073.jpg'
     ],
     amenities: ['Sky Spa', 'Rooftop Pool', 'Concierge', 'Valet'],
     rating: 4.7,
     coordinates: { lat: 25.7645, lng: -80.1935 },
-    agent: { name: 'Sofia Rodriguez', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Sofia Rodriguez', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-04T08:30:00Z'
   },
   {
@@ -337,15 +344,16 @@ export const US_PROPERTIES: Property[] = [
     sqft: 1650,
     type: 'loft',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/98/d2/02/98d20274ff5003fbe7dfb598a82cf9a0.jpg',
     images: [
-      'https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/c3/8f/50/c38f5053eed82a2859b4184236add48f.jpg',
+      'https://i.pinimg.com/736x/f6/2c/4b/f62c4b023b1967789c5edb9127b84bee.jpg',
+      'https://i.pinimg.com/736x/8e/4d/98/8e4d9893b35e690f63b87c89df9ba516.jpg'
     ],
     amenities: ['Sound Views', 'Exposed Beams', 'Parking', 'Fireplace'],
     rating: 4.8,
     coordinates: { lat: 47.6101, lng: -122.3421 },
-    agent: { name: 'Jennifer Wu', phone: '5241372520', image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Jennifer Wu', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-22T09:15:00Z'
   },
   {
@@ -361,15 +369,16 @@ export const US_PROPERTIES: Property[] = [
     sqft: 1200,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/8c/ca/dd/8ccaddfd0300df81b9aa642219fce342.jpg',
     images: [
-      'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/3c/22/dc/3c22dc344ca35b0896009af108541880.jpg',
+      'https://i.pinimg.com/736x/94/a9/53/94a953b3a9d9faee7d5b79e277af3428.jpg',
+      'https://i.pinimg.com/736x/2c/f9/61/2cf9611031fc4c4e6b9e6a2a9cb5bdc8.jpg'
     ],
     amenities: ['Lake View', 'Gym', 'Indoor Pool', 'Doorman'],
     rating: 4.6,
     coordinates: { lat: 41.8925, lng: -87.6178 },
-    agent: { name: 'Claire Sullivan', phone: '5241372520', image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Claire Sullivan', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-09T14:45:00Z'
   },
   {
@@ -385,15 +394,16 @@ export const US_PROPERTIES: Property[] = [
     sqft: 1750,
     type: 'penthouse',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1567496898669-ee935f5f647a?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/2b/a3/ea/2ba3eaf1401ceec39b2fd98f8a39f278.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/ba/81/c1/ba81c114cf9b742871c1ec326b8b8857.jpg',
+      'https://i.pinimg.com/736x/aa/8c/f0/aa8cf04fb4b5ea5554c2218c6ae55f75.jpg',
+      'https://i.pinimg.com/736x/5a/e8/b7/5ae8b77e02b825033a0d67b64b81a661.jpg'
     ],
     amenities: ['Strip Views', 'Spa Access', 'Valet', 'Furnished'],
     rating: 4.7,
     coordinates: { lat: 36.1075, lng: -115.1755 },
-    agent: { name: 'Tony Romano', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Tony Romano', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-19T16:00:00Z'
   },
   {
@@ -409,15 +419,16 @@ export const US_PROPERTIES: Property[] = [
     sqft: 1350,
     type: 'loft',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/ba/90/16/ba90169c7ef407cef28aed82c01a13c3.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/51/79/6e/51796ed1b8a21ce99102005030780f05.jpg',
+      'https://i.pinimg.com/736x/32/c7/59/32c7593200c6de473f6bae105a8d50e9.jpg',
+      'https://i.pinimg.com/736x/7c/83/ce/7c83ced22532b66651eaac6e12b80f20.jpg'
     ],
     amenities: ['Rooftop Lounge', 'Fitness Studio', 'Pet Friendly', 'Balcony'],
     rating: 4.8,
     coordinates: { lat: 36.1525, lng: -86.7865 },
-    agent: { name: 'Amanda Bell', phone: '5241372520', image: 'https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Amanda Bell', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-01T17:15:00Z'
   },
   {
@@ -433,15 +444,16 @@ export const US_PROPERTIES: Property[] = [
     sqft: 1250,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/fd/14/60/fd14603bb73ef8088e80d152aa7ec96e.jpg',
     images: [
-      'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/c4/3f/33/c43f339c5c37852bd6eec7909e0db38a.jpg',
+      'https://i.pinimg.com/736x/ec/07/d6/ec07d6099bf869fa44f85e2669c0f887.jpg',
+      'https://i.pinimg.com/736x/b8/9d/83/b89d835615ecdb0c865854c5015b4297.jpg'
     ],
     amenities: ['Exposed Brick', 'Storage', 'Near Transit', 'Bike Room'],
     rating: 4.6,
     coordinates: { lat: 39.7531, lng: -105.0001 },
-    agent: { name: 'Robert Miller', phone: '5241372520', image: 'https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Robert Miller', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-26T11:20:00Z'
   },
   {
@@ -457,15 +469,16 @@ export const US_PROPERTIES: Property[] = [
     sqft: 2100,
     type: 'house',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/b0/44/ad/b044ade2aec2cbc4d1d2299fae1bde91.jpg',
     images: [
-      'https://images.unsplash.com/photo-1605146769289-440113cc3d00?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/80/62/16/8062166c91834214b142695323ede094.jpg',
+      'https://i.pinimg.com/736x/eb/7e/15/eb7e15afa5f97095af76f0419cc398cd.jpg',
+      'https://i.pinimg.com/736x/8d/32/fc/8d32fc3b58eca04578b245899fc2d08d.jpg'
     ],
     amenities: ['Private Garden', 'Fireplace', 'Historic Details', 'Parking'],
     rating: 4.8,
     coordinates: { lat: 38.9095, lng: -77.0615 },
-    agent: { name: 'Eleanor Roosevelt', phone: '5241372520', image: 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Eleanor Roosevelt', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-06T10:00:00Z'
   },
   {
@@ -481,15 +494,16 @@ export const US_PROPERTIES: Property[] = [
     sqft: 1950,
     type: 'house',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/26/4a/0b/264a0b169a87c1f6ac762b3f78ce4330.jpg',
     images: [
-      'https://images.unsplash.com/photo-1523217582562-09d0def993a6?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/ac/25/b1/ac25b19fdc10867ee68139973bf17ce0.jpg',
+      'https://i.pinimg.com/736x/45/9b/ff/459bffe539168ffb7bbe298a1d924e43.jpg',
+      'https://i.pinimg.com/736x/1e/a9/8a/1ea98ac62d96a3a6c17a91f6f6414215.jpg'
     ],
     amenities: ['Walk to Beach', 'Deck', 'Outdoor Shower', 'Garage'],
     rating: 4.9,
     coordinates: { lat: 32.8565, lng: -117.2545 },
-    agent: { name: 'Jessica Torres', phone: '5241372520', image: 'https://images.unsplash.com/photo-1548142813-c348350df52b?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Jessica Torres', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1548142813-c348350df52b?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-07T13:45:00Z'
   }
 ];

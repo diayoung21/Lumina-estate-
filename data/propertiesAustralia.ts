@@ -15,16 +15,16 @@ export const AUSTRALIA_PROPERTIES: Property[] = [
     sqft: 8500,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/2e/ae/47/2eae471cf0247ac4d9fa151b563e2453.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600607687644-c7171b42498b?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/af/3d/33/af3d33910896f3bee7edd33e74b6bf79.jpg',
+      'https://i.pinimg.com/736x/61/02/78/610278d22d69d874da4b2356a94e0758.jpg',
+      'https://i.pinimg.com/736x/7a/f9/20/7af920dd85fab1e5bf452728f6fdfc8a.jpg'
     ],
     amenities: ['Harbourfront Jetty', 'Opera House Views', 'Infinity Pool', 'Wine Cellar', 'Lift'],
     rating: 5.0,
     coordinates: { lat: -33.8645, lng: 151.2515 },
-    agent: { name: 'Liam Hemsworth', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Liam Hemsworth', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-14T09:00:00Z',
     isFeatured: true
   },
@@ -41,15 +41,16 @@ export const AUSTRALIA_PROPERTIES: Property[] = [
     sqft: 9200,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/6d/77/65/6d7765cee79f586357c62779b4eb327f.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/2b/9a/de/2b9ade9c8d871fa4b8ddb35a6708efe7.jpg',
+      'https://i.pinimg.com/736x/41/f2/91/41f29102ba1b3e01b2b7c73449407f1f.jpg',
+      'https://i.pinimg.com/736x/bb/61/15/bb611528336ed7feb18da244f28b9bd4.jpg'
     ],
     amenities: ['Championship Tennis Court', '25m Heated Pool', '6-Car Garage', 'Gym'],
     rating: 4.9,
     coordinates: { lat: -37.8415, lng: 145.0125 },
-    agent: { name: 'Charlotte Murdoch', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Charlotte Murdoch', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-19T14:30:00Z'
   },
   {
@@ -65,15 +66,16 @@ export const AUSTRALIA_PROPERTIES: Property[] = [
     sqft: 5600,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1613490493576-2f5033197093?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/24/39/5a/24395ae4d3c48fe789487df64c3b0d48.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600596542815-60c37c663d1e?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/1f/3b/ce/1f3bce15f4c91496f07a502fc3f1b2d3.jpg',
+      'https://i.pinimg.com/736x/37/c9/f1/37c9f1affafc77f9d7cde7f1f9a42ac1.jpg',
+      'https://i.pinimg.com/736x/51/8a/80/518a804baa8d88d2dfe73f16091f20d2.jpg'
     ],
     amenities: ['Wategos Beachfront', 'Lighthouse Views', 'Plunge Pool', 'Rainforest Garden'],
     rating: 5.0,
     coordinates: { lat: -28.6365, lng: 153.6335 },
-    agent: { name: 'Liam Hemsworth', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Liam Hemsworth', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-25T11:00:00Z'
   },
   {
@@ -89,15 +91,16 @@ export const AUSTRALIA_PROPERTIES: Property[] = [
     sqft: 7200,
     type: 'penthouse',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/53/05/dc/5305dc3efa561c4a4189dd9d2f3535c7.jpg',
     images: [
-      'https://images.unsplash.com/photo-1574362848149-11496d93a7c7?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/13/8b/da/138bda3283b7215bcb2d36553e3bc48a.jpg',
+      'https://i.pinimg.com/736x/41/72/f7/4172f79ed98353eb0b204d41812a9336.jpg',
+      'https://i.pinimg.com/736x/08/24/32/08243284e88e38dfac01eb2a3c5edced.jpg'
     ],
     amenities: ['Private Rooftop Pool', '360 Ocean Views', 'Private Lift', 'Sauna'],
     rating: 4.8,
     coordinates: { lat: -28.0015, lng: 153.4315 },
-    agent: { name: 'Jake Sterling', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Jake Sterling', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-01T15:10:00Z'
   },
   {
@@ -113,15 +116,16 @@ export const AUSTRALIA_PROPERTIES: Property[] = [
     sqft: 7800,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/8a/ce/62/8ace62625e62b5c378a64dd73f1362ac.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/75/97/a2/7597a28128e0d29ec01429c11c66e4f4.jpg',
+      'https://i.pinimg.com/736x/36/c4/bb/36c4bb8ac3024bc73686bb72e01a6efc.jpg',
+      'https://i.pinimg.com/736x/bd/c3/7a/bdc37a0aa5a5ad9e58577c565fefacf9.jpg'
     ],
     amenities: ['Swan River Views', 'Floodlit Tennis Court', 'Wine Vault', 'Private Mooring Access'],
     rating: 4.9,
     coordinates: { lat: -31.9965, lng: 115.7985 },
-    agent: { name: 'Oliver King', phone: '5241372520', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Oliver King', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-28T10:00:00Z'
   },
   {
@@ -137,15 +141,16 @@ export const AUSTRALIA_PROPERTIES: Property[] = [
     sqft: 5100,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/f4/f0/5b/f4f05b691277f4544876edfae4139794.jpg',
     images: [
-      'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/e7/a3/69/e7a36934703197da3f11a8afa1c94984.jpg',
+      'https://i.pinimg.com/736x/df/4e/da/df4eda1d4c437b63288d1ef28e654313.jpg',
+      'https://i.pinimg.com/736x/bc/86/8c/bc868cc36d4c7ad79a7cfe38e14423c5.jpg'
     ],
     amenities: ['Private River Pontoon', 'Magnesium Pool', 'Walk to Powerhouse', 'Wine Room'],
     rating: 4.8,
     coordinates: { lat: -27.4715, lng: 153.0485 },
-    agent: { name: 'Jake Sterling', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Jake Sterling', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-04T12:30:00Z'
   },
   {
@@ -161,15 +166,16 @@ export const AUSTRALIA_PROPERTIES: Property[] = [
     sqft: 2400,
     type: 'apartment',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/7e/55/ae/7e55aeb68e568c0d95dccec8fe6b5d25.jpg',
     images: [
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/9b/8d/3b/9b8d3bc279f028e669176917989bf1d2.jpg',
+      'https://i.pinimg.com/736x/6a/d0/9a/6ad09aafd5a5a16e03e236d4d74047b0.jpg',
+      'https://i.pinimg.com/736x/bd/8f/6a/bd8f6afe0c8dbc6e5e6f9208087de5a1.jpg'
     ],
     amenities: ['Botanic Gardens Vicinity', 'Private Courtyard', 'Double Garage', 'Marble Finishes'],
     rating: 4.7,
     coordinates: { lat: -37.8365, lng: 144.9855 },
-    agent: { name: 'Charlotte Murdoch', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Charlotte Murdoch', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-22T16:00:00Z'
   },
   {
@@ -185,15 +191,16 @@ export const AUSTRALIA_PROPERTIES: Property[] = [
     sqft: 4600,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1523217582562-09d0def993a6?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/5d/c5/b4/5dc5b4719f938b857322dc59a9561509.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/db/f5/3c/dbf53cd100ea2ab9e15d74d53d2d083e.jpg',
+      'https://i.pinimg.com/736x/c8/8a/1b/c88a1b6b689c83bc9260da7f3af1a9c1.jpg',
+      'https://i.pinimg.com/736x/6f/72/8e/6f728e3b57ad8e1c59fe8b1b5938208f.jpg'
     ],
     amenities: ['20-Acre Vineyard', 'Olive Grove', 'Sandstone Homestead', 'Pool'],
     rating: 4.8,
     coordinates: { lat: -34.9385, lng: 138.7755 },
-    agent: { name: 'Oliver King', phone: '5241372520', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Oliver King', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-06T14:00:00Z'
   },
   {
@@ -209,15 +216,16 @@ export const AUSTRALIA_PROPERTIES: Property[] = [
     sqft: 2100,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1572120360610-d971b9d7767c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/d1/fd/ba/d1fdba829e49107aa26fcdda1e07f93b.jpg',
     images: [
-      'https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/ca/f4/9b/caf49b17ebfcd89decf3d4e981d434e8.jpg',
+      'https://i.pinimg.com/736x/18/6c/a6/186ca6ff299e9b9b0b3c3567978dcfc3.jpg',
+      'https://i.pinimg.com/736x/ea/b3/b6/eab3b6c03031d41e5880a1f52bc64fd0.jpg'
     ],
     amenities: ['Derwent River Views', 'Heritage Sandstone', 'Walk to Salamanca', 'Courtyard'],
     rating: 4.8,
     coordinates: { lat: -42.8905, lng: 147.3355 },
-    agent: { name: 'Charlotte Murdoch', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Charlotte Murdoch', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-30T10:00:00Z'
   },
   {
@@ -233,15 +241,16 @@ export const AUSTRALIA_PROPERTIES: Property[] = [
     sqft: 2900,
     type: 'loft',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1502005229762-ee1b2b8ab98f?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/77/df/44/77df444aefb678c190ba0a272e9f079f.jpg',
     images: [
-      'https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/15/22/ce/1522cec880eac66a42a67f953a46ed24.jpg',
+      'https://i.pinimg.com/736x/6b/74/2b/6b742b6cdc1f413ceabb07524ee910fe.jpg',
+      'https://i.pinimg.com/736x/47/04/8f/47048f9305c8323678e5c7b32426bb0b.jpg'
     ],
     amenities: ['Exposed Ironbark Beams', 'Rooftop Deck', '2-Car Garage', 'Surry Hills Dining'],
     rating: 4.9,
     coordinates: { lat: -33.8845, lng: 151.2145 },
-    agent: { name: 'Liam Hemsworth', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Liam Hemsworth', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-08T11:00:00Z'
   },
 
@@ -259,15 +268,16 @@ export const AUSTRALIA_PROPERTIES: Property[] = [
     sqft: 1900,
     type: 'penthouse',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1567496898669-ee935f5f647a?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/a5/d5/30/a5d5309e8feb5975770d920542baa2df.jpg',
     images: [
-      'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/f2/83/d5/f283d5524cb2c76574eafced44bb9b61.jpg',
+      'https://i.pinimg.com/736x/b1/f2/69/b1f269e5deadbbe82bbf6d23a3c7684f.jpg',
+      'https://i.pinimg.com/736x/71/36/b1/7136b13f83e7022aac2a2d132b32f26a.jpg'
     ],
     amenities: ['Direct Bondi Wave Views', 'Huge Terrace', 'Double Garage', 'Air Conditioning'],
     rating: 5.0,
     coordinates: { lat: -33.8915, lng: 151.2765 },
-    agent: { name: 'Liam Hemsworth', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Liam Hemsworth', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-03T09:00:00Z'
   },
   {
@@ -283,15 +293,16 @@ export const AUSTRALIA_PROPERTIES: Property[] = [
     sqft: 1300,
     type: 'loft',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1534349762913-9249d4d935b1?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/3b/95/b4/3b95b43a4d79d998c0240a002b490b7b.jpg',
     images: [
-      'https://images.unsplash.com/photo-1596277271372-b7e8006d6499?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/8b/77/86/8b77867948b6fd1acd63a2190c6ad385.jpg',
+      'https://i.pinimg.com/736x/c4/1d/be/c41dbe5f651d9a96309c013e86945fbe.jpg',
+      'https://i.pinimg.com/736x/8b/e0/68/8be0680a8206fe645451ca09d4985354.jpg'
     ],
     amenities: ['Flinders Lane Dining', 'High Ceilings', 'Steel Windows', 'Secure Access'],
     rating: 4.8,
     coordinates: { lat: -37.8165, lng: 144.9665 },
-    agent: { name: 'Charlotte Murdoch', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Charlotte Murdoch', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-26T13:40:00Z'
   },
   {
@@ -307,15 +318,16 @@ export const AUSTRALIA_PROPERTIES: Property[] = [
     sqft: 1100,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/47/f4/da/47f4da98f80b86c7df9c2348e3d4704e.jpg',
     images: [
-      'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/33/a0/1a/33a01a9a6e3db0857750d7ad5fa328c3.jpg',
+      'https://i.pinimg.com/736x/8b/3f/f1/8b3ff1a95c1c03e5da72804b44cf65ed.jpg',
+      'https://i.pinimg.com/736x/79/06/ff/7906fff99bba99aafa2144eaaab6d567.jpg'
     ],
     amenities: ['Direct Surf Views', 'Ferry to Circular Quay', 'Balcony', 'Surf Storage'],
     rating: 4.9,
     coordinates: { lat: -33.7965, lng: 151.2885 },
-    agent: { name: 'Liam Hemsworth', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Liam Hemsworth', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-05T11:00:00Z'
   },
   {
@@ -331,15 +343,16 @@ export const AUSTRALIA_PROPERTIES: Property[] = [
     sqft: 1050,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/54/4c/45/544c45041efe5ba1df1df37919c150f3.jpg',
     images: [
-      'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/69/8d/b8/698db8c0493bb413a1a10f5b544969a1.jpg',
+      'https://i.pinimg.com/736x/fd/f9/84/fdf98460e5c9bebc5678c421350d51aa.jpg',
+      'https://i.pinimg.com/736x/f7/a2/c3/f7a2c3ee48f0e416d70114eab4d30674.jpg'
     ],
     amenities: ['CBD Skyline Views', 'Rooftop Infinity Pool', 'South Bank Parklands', 'Gym'],
     rating: 4.7,
     coordinates: { lat: -27.4775, lng: 153.0195 },
-    agent: { name: 'Jake Sterling', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Jake Sterling', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-29T15:00:00Z'
   },
   {
@@ -355,15 +368,16 @@ export const AUSTRALIA_PROPERTIES: Property[] = [
     sqft: 1850,
     type: 'house',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/2d/43/a9/2d43a97002bbe8e84143c058c3d4380e.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/a3/5b/eb/a35bebf54252222e5f658ec199ab3771.jpg',
+      'https://i.pinimg.com/736x/21/21/8b/21218bca88b5f177e488d7ad2f588992.jpg',
+      'https://i.pinimg.com/736x/b3/e1/07/b3e1074fdc06ba5e9986270f381787b4.jpg'
     ],
     amenities: ['Ocean Sunsets', 'Master Deck', 'Walk to Cottesloe Beach', 'Garage'],
     rating: 4.8,
     coordinates: { lat: -31.9945, lng: 115.7515 },
-    agent: { name: 'Oliver King', phone: '5241372520', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Oliver King', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-02T16:20:00Z'
   },
   {
@@ -379,15 +393,16 @@ export const AUSTRALIA_PROPERTIES: Property[] = [
     sqft: 1600,
     type: 'house',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/eb/dd/c3/ebddc3c58c0b911337b4289bd84e9c15.jpg',
     images: [
-      'https://images.unsplash.com/photo-1605146769289-440113cc3d00?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/da/dc/03/dadc037a9945c3f3c90500e7d024376e.jpg',
+      'https://i.pinimg.com/736x/00/4c/22/004c22378a547c4eddd84c6036a941fc.jpg',
+      'https://i.pinimg.com/736x/9a/f4/8e/9af48ee38bbfa70886fb2909d3cf986a.jpg'
     ],
     amenities: ['Iron Lace Balcony', 'Courtyard Garden', 'Near Oxford St', 'Fireplaces'],
     rating: 4.8,
     coordinates: { lat: -33.8835, lng: 151.2285 },
-    agent: { name: 'Liam Hemsworth', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Liam Hemsworth', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-27T10:15:00Z'
   },
   {
@@ -403,15 +418,16 @@ export const AUSTRALIA_PROPERTIES: Property[] = [
     sqft: 950,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/a3/15/40/a3154051b1527c757ff44509bba77b45.jpg',
     images: [
-      'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/36/4b/18/364b18567a044df1dd4973180dd7487a.jpg',
+      'https://i.pinimg.com/736x/61/bb/a9/61bba9063511ab427bfb51af9f80a417.jpg',
+      'https://i.pinimg.com/736x/86/4b/8b/864b8be917bcac8484f15f57af7276b3.jpg'
     ],
     amenities: ['Bay Views', 'Balcony', 'Acland St Bakeries', 'Tram to CBD'],
     rating: 4.6,
     coordinates: { lat: -37.8685, lng: 144.9735 },
-    agent: { name: 'Charlotte Murdoch', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Charlotte Murdoch', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-07T14:00:00Z'
   },
   {
@@ -427,15 +443,16 @@ export const AUSTRALIA_PROPERTIES: Property[] = [
     sqft: 2200,
     type: 'house',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1512918760539-994c5097f3b1?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/e6/a0/28/e6a0288fae8ade774d2faf8f548d1120.jpg',
     images: [
-      'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/ac/54/c2/ac54c2983ad7f477aaffdbd76c3a1c2f.jpg',
+      'https://i.pinimg.com/736x/6b/3c/ef/6b3cef00b0f02e2caa2dd46b57cd4539.jpg',
+      'https://i.pinimg.com/736x/43/a9/10/43a9105f0e341df9a5749fddde5a8897.jpg'
     ],
     amenities: ['Private Canal Pontoon', 'Plunge Pool', 'Walk to Hastings St', 'Outdoor Kitchen'],
     rating: 5.0,
     coordinates: { lat: -26.3925, lng: 153.0885 },
-    agent: { name: 'Jake Sterling', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Jake Sterling', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-09T08:30:00Z'
   },
   {
@@ -451,15 +468,16 @@ export const AUSTRALIA_PROPERTIES: Property[] = [
     sqft: 1100,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/49/13/86/491386995a9e844d8ca4b823bce1fb37.jpg',
     images: [
-      'https://images.unsplash.com/photo-1484154218962-a1c002085d2f?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/a1/93/cb/a193cbbaeb1d49838f91237dc2862a07.jpg',
+      'https://i.pinimg.com/736x/44/dc/46/44dc46b9e079a76565b8110acfa6158b.jpg',
+      'https://i.pinimg.com/736x/19/59/fe/1959fe1e00805af34379862f615d9aa6.jpg'
     ],
     amenities: ['Lakefront Views', 'Kingston Foreshore Dining', 'Balcony', 'Secure Parking'],
     rating: 4.7,
     coordinates: { lat: -35.3135, lng: 149.1475 },
-    agent: { name: 'Charlotte Murdoch', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Charlotte Murdoch', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-31T12:00:00Z'
   },
   {
@@ -475,15 +493,16 @@ export const AUSTRALIA_PROPERTIES: Property[] = [
     sqft: 1400,
     type: 'house',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1448630360428-65456885c650?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/bc/59/18/bc5918cbb2e6f6b381201ff11c40ca77.jpg',
     images: [
-      'https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/d8/23/7d/d8237d3968ce60852aae8ef626735eab.jpg',
+      'https://i.pinimg.com/736x/cb/2f/09/cb2f09b78e019dc9d12540071f3c2b77.jpg',
+      'https://i.pinimg.com/736x/fa/81/e7/fa81e72493fde61e6c01dee432d12388.jpg'
     ],
     amenities: ['Vineyard Frontage', 'Stone Fireplace', 'Clawfoot Bath', 'Wine Cellar'],
     rating: 4.9,
     coordinates: { lat: -34.5235, lng: 138.9615 },
-    agent: { name: 'Oliver King', phone: '5241372520', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Oliver King', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-08T15:00:00Z'
   }
 ];

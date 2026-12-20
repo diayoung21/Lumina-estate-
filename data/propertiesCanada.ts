@@ -15,16 +15,16 @@ export const CANADA_PROPERTIES: Property[] = [
     sqft: 6500,
     type: 'penthouse',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/27/34/22/2734224436d88612fab3dfa9f0c9b127.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600607687644-c7171b42498b?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/42/04/04/420404a687127a9703ce66df36b1b5d3.jpg',
+      'https://i.pinimg.com/736x/c0/97/51/c097510c3a341317deb3f9b8493573b5.jpg',
+      'https://i.pinimg.com/736x/ea/e5/b8/eae5b822e4ddb1a8508172b72b8cc808.jpg'
     ],
     amenities: ['Stanley Park Views', 'Rooftop Pool', 'Private Elevator', '24h Concierge', 'Seaplane Dock Vicinity'],
     rating: 5.0,
     coordinates: { lat: 49.2885, lng: -123.1205 },
-    agent: { name: 'Marc Tremblay', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Marc Tremblay', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-15T10:00:00Z',
     isFeatured: true
   },
@@ -41,15 +41,16 @@ export const CANADA_PROPERTIES: Property[] = [
     sqft: 13500,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/66/62/82/666282349554c5436032978947ed8882.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/d6/53/ad/d653adf161d6fea436a88e7b606384f0.jpg',
+      'https://i.pinimg.com/736x/70/80/8f/70808fbbab0b5ef554a9a17f5204014b.jpg',
+      'https://i.pinimg.com/736x/65/a8/42/65a842e4e6a896a0393a1bdcc57a0a99.jpg'
     ],
     amenities: ['Indoor Swimming Pool', 'Tennis Court', 'Ballroom', '8-Car Motor Court'],
     rating: 4.9,
     coordinates: { lat: 43.7315, lng: -79.3735 },
-    agent: { name: 'Sarah Jenkins', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Sarah Jenkins', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-20T13:00:00Z'
   },
   {
@@ -65,15 +66,16 @@ export const CANADA_PROPERTIES: Property[] = [
     sqft: 7200,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/cf/ef/af/cfefaf5958771c9e4a5deb964f215047.jpg',
     images: [
-      'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/ff/13/25/ff1325ee41487fa0786900320db42651.jpg',
+      'https://i.pinimg.com/736x/9f/6b/45/9f6b459c5fdd067bd573388b6ad5e4c6.jpg',
+      'https://i.pinimg.com/736x/6b/dc/35/6bdc359367d9a385d1cb931a2217fbb3.jpg'
     ],
     amenities: ['Ski-In/Ski-Out', 'Private Gondola Access', 'Hot Tub', 'Sauna', 'Mountain Views'],
     rating: 5.0,
     coordinates: { lat: 50.1015, lng: -122.9645 },
-    agent: { name: 'Marc Tremblay', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Marc Tremblay', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-28T11:20:00Z'
   },
   {
@@ -89,15 +91,16 @@ export const CANADA_PROPERTIES: Property[] = [
     sqft: 6100,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/a3/ba/6b/a3ba6b7f2f00f0c79aa941444ae83a00.jpg',
     images: [
-      'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/13/e3/a2/13e3a23ad87abbd00f8f71f35a29e9c3.jpg',
+      'https://i.pinimg.com/736x/7b/03/70/7b0370e5c6b244002fa6a5e8f8cb1999.jpg',
+      'https://i.pinimg.com/736x/e9/48/b8/e948b8c032c2b72a4957bda22fabaefe.jpg'
     ],
     amenities: ['Mount Royal Slopes', 'Walnut Library', 'Wine Cellar', 'Heated Driveway'],
     rating: 4.8,
     coordinates: { lat: 45.4995, lng: -73.5825 },
-    agent: { name: 'Marc Tremblay', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Marc Tremblay', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-02T14:00:00Z'
   },
   {
@@ -113,15 +116,16 @@ export const CANADA_PROPERTIES: Property[] = [
     sqft: 3400,
     type: 'apartment',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/6d/8a/6a/6d8a6a51d4f00b4201163520e7f7ff25.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/47/a7/52/47a7522b3a511c8389924831ee072f60.jpg',
+      'https://i.pinimg.com/736x/d9/52/e3/d952e39c03267adaf5853fe5e1431b6d.jpg',
+      'https://i.pinimg.com/736x/52/80/e4/5280e447ba2eb45433efc7bbe866b0ef.jpg'
     ],
     amenities: ['Four Seasons Amenities', 'Valet Parking', 'Indoor Pool', 'Spa Services'],
     rating: 4.9,
     coordinates: { lat: 43.6705, lng: -79.3905 },
-    agent: { name: 'Sarah Jenkins', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Sarah Jenkins', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-24T16:00:00Z'
   },
   {
@@ -137,15 +141,16 @@ export const CANADA_PROPERTIES: Property[] = [
     sqft: 5800,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/99/92/e5/9992e5740fec72b07e0f4732ddb03cac.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/24/f8/4a/24f84a27cde8436f6a45ddbb3cf8da0c.jpg',
+      'https://i.pinimg.com/736x/7f/a5/69/7fa5693e5d8c3b7c907de44d781a935b.jpg',
+      'https://i.pinimg.com/736x/6d/d9/65/6dd965cd9ec7860ad7d8df5327b058fa.jpg'
     ],
     amenities: ['Calgary Skyline Views', 'Heated 4-Car Garage', 'Wine Cellar', 'Outdoor Firepit'],
     rating: 4.7,
     coordinates: { lat: 51.0345, lng: -114.0845 },
-    agent: { name: 'David Vance', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'David Vance', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-05T10:00:00Z'
   },
   {
@@ -161,15 +166,16 @@ export const CANADA_PROPERTIES: Property[] = [
     sqft: 2200,
     type: 'loft',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1502005229762-ee1b2b8ab98f?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/7f/21/2e/7f212e716bc16bd9d527081591eed850.jpg',
     images: [
-      'https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/3d/34/8e/3d348e59aa822524c1ebd2b1575fbd04.jpg',
+      'https://i.pinimg.com/736x/b2/34/8c/b2348ceb94df8386179865835f0b217b.jpg',
+      'https://i.pinimg.com/736x/f2/87/f2/f287f215124bde83364f41933a346638.jpg'
     ],
     amenities: ['St. Lawrence Views', 'Historic Stone Walls', 'Exposed Beams', 'Garage'],
     rating: 4.8,
     coordinates: { lat: 45.5035, lng: -73.5545 },
-    agent: { name: 'Marc Tremblay', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Marc Tremblay', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-29T12:30:00Z'
   },
   {
@@ -185,15 +191,16 @@ export const CANADA_PROPERTIES: Property[] = [
     sqft: 6300,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1523217582562-09d0def993a6?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/28/b9/47/28b947a26d055d2ee88cabd84339feb9.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/55/02/e3/5502e30205e447b2856f240b04388278.jpg',
+      'https://i.pinimg.com/736x/ae/15/17/ae1517b8fccb12e802e46c60adfa7cb4.jpg',
+      'https://i.pinimg.com/736x/72/85/25/728525bf0fa382290081daa4361cf164.jpg'
     ],
     amenities: ['Ocean Frontage', 'Private Boat Launch', 'Heated Pool', 'Cadboro Bay Views'],
     rating: 4.9,
     coordinates: { lat: 48.4415, lng: -123.2985 },
-    agent: { name: 'Marc Tremblay', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Marc Tremblay', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-07T15:00:00Z'
   },
   {
@@ -209,15 +216,16 @@ export const CANADA_PROPERTIES: Property[] = [
     sqft: 7100,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1572120360610-d971b9d7767c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/00/a1/ed/00a1ed83279481774e84b82cd8633438.jpg',
     images: [
-      'https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/18/67/f8/1867f88aa020ab7a20fb613b1ef70efb.jpg',
+      'https://i.pinimg.com/736x/2d/dd/1a/2ddd1a2a9a833dbf5bcdce0ffa077296.jpg',
+      'https://i.pinimg.com/736x/21/02/8d/21028d71d76d4d4882efd34fa522b042.jpg'
     ],
     amenities: ['1.2 Acre Grounds', 'Indoor Pool', 'Guest Wing', 'Near Rideau Hall'],
     rating: 4.8,
     coordinates: { lat: 45.4475, lng: -75.6815 },
-    agent: { name: 'Sarah Jenkins', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Sarah Jenkins', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-26T09:00:00Z'
   },
   {
@@ -233,15 +241,16 @@ export const CANADA_PROPERTIES: Property[] = [
     sqft: 4500,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1448630360428-65456885c650?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/c8/d9/f6/c8d9f6b10dfe89993e4bd7fc5b3727c1.jpg',
     images: [
-      'https://images.unsplash.com/photo-1613490493576-2f5033197093?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600596542815-60c37c663d1e?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/11/07/b9/1107b912aa9cb9fa2644b0955278977c.jpg',
+      'https://i.pinimg.com/736x/30/e5/be/30e5be8f10dfbdade8cf2edac18c33c3.jpg',
+      'https://i.pinimg.com/736x/c1/86/9a/c1869a71af1cd956381948c322dc75a8.jpg'
     ],
     amenities: ['Mount Rundle Views', 'Stone Fireplace', 'Ski Workshop', 'Cathedral Ceilings'],
     rating: 4.9,
     coordinates: { lat: 51.1815, lng: -115.5605 },
-    agent: { name: 'David Vance', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'David Vance', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-09T11:00:00Z'
   },
 
@@ -259,15 +268,16 @@ export const CANADA_PROPERTIES: Property[] = [
     sqft: 2100,
     type: 'penthouse',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1567496898669-ee935f5f647a?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/c9/87/1c/c9871cfb8f106130f54df88ab6bb9209.jpg',
     images: [
-      'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/51/e7/3c/51e73c66520bbeb557d83a5af693e5a1.jpg',
+      'https://i.pinimg.com/736x/04/36/57/043657d71e8f032fe370604f29a8bce3.jpg',
+      'https://i.pinimg.com/736x/b5/fa/a2/b5faa208aa641d225c683cea23ddaa39.jpg'
     ],
     amenities: ['False Creek Marina View', 'Rooftop Deck', 'Concierge', 'Pool & Gym'],
     rating: 4.9,
     coordinates: { lat: 49.2735, lng: -123.1195 },
-    agent: { name: 'Marc Tremblay', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Marc Tremblay', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-04T10:00:00Z'
   },
   {
@@ -283,15 +293,16 @@ export const CANADA_PROPERTIES: Property[] = [
     sqft: 1300,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/97/92/e2/9792e29dfb8fbcb76c062fe2ac40049a.jpg',
     images: [
-      'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/15/1a/1c/151a1cce32113383e9915a44bab412eb.jpg',
+      'https://i.pinimg.com/736x/4e/e0/4f/4ee04f5cb77f731612bb5c0846765a48.jpg',
+      'https://i.pinimg.com/736x/15/5e/0f/155e0f31a096778513fed1c597ba26b4.jpg'
     ],
     amenities: ['Lake Ontario Views', 'Direct PATH Access', 'Balcony', 'Fitness Centre'],
     rating: 4.7,
     coordinates: { lat: 43.6395, lng: -79.3875 },
-    agent: { name: 'Sarah Jenkins', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Sarah Jenkins', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-27T15:20:00Z'
   },
   {
@@ -307,15 +318,16 @@ export const CANADA_PROPERTIES: Property[] = [
     sqft: 1050,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/b0/6b/14/b06b145cde7e814e1e34311b72ddee3a.jpg',
     images: [
-      'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/27/d3/ad/27d3ad8e91cba6fa0eb869544253f8e0.jpg',
+      'https://i.pinimg.com/736x/18/02/b7/1802b7c78793ebb35dd58d11ea2e5304.jpg',
+      'https://i.pinimg.com/736x/31/3a/2c/313a2cfc09b0e828aca9d0abaccb07b9.jpg'
     ],
     amenities: ['Spiral Staircase', 'Rear Terrace', 'Plateau Cafes', 'Hardwood Floors'],
     rating: 4.8,
     coordinates: { lat: 45.5185, lng: -73.5715 },
-    agent: { name: 'Marc Tremblay', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Marc Tremblay', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-01T11:00:00Z'
   },
   {
@@ -331,15 +343,16 @@ export const CANADA_PROPERTIES: Property[] = [
     sqft: 1150,
     type: 'loft',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1534349762913-9249d4d935b1?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/1a/87/d3/1a87d3b4e4eaf8587cd57a7ab517f7db.jpg',
     images: [
-      'https://images.unsplash.com/photo-1596277271372-b7e8006d6499?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/ab/a7/59/aba759daf6f1d83bc6f99bc90ceb96d9.jpg',
+      'https://i.pinimg.com/736x/af/9e/a4/af9ea4b9f29a0429673063c317423dcc.jpg',
+      'https://i.pinimg.com/736x/3e/83/90/3e8390f2ba0676d739f70dea2e5063c7.jpg'
     ],
     amenities: ['Bow River Views', 'Concrete Ceilings', 'Heated Parking', 'Rooftop Lounge'],
     rating: 4.6,
     coordinates: { lat: 51.0475, lng: -114.0515 },
-    agent: { name: 'David Vance', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'David Vance', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-06T13:00:00Z'
   },
   {
@@ -355,15 +368,16 @@ export const CANADA_PROPERTIES: Property[] = [
     sqft: 2200,
     type: 'house',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/df/8b/21/df8b21fbc872229df91fdb4a7f5c6432.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/dc/da/93/dcda932b300d724b7be7b80a4217d0ae.jpg',
+      'https://i.pinimg.com/736x/58/6e/87/586e8794c73e79a0b3fd4a7f039cfc5c.jpg',
+      'https://i.pinimg.com/736x/12/f2/b6/12f2b6a950d5e623377f1f9e4187a968.jpg'
     ],
     amenities: ['Kits Beachfront', 'English Bay Views', 'Private Garden', 'Upper Deck'],
     rating: 4.9,
     coordinates: { lat: 49.2715, lng: -123.1615 },
-    agent: { name: 'Marc Tremblay', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Marc Tremblay', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-30T16:00:00Z'
   },
   {
@@ -379,15 +393,16 @@ export const CANADA_PROPERTIES: Property[] = [
     sqft: 1100,
     type: 'loft',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1505873242700-f289a29e1e0f?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/13/eb/ce/13ebce1087edddf7f649a384f533175a.jpg',
     images: [
-      'https://images.unsplash.com/photo-1534349762913-9249d4d935b1?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/fa/ff/78/faff789656d07ca42358f8928a3fe2f6.jpg',
+      'https://i.pinimg.com/736x/2e/ff/cd/2effcd2fbcbd3d164645bfa4337f93b1.jpg',
+      'https://i.pinimg.com/736x/62/ba/84/62ba84d8752ed70bc7dbc34136e21112.jpg'
     ],
     amenities: ['Distillery District', 'Timber Beams', 'Brick Walls', 'Outdoor Pool'],
     rating: 4.8,
     coordinates: { lat: 43.6505, lng: -79.3595 },
-    agent: { name: 'Sarah Jenkins', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Sarah Jenkins', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-03T14:40:00Z'
   },
   {
@@ -403,15 +418,16 @@ export const CANADA_PROPERTIES: Property[] = [
     sqft: 950,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/5d/77/bb/5d77bb61fe4d33fe6176669dbd6d8319.jpg',
     images: [
-      'https://images.unsplash.com/photo-1484154218962-a1c002085d2f?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/8c/a0/f0/8ca0f0ad7ae77f9bae3c8f05eab765f6.jpg',
+      'https://i.pinimg.com/736x/4a/6d/bc/4a6dbcc0553cebd3debd424f3bd1e21a.jpg',
+      'https://i.pinimg.com/736x/19/6b/9e/196b9e46c8b35573385cf370f18e1981.jpg'
     ],
     amenities: ['Château Frontenac Views', 'Fortified Old Town', 'Stone Walls', 'Wood Hearth'],
     rating: 4.8,
     coordinates: { lat: 46.8125, lng: -71.2085 },
-    agent: { name: 'Marc Tremblay', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Marc Tremblay', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-25T10:00:00Z'
   },
   {
@@ -427,15 +443,16 @@ export const CANADA_PROPERTIES: Property[] = [
     sqft: 1000,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/0d/b8/6a/0db86a6a8139b8b0e79f66df8e93eb71.jpg',
     images: [
-      'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/2d/a6/92/2da6920005c85087faf913647c3864c7.jpg',
+      'https://i.pinimg.com/736x/f4/d5/94/f4d5941c39694c04e3f25de8d20bb74b.jpg',
+      'https://i.pinimg.com/736x/d0/57/bd/d057bd818e59d84c481076bc7762ae88.jpg'
     ],
     amenities: ['Harbour Views', 'Halifax Boardwalk', 'Balcony', 'Underground Parking'],
     rating: 4.6,
     coordinates: { lat: 44.6465, lng: -63.5705 },
-    agent: { name: 'Sarah Jenkins', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Sarah Jenkins', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-08T09:15:00Z'
   },
   {
@@ -451,15 +468,16 @@ export const CANADA_PROPERTIES: Property[] = [
     sqft: 980,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/c2/0e/94/c20e9410af9a90c22eaabea059c1674c.jpg',
     images: [
-      'https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/9c/2b/14/9c2b145b6acc600b9f24d64270645944.jpg',
+      'https://i.pinimg.com/736x/6d/98/6e/6d986ecc2eea49c5f1dbb0eaf53638f9.jpg',
+      'https://i.pinimg.com/736x/77/e6/64/77e664c49b0fb7cb5bb02ee819014deb.jpg'
     ],
     amenities: ['Parliament Hill Views', 'ByWard Market', 'Balcony', 'Gym'],
     rating: 4.7,
     coordinates: { lat: 45.4285, lng: -75.6915 },
-    agent: { name: 'Sarah Jenkins', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Sarah Jenkins', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-31T14:00:00Z'
   },
   {
@@ -475,15 +493,16 @@ export const CANADA_PROPERTIES: Property[] = [
     sqft: 1200,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/78/70/49/7870493754f721b4455cd212b58d2894.jpg',
     images: [
-      'https://images.unsplash.com/photo-1605146769289-440113cc3d00?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/eb/60/ba/eb60ba21ae9e45fa893d644c7d71d147.jpg',
+      'https://i.pinimg.com/736x/ff/27/0b/ff270b19097046fb60398a3146d7f184.jpg',
+      'https://i.pinimg.com/736x/f2/5b/74/f25b74dc96a518389aa5e6e64724b7aa.jpg'
     ],
     amenities: ['Three Sisters Views', 'Deck Hot Tub', 'Gas Fireplace', 'Ski Storage'],
     rating: 4.9,
     coordinates: { lat: 51.0885, lng: -115.3585 },
-    agent: { name: 'David Vance', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'David Vance', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-09T12:00:00Z'
   }
 ];

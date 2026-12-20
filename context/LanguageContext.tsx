@@ -22,6 +22,7 @@ export const TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     'nav.home': 'Home',
     'nav.explore': 'Explore',
     'nav.advertise': 'Advertise',
+    'nav.payments': 'Wallet & Pay',
     'nav.admin': 'Admin',
     'nav.recentlyViewed': 'Recently Viewed',
     'nav.noRecent': 'No recent properties',
@@ -31,7 +32,7 @@ export const TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     'nav.signOut': 'Sign out',
     'nav.search': 'Search properties, countries, cities...',
     'nav.language': 'Language',
-    'nav.advertisingRoom': 'Advertising Room (USDT)',
+    'nav.advertisingRoom': 'Advertising Room',
     'nav.adminDashboard': 'Admin Dashboard',
 
     // Hero & Home
@@ -62,14 +63,14 @@ export const TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     'property.requestTour': 'Schedule a Tour',
     'property.contactAgent': 'Contact Listing Broker',
 
-    // Advertising & USDT
-    'ad.title': 'Global USDT Advertising Desk',
+    // Advertising & Payments
+    'ad.title': 'Global Advertising Desk',
     'ad.subtitle': 'Promote your luxury real estate developments, private jets, yachts, and high-net-worth services directly to global buyers.',
     'ad.createCampaign': 'Create Campaign',
-    'ad.payUSDT': 'Pay with USDT',
+    'ad.payUSDT': 'Pay with Card or Wallet',
 
     // Footer
-    'footer.tagline': 'Elevating the standard of living with curated luxury properties across international destinations and instant USDT advertising partnerships.',
+    'footer.tagline': 'Elevating the standard of living with curated luxury properties across international destinations and seamless Card & Wallet settlements.',
     'footer.discoveries': 'Global Discoveries',
     'footer.partnership': 'Partnership & Media',
     'footer.contactUs': 'Contact Us',
@@ -84,6 +85,7 @@ export const TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     'nav.home': 'Inicio',
     'nav.explore': 'Explorar',
     'nav.advertise': 'Publicidad',
+    'nav.payments': 'Billetera y Pagos',
     'nav.admin': 'Administración',
     'nav.recentlyViewed': 'Vistos recientemente',
     'nav.noRecent': 'No hay propiedades recientes',
@@ -93,7 +95,7 @@ export const TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     'nav.signOut': 'Cerrar sesión',
     'nav.search': 'Buscar propiedades, países, ciudades...',
     'nav.language': 'Idioma',
-    'nav.advertisingRoom': 'Sala de Publicidad (USDT)',
+    'nav.advertisingRoom': 'Sala de Publicidad',
     'nav.adminDashboard': 'Panel de Administración',
 
     // Hero & Home
@@ -124,14 +126,14 @@ export const TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     'property.requestTour': 'Programar una Visita',
     'property.contactAgent': 'Contactar al Agente',
 
-    // Advertising & USDT
-    'ad.title': 'Portal Global de Publicidad en USDT',
+    // Advertising & Payments
+    'ad.title': 'Portal Global de Publicidad',
     'ad.subtitle': 'Promocione sus desarrollos inmobiliarios de lujo, jets privados, yates y servicios de alto nivel directamente ante compradores globales.',
     'ad.createCampaign': 'Crear Campaña',
-    'ad.payUSDT': 'Pagar con USDT',
+    'ad.payUSDT': 'Pagar con Tarjeta o Billetera',
 
     // Footer
-    'footer.tagline': 'Elevando el estándar de vida con propiedades de lujo seleccionadas en destinos internacionales y asociaciones publicitarias instantáneas en USDT.',
+    'footer.tagline': 'Elevando el estándar de vida con propiedades de lujo seleccionadas en destinos internacionales y pagos con tarjeta y billetera.',
     'footer.discoveries': 'Descubrimientos Globales',
     'footer.partnership': 'Alianzas y Medios',
     'footer.contactUs': 'Contáctenos',
@@ -146,6 +148,7 @@ export const TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     'nav.home': 'Accueil',
     'nav.explore': 'Explorer',
     'nav.advertise': 'Publicité',
+    'nav.payments': 'Portefeuille & Paiements',
     'nav.admin': 'Administration',
     'nav.recentlyViewed': 'Vus récemment',
     'nav.noRecent': 'Aucune propriété récente',
@@ -155,7 +158,7 @@ export const TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     'nav.signOut': 'Déconnexion',
     'nav.search': 'Rechercher des propriétés, pays, villes...',
     'nav.language': 'Langue',
-    'nav.advertisingRoom': 'Espace Publicitaire (USDT)',
+    'nav.advertisingRoom': 'Espace Publicitaire',
     'nav.adminDashboard': 'Tableau de Bord Admin',
 
     // Hero & Home
@@ -186,14 +189,14 @@ export const TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     'property.requestTour': 'Planifier une Visite',
     'property.contactAgent': 'Contacter le Courtier',
 
-    // Advertising & USDT
-    'ad.title': 'Pôle Publicitaire International en USDT',
+    // Advertising & Payments
+    'ad.title': 'Pôle Publicitaire International',
     'ad.subtitle': 'Faites la promotion de vos projets immobiliers de luxe, jets privés, yachts et services haut de gamme directement auprès d’acheteurs internationaux.',
     'ad.createCampaign': 'Créer une Campagne',
-    'ad.payUSDT': 'Payer en USDT',
+    'ad.payUSDT': 'Payer par Carte ou Portefeuille',
 
     // Footer
-    'footer.tagline': 'Élever le niveau de vie avec des propriétés de luxe sélectionnées à travers des destinations internationales et des partenariats publicitaires instantanés en USDT.',
+    'footer.tagline': 'Élever le niveau de vie avec des propriétés de luxe sélectionnées à travers des destinations internationales et des paiements par carte et portefeuille.',
     'footer.discoveries': 'Découvertes Mondiales',
     'footer.partnership': 'Partenariats & Médias',
     'footer.contactUs': 'Contactez-nous',
@@ -208,6 +211,7 @@ export const TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     'nav.home': 'Startseite',
     'nav.explore': 'Entdecken',
     'nav.advertise': 'Werbung',
+    'nav.payments': 'Wallet & Zahlungen',
     'nav.admin': 'Verwaltung',
     'nav.recentlyViewed': 'Zuletzt angesehen',
     'nav.noRecent': 'Keine kürzlich angesehenen Immobilien',
@@ -217,7 +221,7 @@ export const TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     'nav.signOut': 'Abmelden',
     'nav.search': 'Immobilien, Länder, Städte suchen...',
     'nav.language': 'Sprache',
-    'nav.advertisingRoom': 'Werberaum (USDT)',
+    'nav.advertisingRoom': 'Werberaum',
     'nav.adminDashboard': 'Admin-Dashboard',
 
     // Hero & Home
@@ -248,14 +252,14 @@ export const TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     'property.requestTour': 'Besichtigung vereinbaren',
     'property.contactAgent': 'Makler kontaktieren',
 
-    // Advertising & USDT
-    'ad.title': 'Globales USDT-Werbeportal',
+    // Advertising & Payments
+    'ad.title': 'Globales Werbeportal',
     'ad.subtitle': 'Präsentieren Sie Ihre Luxusimmobilien, Privatjets, Yachten und High-End-Dienstleistungen direkt internationalen Käufern.',
     'ad.createCampaign': 'Kampagne erstellen',
-    'ad.payUSDT': 'Mit USDT bezahlen',
+    'ad.payUSDT': 'Mit Karte oder Wallet bezahlen',
 
     // Footer
-    'footer.tagline': 'Exklusiver Lebensstil mit kuratierten Luxusimmobilien an internationalen Destinationen und USDT-Werbepartnerschaften.',
+    'footer.tagline': 'Exklusiver Lebensstil mit kuratierten Luxusimmobilien an internationalen Destinationen und sicheren Karten- und Wallet-Zahlungen.',
     'footer.discoveries': 'Globale Entdeckungen',
     'footer.partnership': 'Partnerschaften & Medien',
     'footer.contactUs': 'Kontakt',

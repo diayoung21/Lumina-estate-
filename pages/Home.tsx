@@ -33,10 +33,10 @@ const Home: React.FC = () => {
           <img 
             src="/images/hero-mansion.png" 
             alt="Lumina Luxury Cliffside Estate" 
+            referrerPolicy="no-referrer"
             className="w-full h-full object-cover scale-105"
             onError={(e) => {
-              // Fallback to high-res architectural estate if local image isn't available
-              e.currentTarget.src = "https://images.unsplash.com/photo-1600596542815-60c37c663d1e?auto=format&fit=crop&w=2940&q=80";
+              e.currentTarget.src = "https://i.pinimg.com/736x/ab/d0/8a/abd08a3ad4206d556e05b17c93f9636e.jpg";
             }}
           />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/45 to-slate-950/30"></div>

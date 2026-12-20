@@ -1,15 +1,17 @@
 import React, { useState, useRef } from 'react';
 import { 
-  Megaphone, Shield, Sparkles, Check, Upload, CloudUpload, 
-  Image as ImageIcon, Globe, DollarSign, Wallet, ArrowRight, 
-  Eye, CheckCircle2, AlertCircle, HelpCircle, Layers, Star
+  Megaphone, Shield, Sparkles, Check, CloudUpload, 
+  CreditCard, Wallet, ArrowRight, 
+  Eye, CheckCircle2, Layers, Lock, RefreshCw
 } from 'lucide-react';
+import { useAuth } from '../context/AuthContext';
 import { useProperties } from '../context/PropertyContext';
 import { AD_TIERS, COUNTRIES_DATA } from '../constants';
 import { AdTier, AdCampaign } from '../types';
-import { USDTWalletModal } from '../components/USDTWalletModal';
+import { PaymentCheckoutModal } from '../components/PaymentCheckoutModal';
 
 const AdvertisingRoom: React.FC = () => {
+  const { isAuthenticated, canAccessPayments, openModal, refreshUser } = useAuth();
   const { adCampaigns, addAdCampaign } = useProperties();
   const [selectedTier, setSelectedTier] = useState<AdTier>(AD_TIERS[1]); // Default to recommended Spotlight
   const [advertiserName, setAdvertiserName] = useState('');
@@ -18,7 +20,7 @@ const AdvertisingRoom: React.FC = () => {
   const [description, setDescription] = useState('');
   const [targetLink, setTargetLink] = useState('');
   const [targetCountry, setTargetCountry] = useState('All Non-African Markets');
-  const [bannerImageUrl, setBannerImageUrl] = useState('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80');
+  const [bannerImageUrl, setBannerImageUrl] = useState('https://i.pinimg.com/736x/75/08/50/750850d82af3bd01489110636ea52d2b.jpg');
   const [bannerPreview, setBannerPreview] = useState<string | null>(null);
   const [isDragging, setIsDragging] = useState(false);
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -53,6 +55,7 @@ const AdvertisingRoom: React.FC = () => {
 
   const handleFinishRequirements = (e: React.FormEvent) => {
     e.preventDefault();
+    if (!canAccessPayments) return;
     setIsModalOpen(true);
   };
 
@@ -79,7 +82,7 @@ const AdvertisingRoom: React.FC = () => {
             Amplify Your Brand to Global Property Investors
           </h1>
           <p className="text-slate-400 mt-4 text-base sm:text-lg leading-relaxed">
-            Reach high-net-worth real estate buyers and tenants across premier non-African international markets (US, UK, France, Japan, UAE, Australia, Canada, Spain, Italy). Secure, automated USDT cryptocurrency settlement.
+            Reach high-net-worth real estate buyers and tenants across premier non-African international markets (US, UK, France, Japan, UAE, Australia, Canada, Spain, Italy). Pay securely by Credit/Debit Card or Wallet.
           </p>
         </div>
 
@@ -91,7 +94,7 @@ const AdvertisingRoom: React.FC = () => {
                 <Layers className="w-6 h-6 text-primary-400" />
                 1. Select Advertising Placement Tier
               </h2>
-              <p className="text-slate-400 text-sm mt-0.5">Transparent flat-rate pricing in USDT stablecoin</p>
+              <p className="text-slate-400 text-sm mt-0.5">Transparent flat-rate USD pricing · Pay by Card or Wallet</p>
             </div>
           </div>
 
@@ -129,10 +132,10 @@ const AdvertisingRoom: React.FC = () => {
 
                     <div className="my-6 pb-6 border-b border-slate-700/80">
                       <div className="flex items-baseline gap-2">
-                        <span className="text-4xl font-serif font-black text-emerald-400">
-                          {tier.priceUSDT}
+                        <span className="text-4xl font-serif font-black text-emerald-400 tabular-nums">
+                          ${tier.priceUSDT}
                         </span>
-                        <span className="text-lg font-bold text-slate-300">USDT</span>
+                        <span className="text-sm font-bold text-slate-300">USD · Card / Wallet</span>
                       </div>
                       <span className="text-xs text-slate-400">For {tier.durationDays} days active guaranteed run</span>
                     </div>
@@ -315,19 +318,49 @@ const AdvertisingRoom: React.FC = () => {
                 )}
               </div>
 
-              {/* End Requirements Button -> Trigger USDT Wallet */}
-              <div className="pt-4 border-t border-slate-700 flex flex-col sm:flex-row items-center justify-between gap-4">
-                <div className="text-xs text-slate-400 flex items-center gap-2">
-                  <Shield className="w-4 h-4 text-emerald-400" /> Instant activation upon USDT confirmation
-                </div>
+              {/* Checkout Button -> Only visible when Admin has enabled payment access */}
+              {canAccessPayments ? (
+                <div className="pt-4 border-t border-slate-700 flex flex-col sm:flex-row items-center justify-between gap-4">
+                  <div className="text-xs text-slate-400 flex items-center gap-2">
+                    <Shield className="w-4 h-4 text-emerald-400" /> Card, Lumina Wallet &amp; Crypto Wallet accepted
+                  </div>
 
-                <button
-                  type="submit"
-                  className="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-sm shadow-xl shadow-emerald-500/20 flex items-center justify-center gap-2 transition-all hover:scale-105 active:scale-95"
-                >
-                  <Wallet className="w-4 h-4" /> End Requirements & Pay {selectedTier.priceUSDT} USDT
-                </button>
-              </div>
+                  <button
+                    type="submit"
+                    className="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-sm shadow-xl shadow-emerald-500/20 flex items-center justify-center gap-2 transition-all hover:scale-105 active:scale-95"
+                  >
+                    <CreditCard className="w-4 h-4" /> Continue to Pay ${selectedTier.priceUSDT}
+                  </button>
+                </div>
+              ) : (
+                <div className="pt-4 border-t border-slate-700 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                  <div className="text-xs text-amber-300 flex items-center gap-2">
+                    <Lock className="w-4 h-4 shrink-0" />
+                    <span>
+                      {isAuthenticated
+                        ? 'Payment options appear once the Administrator enables payment access on your account.'
+                        : 'Sign in and receive Administrator approval to unlock campaign payment options.'}
+                    </span>
+                  </div>
+                  {!isAuthenticated ? (
+                    <button
+                      type="button"
+                      onClick={openModal}
+                      className="px-6 py-2.5 rounded-xl bg-white text-slate-900 font-bold text-xs hover:bg-slate-200 transition-colors shrink-0"
+                    >
+                      Sign In
+                    </button>
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={() => refreshUser()}
+                      className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl bg-slate-700 hover:bg-slate-600 text-white font-semibold text-xs transition-colors shrink-0"
+                    >
+                      <RefreshCw className="w-3.5 h-3.5" /> Check Access
+                    </button>
+                  )}
+                </div>
+              )}
 
             </form>
           </div>
@@ -385,13 +418,13 @@ const AdvertisingRoom: React.FC = () => {
               {/* Info checklist */}
               <div className="mt-6 space-y-2.5 text-xs text-slate-400">
                 <div className="flex items-center gap-2">
-                  <Check className="w-3.5 h-3.5 text-emerald-400" /> Target only non-African global luxury investors
+                  <Check className="w-3.5 h-3.5 text-emerald-400" /> Target global luxury property buyers & renters
                 </div>
                 <div className="flex items-center gap-2">
-                  <Check className="w-3.5 h-3.5 text-emerald-400" /> Multi-chain USDT support (TRC20, ERC20, BEP20, Polygon)
+                  <Check className="w-3.5 h-3.5 text-emerald-400" /> Pay via Credit/Debit Card, Lumina Wallet, or Crypto Wallet
                 </div>
                 <div className="flex items-center gap-2">
-                  <Check className="w-3.5 h-3.5 text-emerald-400" /> Live analytics and click tracking included
+                  <Check className="w-3.5 h-3.5 text-emerald-400" /> Admin-verified activation & live placement visibility
                 </div>
               </div>
 
@@ -439,9 +472,16 @@ const AdvertisingRoom: React.FC = () => {
                     </div>
                     <p className="text-xs text-slate-400 truncate mt-0.5">{camp.advertiserName}</p>
                     <div className="flex items-center justify-between text-[11px] text-slate-400 mt-1">
-                      <span>{camp.priceUSDT} USDT on {camp.network}</span>
+                      <span className="tabular-nums">
+                        ${camp.amountUSD || camp.priceUSDT} USD &middot;{' '}
+                        {camp.paymentMethod === 'card'
+                          ? `${camp.cardBrand || 'Card'} •••• ${camp.cardLast4 || ''}`
+                          : camp.paymentMethod === 'lumina_wallet'
+                          ? 'Lumina Wallet'
+                          : `Wallet (${camp.network})`}
+                      </span>
                       <span className="font-mono text-[10px] text-slate-500 truncate max-w-[120px]">
-                        {camp.txHash?.slice(0, 10)}...
+                        {camp.txHash?.slice(0, 12)}
                       </span>
                     </div>
                   </div>
@@ -453,22 +493,24 @@ const AdvertisingRoom: React.FC = () => {
 
       </div>
 
-      {/* USDT Payment Modal */}
-      <USDTWalletModal
-        isOpen={isModalOpen}
-        onClose={() => setIsModalOpen(false)}
-        tier={selectedTier}
-        campaignData={{
-          advertiserName: advertiserName || 'Independent Luxury Broker',
-          email: email || 'contact@brokerage.com',
-          title: title || 'Exclusive International Residence Showcase',
-          description: description || 'Prime real estate portfolio for high-net-worth investors.',
-          bannerImageUrl,
-          targetLink: targetLink || 'https://luminaestates.luxury',
-          targetCountry
-        }}
-        onPaymentSuccess={handlePaymentSuccess}
-      />
+      {/* Card & Wallet Payment Modal */}
+      {canAccessPayments && (
+        <PaymentCheckoutModal
+          isOpen={isModalOpen}
+          onClose={() => setIsModalOpen(false)}
+          tier={selectedTier}
+          campaignData={{
+            advertiserName: advertiserName || 'Independent Luxury Broker',
+            email: email || 'contact@brokerage.com',
+            title: title || 'Exclusive International Residence Showcase',
+            description: description || 'Prime real estate portfolio for high-net-worth investors.',
+            bannerImageUrl,
+            targetLink: targetLink || 'https://luminaestates.luxury',
+            targetCountry
+          }}
+          onPaymentSuccess={handlePaymentSuccess}
+        />
+      )}
     </div>
   );
 };

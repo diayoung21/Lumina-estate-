@@ -85,7 +85,9 @@ const PropertyCard: React.FC<PropertyCardProps> = ({ property }) => {
             src={property.imageUrl}
             alt={property.title}
             loading="lazy"
+            referrerPolicy="no-referrer"
             onLoad={() => setImageLoaded(true)}
+            onError={() => setImageLoaded(true)}
             className={`w-full h-full object-cover transform transition-all duration-700 group-hover:scale-110 ${imageLoaded ? 'opacity-100 scale-100' : 'opacity-0 scale-105'}`}
           />
           

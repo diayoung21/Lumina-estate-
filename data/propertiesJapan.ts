@@ -15,16 +15,16 @@ export const JAPAN_PROPERTIES: Property[] = [
     sqft: 4500,
     type: 'penthouse',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/36/9c/a6/369ca694429b41d2e63be8833037f92b.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/f9/09/1e/f9091ec299feb1926d9342c11533b4d3.jpg',
+      'https://i.pinimg.com/736x/58/dc/17/58dc170ed74ae5380fed65d17c7802ec.jpg',
+      'https://i.pinimg.com/736x/c4/f4/13/c4f4130d8ca7dd2b731b97a63eb07979.jpg'
     ],
     amenities: ['Tokyo Tower View', 'Private Onsen', '24h Bilingual Concierge', 'Spa & Fitness', 'Wine Vault'],
     rating: 5.0,
     coordinates: { lat: 35.6628, lng: 139.7314 },
-    agent: { name: 'Kenji Sato', phone: '5241372520', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Kenji Sato', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-15T09:00:00Z',
     isFeatured: true
   },
@@ -41,16 +41,16 @@ export const JAPAN_PROPERTIES: Property[] = [
     sqft: 5200,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/a7/74/fb/a774fb4b39dce170fc4f9e77c2321346.jpg',
     images: [
-      'https://images.unsplash.com/photo-1528164344705-475426879c0d?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/53/e0/6a/53e06a93c0e9aaec97115c53482cc138.jpg',
+      'https://i.pinimg.com/736x/17/8d/eb/178deb17a5cff0bca9d460fa3414a57c.jpg',
+      'https://i.pinimg.com/736x/5d/b4/8f/5db48f38fc40b8349fcabc2ae68b5326.jpg'
     ],
     amenities: ['Japanese Stroll Garden', 'Tea Ceremony Pavilion', 'Hinoki Cypress Bath', 'Temple Vicinity'],
     rating: 5.0,
     coordinates: { lat: 35.0115, lng: 135.7945 },
-    agent: { name: 'Yoko Tanaka', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Yoko Tanaka', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-20T11:00:00Z'
   },
   {
@@ -66,15 +66,16 @@ export const JAPAN_PROPERTIES: Property[] = [
     sqft: 4800,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/43/fa/4c/43fa4c84606be39f9e77ddeaa95dc76d.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/20/11/58/201158f9bac338c243c9095ceb59fa1f.jpg',
+      'https://i.pinimg.com/736x/59/42/b2/5942b2dd721de5755852a2b90aa516b6.jpg',
+      'https://i.pinimg.com/736x/fb/ef/8e/fbef8eeaf0e7ef1a9ba269df1271599e.jpg'
     ],
     amenities: ['Bamboo Atrium', 'Concrete Architecture', 'Underground Garage', 'Smart Automation'],
     rating: 4.9,
     coordinates: { lat: 35.6635, lng: 139.7155 },
-    agent: { name: 'Kenji Sato', phone: '5241372520', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Kenji Sato', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-28T14:30:00Z'
   },
   {
@@ -90,15 +91,16 @@ export const JAPAN_PROPERTIES: Property[] = [
     sqft: 4900,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/31/6f/dc/316fdcfa72d15d3786a957ee1ca02d59.jpg',
     images: [
-      'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/8a/e6/d6/8ae6d6ead632e91d9900206c57918700.jpg',
+      'https://i.pinimg.com/736x/20/44/96/204496d285bff7cd0fe20f4c5eeac503.jpg',
+      'https://i.pinimg.com/736x/bd/60/1e/bd601ecd4094f9383eaaab5c93142f64.jpg'
     ],
     amenities: ['Mount Yotei View', 'Private Natural Onsen', 'Ski Room', 'Heated Driveway'],
     rating: 5.0,
     coordinates: { lat: 42.8625, lng: 140.7015 },
-    agent: { name: 'Daiki Takahashi', phone: '5241372520', image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Daiki Takahashi', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-02T10:00:00Z'
   },
   {
@@ -114,15 +116,16 @@ export const JAPAN_PROPERTIES: Property[] = [
     sqft: 1800,
     type: 'apartment',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/0f/6e/2f/0f6e2f35af284f965567961da2f11b6b.jpg',
     images: [
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/72/4b/ac/724bac508910c7cc84f396d4a252a422.jpg',
+      'https://i.pinimg.com/736x/5e/54/d0/5e54d0f41286875e59057733ba925147.jpg',
+      'https://i.pinimg.com/736x/18/83/5c/18835ccb6e48b70689ec3d1e1d3cdc48.jpg'
     ],
     amenities: ['River Views', 'Sky Salon', '24h Concierge', 'Guest Suites'],
     rating: 4.8,
     coordinates: { lat: 34.6935, lng: 135.5015 },
-    agent: { name: 'Yoko Tanaka', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Yoko Tanaka', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-24T15:00:00Z'
   },
   {
@@ -138,15 +141,16 @@ export const JAPAN_PROPERTIES: Property[] = [
     sqft: 3600,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/29/37/d3/2937d36886ccffd8f8552122e28c2ae6.jpg',
     images: [
-      'https://images.unsplash.com/photo-1613490493576-2f5033197093?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/9e/0e/7c/9e0e7c784ac46302ecbbddc2365a17ff.jpg',
+      'https://i.pinimg.com/736x/ec/45/5c/ec455c67f79e97fc348c14b7753ab4cb.jpg',
+      'https://i.pinimg.com/736x/47/85/40/478540ce910b1ac52a7ae5f433b6075e.jpg'
     ],
     amenities: ['Direct Beach Access', 'Ocean Infinity Pool', 'Jacuzzi', 'Tropical Landscaping'],
     rating: 4.9,
     coordinates: { lat: 26.4955, lng: 127.8545 },
-    agent: { name: 'Daiki Takahashi', phone: '5241372520', image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Daiki Takahashi', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-05T12:00:00Z'
   },
   {
@@ -162,15 +166,16 @@ export const JAPAN_PROPERTIES: Property[] = [
     sqft: 2100,
     type: 'penthouse',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1567496898669-ee935f5f647a?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/e7/1b/56/e71b56fb14d12ff4d7a841ec28bd510e.jpg',
     images: [
-      'https://images.unsplash.com/photo-1574362848149-11496d93a7c7?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/06/ca/c9/06cac94f826ba8799e35a881e6ca4a01.jpg',
+      'https://i.pinimg.com/736x/46/1a/32/461a3284058c7a2f3d40dd62bb1dfcef.jpg',
+      'https://i.pinimg.com/736x/9c/80/89/9c808913e76e39427c1acf075ae80a86.jpg'
     ],
     amenities: ['Bay Bridge View', 'Balcony', 'Fitness Club', '24h Security'],
     rating: 4.7,
     coordinates: { lat: 35.4575, lng: 139.6325 },
-    agent: { name: 'Kenji Sato', phone: '5241372520', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Kenji Sato', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-29T10:30:00Z'
   },
   {
@@ -186,15 +191,16 @@ export const JAPAN_PROPERTIES: Property[] = [
     sqft: 3200,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1523217582562-09d0def993a6?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/a0/cf/b1/a0cfb1b760cd99a74e19b41bbefaa8a1.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/99/24/24/992424af75403edf3b17680dd8095e05.jpg',
+      'https://i.pinimg.com/736x/d5/88/6e/d5886e83c9e37a05e259b9418909d18b.jpg',
+      'https://i.pinimg.com/736x/81/b7/df/81b7dfeef3f27c25bec507a59893efa0.jpg'
     ],
     amenities: ['Forest Setting', 'Finnish Sauna', 'Wood Hearth', 'Heated Floors'],
     rating: 4.8,
     coordinates: { lat: 36.3485, lng: 138.6355 },
-    agent: { name: 'Daiki Takahashi', phone: '5241372520', image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Daiki Takahashi', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-07T16:00:00Z'
   },
   {
@@ -210,15 +216,16 @@ export const JAPAN_PROPERTIES: Property[] = [
     sqft: 5800,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/37/01/11/37011116a3af70d17c8796e4d51a792d.jpg',
     images: [
-      'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/c5/12/99/c5129953c5dc3e6034683dd7bf95fc9b.jpg',
+      'https://i.pinimg.com/736x/8b/63/c9/8b63c97592613be03f3b522185c70693.jpg',
+      'https://i.pinimg.com/736x/7e/b9/dd/7eb9ddc73e86155efd7222bbd686fffb.jpg'
     ],
     amenities: ['Osaka Bay View', 'Tea Garden', 'Wine Cellar', 'Gated Privacy'],
     rating: 4.9,
     coordinates: { lat: 34.7485, lng: 135.3085 },
-    agent: { name: 'Yoko Tanaka', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Yoko Tanaka', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-26T13:00:00Z'
   },
   {
@@ -234,15 +241,16 @@ export const JAPAN_PROPERTIES: Property[] = [
     sqft: 1650,
     type: 'loft',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1502005229762-ee1b2b8ab98f?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/18/82/cf/1882cf8f5483afafbc9b0aa505bdd6d8.jpg',
     images: [
-      'https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/2b/4f/86/2b4f8689f8a04a69168d2156091a95ae.jpg',
+      'https://i.pinimg.com/736x/6d/04/96/6d049664c7b130d0178af5cef7d3d026.jpg',
+      'https://i.pinimg.com/736x/13/69/43/136943d619520b7bbb2672bb64ea8e64.jpg'
     ],
     amenities: ['Private Courtyard', 'High Ceilings', 'Walk to T-Site', 'Underground Storage'],
     rating: 4.9,
     coordinates: { lat: 35.6495, lng: 139.7025 },
-    agent: { name: 'Kenji Sato', phone: '5241372520', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Kenji Sato', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-09T11:20:00Z'
   },
 
@@ -260,15 +268,16 @@ export const JAPAN_PROPERTIES: Property[] = [
     sqft: 1100,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/af/98/8e/af988ee266fb1d2c12b2b2ecc2911b05.jpg',
     images: [
-      'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/03/a6/d4/03a6d4556a01877b4e40864e2442b3e7.jpg',
+      'https://i.pinimg.com/736x/78/77/2b/78772b069d4a526c58d35fa1196ef7ab.jpg',
+      'https://i.pinimg.com/736x/85/63/58/856358d1837bdd584c56c42f09a09cfb.jpg'
     ],
     amenities: ['Skyscraper Views', '24h Concierge', 'Gym & Lounge', 'Furnished'],
     rating: 4.8,
     coordinates: { lat: 35.6915, lng: 139.6969 },
-    agent: { name: 'Kenji Sato', phone: '5241372520', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Kenji Sato', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-04T12:00:00Z'
   },
   {
@@ -284,15 +293,16 @@ export const JAPAN_PROPERTIES: Property[] = [
     sqft: 950,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/25/7b/3e/257b3e8900f893618351b5dbcc7459cf.jpg',
     images: [
-      'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/53/4c/50/534c507e903a7d5912c94d3ab3bd55d7.jpg',
+      'https://i.pinimg.com/736x/ab/36/95/ab369588f30517c9dac40064b7268bb3.jpg',
+      'https://i.pinimg.com/736x/28/7a/2a/287a2a4b647ee51b2fa6537e553f68b5.jpg'
     ],
     amenities: ['Omotesando Location', 'Floor-to-Ceiling Windows', 'Floor Heating', 'Pet Friendly'],
     rating: 4.7,
     coordinates: { lat: 35.6665, lng: 139.7085 },
-    agent: { name: 'Kenji Sato', phone: '5241372520', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Kenji Sato', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-26T15:00:00Z'
   },
   {
@@ -308,15 +318,16 @@ export const JAPAN_PROPERTIES: Property[] = [
     sqft: 1450,
     type: 'house',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/2e/7d/92/2e7d92a2613f9e6a81f355431dd5cd99.jpg',
     images: [
-      'https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1528164344705-475426879c0d?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/e8/7e/0a/e87e0a70e418aecc8ddee9ed88f941d9.jpg',
+      'https://i.pinimg.com/736x/27/72/67/2772676e276b27f3736194e6f1194fdd.jpg',
+      'https://i.pinimg.com/736x/a5/10/01/a51001dcd0e2eda545442a45c6c1fa9a.jpg'
     ],
     amenities: ['Historic Machiya', 'Cedar Hinoki Tub', 'Rock Garden', 'Gion Historic District'],
     rating: 5.0,
     coordinates: { lat: 35.0035, lng: 135.7765 },
-    agent: { name: 'Yoko Tanaka', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Yoko Tanaka', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-01T09:30:00Z'
   },
   {
@@ -332,15 +343,16 @@ export const JAPAN_PROPERTIES: Property[] = [
     sqft: 1850,
     type: 'penthouse',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/f2/b3/8f/f2b38f078734eb7f92df4226a6430ec5.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687644-c7171b42498b?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/b1/1e/59/b11e59487d105befa6671c7dec838f22.jpg',
+      'https://i.pinimg.com/736x/48/5f/af/485fafa5a61e3fc36f581c67565ac10d.jpg',
+      'https://i.pinimg.com/736x/58/54/28/58542876ec80487c5fb415f13d96ae27.jpg'
     ],
     amenities: ['Tokyo Tower View', 'Wooden Terrace', 'Wine Fridge', 'Floor Heating'],
     rating: 4.9,
     coordinates: { lat: 35.6555, lng: 139.7345 },
-    agent: { name: 'Kenji Sato', phone: '5241372520', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Kenji Sato', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-08T10:00:00Z'
   },
   {
@@ -356,15 +368,16 @@ export const JAPAN_PROPERTIES: Property[] = [
     sqft: 1050,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/14/02/85/140285bc3dc1da6793b5dc6636b98b9c.jpg',
     images: [
-      'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/cc/4a/9d/cc4a9de7f4ad753a90c14fd83450c20e.jpg',
+      'https://i.pinimg.com/736x/86/6f/62/866f6290df6530641b5f6b12ecd0bdaf.jpg',
+      'https://i.pinimg.com/736x/67/89/da/6789daec54ab146f7bdace4ece21f228.jpg'
     ],
     amenities: ['Direct Station Access', 'Sky Garden', '24h Concierge', 'Gym'],
     rating: 4.7,
     coordinates: { lat: 34.7035, lng: 135.4955 },
-    agent: { name: 'Yoko Tanaka', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Yoko Tanaka', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-29T14:00:00Z'
   },
   {
@@ -380,15 +393,16 @@ export const JAPAN_PROPERTIES: Property[] = [
     sqft: 850,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/8e/29/db/8e29db7af772dfc1e5bdb31bb38e63b9.jpg',
     images: [
-      'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/64/b8/bd/64b8bd117af526ef4062410ae3ba5658.jpg',
+      'https://i.pinimg.com/736x/85/a8/5b/85a85b720ef500bda5eea3603e53b28b.jpg',
+      'https://i.pinimg.com/736x/b8/87/c4/b887c42e74b7c9b724f085bbc90a3533.jpg'
     ],
     amenities: ['Ohori Park Views', 'Balcony', 'Underground Parking', 'Subway Access'],
     rating: 4.8,
     coordinates: { lat: 33.5865, lng: 130.3765 },
-    agent: { name: 'Daiki Takahashi', phone: '5241372520', image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Daiki Takahashi', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-06T16:00:00Z'
   },
   {
@@ -404,15 +418,16 @@ export const JAPAN_PROPERTIES: Property[] = [
     sqft: 900,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/6c/d2/ff/6cd2ff238d1c8e26ea30b1cfaa1947f9.jpg',
     images: [
-      'https://images.unsplash.com/photo-1484154218962-a1c002085d2f?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/bb/54/d7/bb54d72c59e55ab00cc31a36d9ae4f7b.jpg',
+      'https://i.pinimg.com/736x/9d/9c/53/9d9c537ab1294ad5a19eab7c553add60.jpg',
+      'https://i.pinimg.com/736x/ec/25/5d/ec255d34b3e791042bccf81f31a1e151.jpg'
     ],
     amenities: ['Bay Views', 'Veranda Balcony', 'Historic District', 'Walk to Sannomiya'],
     rating: 4.6,
     coordinates: { lat: 34.7005, lng: 135.1905 },
-    agent: { name: 'Yoko Tanaka', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Yoko Tanaka', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-22T11:00:00Z'
   },
   {
@@ -428,15 +443,16 @@ export const JAPAN_PROPERTIES: Property[] = [
     sqft: 2200,
     type: 'house',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1448630360428-65456885c650?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/28/42/dd/2842dd2cc15c3f35f8389da1235a2f47.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/c5/71/36/c571369fb4c0d6dc2a294289a729802c.jpg',
+      'https://i.pinimg.com/736x/a4/8c/76/a48c7643049011c60b70bfc7a0ee335d.jpg',
+      'https://i.pinimg.com/736x/7c/e7/bb/7ce7bb5a4aa1282fd4a71b850cba57c5.jpg'
     ],
     amenities: ['Forest Frontage', 'Heated Garage', 'Wood Stove', 'Floor Heating'],
     rating: 4.8,
     coordinates: { lat: 43.0535, lng: 141.3175 },
-    agent: { name: 'Daiki Takahashi', phone: '5241372520', image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Daiki Takahashi', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-03T13:00:00Z'
   },
   {
@@ -452,15 +468,16 @@ export const JAPAN_PROPERTIES: Property[] = [
     sqft: 1000,
     type: 'loft',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1534349762913-9249d4d935b1?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/c7/79/96/c77996facb29729ec54dda1a043f8b82.jpg',
     images: [
-      'https://images.unsplash.com/photo-1596277271372-b7e8006d6499?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/9e/0e/8d/9e0e8d7f17179fffb8bdca50488bafce.jpg',
+      'https://i.pinimg.com/736x/2f/11/67/2f11674442f04d4d18a4ef2ec48d2d53.jpg',
+      'https://i.pinimg.com/736x/dc/54/aa/dc54aaf4c41d49c557c82f1bacdab8c5.jpg'
     ],
     amenities: ['Cherry Blossom River View', 'High Ceilings', 'Balcony', 'Nakameguro Vibe'],
     rating: 4.9,
     coordinates: { lat: 35.6445, lng: 139.6985 },
-    agent: { name: 'Kenji Sato', phone: '5241372520', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Kenji Sato', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-07T08:30:00Z'
   },
   {
@@ -476,15 +493,16 @@ export const JAPAN_PROPERTIES: Property[] = [
     sqft: 1550,
     type: 'house',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1572120360610-d971b9d7767c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/52/4c/e3/524ce35e097d72690100206273bcc89c.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1605146769289-440113cc3d00?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/15/11/e2/1511e25ba11c2e930901749a413d0696.jpg',
+      'https://i.pinimg.com/736x/81/78/99/8178996762f696b86c84a2f5e3c6263f.jpg',
+      'https://i.pinimg.com/736x/d1/fb/08/d1fb08b416dc1131ead2aace51ff8621.jpg'
     ],
     amenities: ['Inland Sea Views', 'Outdoor Hinoki Tub', 'Cedar Deck', 'Garden'],
     rating: 4.8,
     coordinates: { lat: 34.3125, lng: 132.3045 },
-    agent: { name: 'Daiki Takahashi', phone: '5241372520', image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Daiki Takahashi', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-31T11:45:00Z'
   }
 ];

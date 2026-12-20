@@ -49,7 +49,11 @@ const AIConcierge: React.FC<AIConciergeProps> = ({ onApplyFilters }) => {
         onApplyFilters(result.filters);
       }
     } catch (error) {
-      setMessages(prev => [...prev, { role: 'ai', text: "I'm having trouble connecting right now. Please try searching manually!" }]);
+      const errorMessage =
+        error instanceof Error && error.message
+          ? error.message
+          : "I'm having trouble connecting right now. Please try searching manually!";
+      setMessages(prev => [...prev, { role: 'ai', text: errorMessage }]);
     } finally {
       setLoading(false);
     }

@@ -15,16 +15,16 @@ export const UAE_PROPERTIES: Property[] = [
     sqft: 14500,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/d9/a1/9f/d9a19f81d052d559f10dbade9afe5fb6.jpg',
     images: [
-      'https://images.unsplash.com/photo-1613490493576-2f5033197093?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600596542815-60c37c663d1e?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/b4/1d/c4/b41dc4cef766f43ee5b70bc5a404bc4f.jpg',
+      'https://i.pinimg.com/736x/63/c0/72/63c07226ffb6b0850ecea106a02058df.jpg',
+      'https://i.pinimg.com/736x/03/26/ad/0326ad8f7dd2436e7acfd7600212dae3.jpg'
     ],
     amenities: ['Private Beach', 'Infinity Pool', 'Snow Room Spa', '10-Car Gallery', 'Cinema'],
     rating: 5.0,
     coordinates: { lat: 25.1124, lng: 55.1389 },
-    agent: { name: 'Rashid Al-Maktoum', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Rashid Al-Maktoum', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-12T08:00:00Z',
     isFeatured: true
   },
@@ -41,15 +41,16 @@ export const UAE_PROPERTIES: Property[] = [
     sqft: 8200,
     type: 'penthouse',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/34/d2/73/34d2738dcf9e2df5a7e86652c64723df.jpg',
     images: [
-      'https://images.unsplash.com/photo-1574362848149-11496d93a7c7?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600607687644-c7171b42498b?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/73/41/57/73415756639faa65e0295b10fdc1fa13.jpg',
+      'https://i.pinimg.com/736x/bc/ca/67/bcca6712e976e592531adb22deab75e9.jpg',
+      'https://i.pinimg.com/736x/13/1f/05/131f057ea7a354d462fb2ae7a48ee3e0.jpg'
     ],
     amenities: ['Fountain Views', 'Armani Casa Interior', 'Private Sky Pool', 'Valet & Concierge'],
     rating: 5.0,
     coordinates: { lat: 25.1972, lng: 55.2744 },
-    agent: { name: 'Layla Al-Hashimi', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Layla Al-Hashimi', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-18T14:00:00Z'
   },
   {
@@ -65,15 +66,16 @@ export const UAE_PROPERTIES: Property[] = [
     sqft: 12800,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/9e/b3/65/9eb365a51f3b3f9bd8f19e9b12663f42.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/e0/dd/c3/e0ddc35a4923ac6ee67088f7681b3a3a.jpg',
+      'https://i.pinimg.com/736x/62/d1/c1/62d1c1fffaa4d8aa14251aae00af6f05.jpg',
+      'https://i.pinimg.com/736x/72/47/0c/72470c085a0f02a9986c2738cd8e5d1a.jpg'
     ],
     amenities: ['Golf Course Frontage', 'Resort Pool', 'Staff Quarters', 'Smart Automation'],
     rating: 4.9,
     coordinates: { lat: 25.0685, lng: 55.1725 },
-    agent: { name: 'Rashid Al-Maktoum', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Rashid Al-Maktoum', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-26T10:30:00Z'
   },
   {
@@ -89,15 +91,16 @@ export const UAE_PROPERTIES: Property[] = [
     sqft: 9800,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/63/2a/62/632a62f0dff943ce998fe49bb2012fce.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/6c/cd/f7/6ccdf7107e0886153066d284ccddee61.jpg',
+      'https://i.pinimg.com/736x/0a/58/cd/0a58cdea98423f246cb627f1f35db86c.jpg',
+      'https://i.pinimg.com/736x/f1/f7/1e/f1f71ea38728340cec9bbe1394cb6cc1.jpg'
     ],
     amenities: ['Direct Saadiyat Beach', 'Near Louvre Abu Dhabi', 'Infinity Pool', 'Observatory'],
     rating: 4.9,
     coordinates: { lat: 24.5365, lng: 54.4325 },
-    agent: { name: 'Zayed Al-Nahyan', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Zayed Al-Nahyan', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-01T15:00:00Z'
   },
   {
@@ -113,15 +116,16 @@ export const UAE_PROPERTIES: Property[] = [
     sqft: 6100,
     type: 'penthouse',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1567496898669-ee935f5f647a?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/2a/08/9d/2a089d556344812fe58670cfde6c8cac.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/bd/ac/3f/bdac3f467741136eb50fe8fc1d960ad4.jpg',
+      'https://i.pinimg.com/736x/93/51/1e/93511e3c7a5376e6dbdeb3451aa4ea7c.jpg',
+      'https://i.pinimg.com/736x/32/28/3a/32283a7b1eae5a6a6b71b1d1c06e927f.jpg'
     ],
     amenities: ['Marina Views', 'Private Roof Pool', 'Yacht Berth Option', 'Valet'],
     rating: 4.8,
     coordinates: { lat: 25.0785, lng: 55.1395 },
-    agent: { name: 'Layla Al-Hashimi', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Layla Al-Hashimi', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-29T11:00:00Z'
   },
   {
@@ -137,15 +141,16 @@ export const UAE_PROPERTIES: Property[] = [
     sqft: 7500,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1523217582562-09d0def993a6?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/2c/d9/3d/2cd93da87a9a0d94ffdc1096da989d68.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/3f/d6/77/3fd6774b20162979e16a589cfabb41fc.jpg',
+      'https://i.pinimg.com/736x/0b/e0/5a/0be05ae0d80124e9ab34e8ce03d04dbe.jpg',
+      'https://i.pinimg.com/736x/91/98/aa/9198aaf0680f5246fa1caa06de0227c6.jpg'
     ],
     amenities: ['Botanical Garden Setting', 'Natural Pool', 'Rooftop Lounge', 'Organic Farm Access'],
     rating: 4.9,
     coordinates: { lat: 25.1055, lng: 55.3185 },
-    agent: { name: 'Rashid Al-Maktoum', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Rashid Al-Maktoum', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-04T13:45:00Z'
   },
   {
@@ -161,15 +166,16 @@ export const UAE_PROPERTIES: Property[] = [
     sqft: 5300,
     type: 'apartment',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/1c/0f/9f/1c0f9f7042d4b479760508623afaa302.jpg',
     images: [
-      'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/c4/b1/cb/c4b1cb1ce0803aa6c4ace475d446d367.jpg',
+      'https://i.pinimg.com/736x/97/d4/ca/97d4caef735102db0aa2f13a5fee192b.jpg',
+      'https://i.pinimg.com/736x/60/2c/02/602c020cc35b6c0a30926c75374283da.jpg'
     ],
     amenities: ['Dorchester Services', 'Private Beach Club', 'Vitality Pool', 'Private Jetty'],
     rating: 5.0,
     coordinates: { lat: 25.1025, lng: 55.1585 },
-    agent: { name: 'Layla Al-Hashimi', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Layla Al-Hashimi', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-06T10:00:00Z'
   },
   {
@@ -185,15 +191,16 @@ export const UAE_PROPERTIES: Property[] = [
     sqft: 5400,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/35/a7/e6/35a7e66e71e593a231bd3eb5467306f9.jpg',
     images: [
-      'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/11/5e/d8/115ed80a1abf4ac6403beda400d03712.jpg',
+      'https://i.pinimg.com/736x/ca/9c/ab/ca9cabf4d15ce40d0eac98ca832a41e2.jpg',
+      'https://i.pinimg.com/736x/a2/fd/b1/a2fdb15a8f5fdf6d5fdada387796305b.jpg'
     ],
     amenities: ['Marina Frontage', 'Private Yacht Slip', 'Pool', 'Smart Security'],
     rating: 4.7,
     coordinates: { lat: 24.4985, lng: 54.6055 },
-    agent: { name: 'Zayed Al-Nahyan', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Zayed Al-Nahyan', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-22T14:10:00Z'
   },
   {
@@ -209,15 +216,16 @@ export const UAE_PROPERTIES: Property[] = [
     sqft: 3400,
     type: 'loft',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1502005229762-ee1b2b8ab98f?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/b6/99/00/b699007ce11a7957a153ae13406f7c32.jpg',
     images: [
-      'https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/e2/b1/a3/e2b1a3a18e955406f98b97b065442dd4.jpg',
+      'https://i.pinimg.com/736x/f2/6f/a3/f26fa31a74bf4169a1994226ae979199.jpg',
+      'https://i.pinimg.com/736x/3a/40/79/3a4079b2a28ad990f3774ff9fca2b2e1.jpg'
     ],
     amenities: ['DIFC Art District', 'Private Lift', 'Gallery Lighting', 'Valet Parking'],
     rating: 4.8,
     coordinates: { lat: 25.2155, lng: 55.2815 },
-    agent: { name: 'Layla Al-Hashimi', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Layla Al-Hashimi', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-08T16:00:00Z'
   },
   {
@@ -233,15 +241,16 @@ export const UAE_PROPERTIES: Property[] = [
     sqft: 13200,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/74/e8/4a/74e84a4491ed07b3183987231be38da0.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/4a/be/ef/4abeef3933824e0df9d390cce5815a86.jpg',
+      'https://i.pinimg.com/736x/ed/c1/ed/edc1ed727784df6bb4aac5979612f389.jpg',
+      'https://i.pinimg.com/736x/3d/f9/90/3df99096587312f426e3be10f413aca9.jpg'
     ],
     amenities: ['Private Beach Cove', 'Bulgari Marina Access', 'Infinity Pool', 'Staff Suites'],
     rating: 5.0,
     coordinates: { lat: 25.2055, lng: 55.2285 },
-    agent: { name: 'Rashid Al-Maktoum', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Rashid Al-Maktoum', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-31T09:00:00Z'
   },
 
@@ -259,15 +268,16 @@ export const UAE_PROPERTIES: Property[] = [
     sqft: 1650,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/ae/ae/35/aeae35e9dd047ff4ab7b302728a5b67e.jpg',
     images: [
-      'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/01/9f/a1/019fa127502ba0a3c70c951ee7f13dab.jpg',
+      'https://i.pinimg.com/736x/29/82/ad/2982addd110bf0a1dae5ccebad041065.jpg',
+      'https://i.pinimg.com/736x/fb/32/27/fb3227a1d3765b94578c1514f9e26fb2.jpg'
     ],
     amenities: ['Burj Khalifa Views', 'Opera District', 'Infinity Pool', 'Valet Parking'],
     rating: 4.9,
     coordinates: { lat: 25.1935, lng: 55.2715 },
-    agent: { name: 'Layla Al-Hashimi', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Layla Al-Hashimi', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-05T09:00:00Z'
   },
   {
@@ -283,15 +293,16 @@ export const UAE_PROPERTIES: Property[] = [
     sqft: 1300,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/95/62/e7/9562e78804bd4b74c58c835a9ad9e8da.jpg',
     images: [
-      'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/d7/69/d8/d769d82c0a31fa3c552773d95d9f0945.jpg',
+      'https://i.pinimg.com/736x/2c/5a/f4/2c5af4d6eb20fa4e6611f6736c8edd2a.jpg',
+      'https://i.pinimg.com/736x/fa/b9/68/fab968c357e4a424c978602c9918e673.jpg'
     ],
     amenities: ['Beach Access', 'Resort Pools', 'Gym', 'Balcony'],
     rating: 4.8,
     coordinates: { lat: 25.1185, lng: 55.1455 },
-    agent: { name: 'Rashid Al-Maktoum', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Rashid Al-Maktoum', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-27T12:00:00Z'
   },
   {
@@ -307,15 +318,16 @@ export const UAE_PROPERTIES: Property[] = [
     sqft: 1250,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/57/ef/af/57efafdefafdade76aba161ba1634484.jpg',
     images: [
-      'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/76/9d/61/769d6121b339d4720f1b148f8a5fb26d.jpg',
+      'https://i.pinimg.com/736x/2a/92/0d/2a920d9f4cb53f40bdde16a84cbabdfe.jpg',
+      'https://i.pinimg.com/736x/43/2d/2c/432d2cf18f497d7897623ed04a1bceba.jpg'
     ],
     amenities: ['Marina Views', 'Infinity Pool', 'Spa', 'Furnished'],
     rating: 4.7,
     coordinates: { lat: 25.0865, lng: 55.1445 },
-    agent: { name: 'Layla Al-Hashimi', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Layla Al-Hashimi', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-02T15:30:00Z'
   },
   {
@@ -331,15 +343,16 @@ export const UAE_PROPERTIES: Property[] = [
     sqft: 3600,
     type: 'penthouse',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/63/79/a3/6379a30c6738c6e4a725e38b343a20a6.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687644-c7171b42498b?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/db/a7/03/dba7033800054f20e69991871c18df47.jpg',
+      'https://i.pinimg.com/736x/03/8f/08/038f0845f73ae7ad4f94314dda0704a6.jpg',
+      'https://i.pinimg.com/736x/73/6b/a6/736ba66afe2c281cf96a4b9a2b8b6e7e.jpg'
     ],
     amenities: ['Ain Dubai View', 'Private Jacuzzi', 'Direct Beach', 'Walk to JBR'],
     rating: 4.9,
     coordinates: { lat: 25.0745, lng: 55.1315 },
-    agent: { name: 'Rashid Al-Maktoum', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Rashid Al-Maktoum', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-07T11:15:00Z'
   },
   {
@@ -355,15 +368,16 @@ export const UAE_PROPERTIES: Property[] = [
     sqft: 1950,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/2b/41/6f/2b416f3c743bb00a2c39e2e4608a5d48.jpg',
     images: [
-      'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/88/f1/b9/88f1b95d34e9fd493690ec0943d23023.jpg',
+      'https://i.pinimg.com/736x/3f/7e/f1/3f7ef156af823da52a983a19b599cc21.jpg',
+      'https://i.pinimg.com/736x/e7/e5/9e/e7e59ed603a1a85274d6bb213e5980f6.jpg'
     ],
     amenities: ['Corniche Views', 'Olympic Pool', 'Tennis Court', 'Underground Parking'],
     rating: 4.6,
     coordinates: { lat: 24.4715, lng: 54.3415 },
-    agent: { name: 'Zayed Al-Nahyan', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Zayed Al-Nahyan', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-25T16:00:00Z'
   },
   {
@@ -379,15 +393,16 @@ export const UAE_PROPERTIES: Property[] = [
     sqft: 1400,
     type: 'loft',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1534349762913-9249d4d935b1?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/23/4d/72/234d72037408988e527134c4c68ac13e.jpg',
     images: [
-      'https://images.unsplash.com/photo-1596277271372-b7e8006d6499?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/4f/e8/62/4fe8620c0f3393248540c928c289a7a7.jpg',
+      'https://i.pinimg.com/736x/05/5a/c8/055ac8348f21c4b840eeaae2076a56aa.jpg',
+      'https://i.pinimg.com/736x/3c/3e/63/3c3e6322bd465bc2f50a9cadbb147999.jpg'
     ],
     amenities: ['Canal Frontage', 'Double Height Ceilings', 'Pool & Gym', 'Covered Parking'],
     rating: 4.8,
     coordinates: { lat: 25.1845, lng: 55.2685 },
-    agent: { name: 'Layla Al-Hashimi', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Layla Al-Hashimi', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-03T10:00:00Z'
   },
   {
@@ -403,15 +418,16 @@ export const UAE_PROPERTIES: Property[] = [
     sqft: 4200,
     type: 'house',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/e8/38/bd/e838bdb3cc7f3ed6cea9ebc4148cdec8.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/77/5f/1d/775f1da32935dddaa96c01cdc42be606.jpg',
+      'https://i.pinimg.com/736x/cb/47/6b/cb476bdece7aab71ad9531cde9d18b9a.jpg',
+      'https://i.pinimg.com/736x/62/29/8c/62298cc2865a94b0f613b0fd9738b006.jpg'
     ],
     amenities: ['Golf Course Views', 'Private Pool', 'Maid\'s Room', 'Gated Community'],
     rating: 4.8,
     coordinates: { lat: 25.1225, lng: 55.2515 },
-    agent: { name: 'Rashid Al-Maktoum', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Rashid Al-Maktoum', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-30T14:30:00Z'
   },
   {
@@ -427,15 +443,16 @@ export const UAE_PROPERTIES: Property[] = [
     sqft: 1500,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/3e/05/e8/3e05e8e48e27692b1567cfcf602accf6.jpg',
     images: [
-      'https://images.unsplash.com/photo-1484154218962-a1c002085d2f?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/75/f2/3f/75f23f7cd5976da2bf55b8c94449571f.jpg',
+      'https://i.pinimg.com/736x/a4/8b/fc/a48bfc046fd1f3565147842dd17c38bc.jpg',
+      'https://i.pinimg.com/736x/3d/24/00/3d2400d1e392bf6494f6ff188b08eb48.jpg'
     ],
     amenities: ['City Walk Shopping', 'Smart Home', 'Pool & Gym', 'Covered Parking'],
     rating: 4.7,
     coordinates: { lat: 25.2085, lng: 55.2635 },
-    agent: { name: 'Layla Al-Hashimi', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Layla Al-Hashimi', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-08T13:00:00Z'
   },
   {
@@ -451,15 +468,16 @@ export const UAE_PROPERTIES: Property[] = [
     sqft: 1200,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1502005229762-ee1b2b8ab98f?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/3d/b8/f9/3db8f934066139aa0ba4b20f2660f3b0.jpg',
     images: [
-      'https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/79/ea/39/79ea39ec1c24fafd57c3671ebc523cae.jpg',
+      'https://i.pinimg.com/736x/a4/c6/9d/a4c69d3ec683d5d4dde7aed1bf57dcc9.jpg',
+      'https://i.pinimg.com/736x/9f/71/c5/9f71c5943a9883cb30bc45feb7b3d8ff.jpg'
     ],
     amenities: ['Sea Views', '50m Pool', 'Shopping Mall Connected', 'Gym'],
     rating: 4.6,
     coordinates: { lat: 24.4935, lng: 54.4085 },
-    agent: { name: 'Zayed Al-Nahyan', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Zayed Al-Nahyan', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-28T10:15:00Z'
   },
   {
@@ -475,15 +493,16 @@ export const UAE_PROPERTIES: Property[] = [
     sqft: 4800,
     type: 'house',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1572120360610-d971b9d7767c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/7c/12/ab/7c12aba463fe8b880e23f5f408924a3b.jpg',
     images: [
-      'https://images.unsplash.com/photo-1605146769289-440113cc3d00?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/c5/65/1c/c5651c74975dc18e6aa557d611fd389a.jpg',
+      'https://i.pinimg.com/736x/e3/23/eb/e323eb404bec2f598397e47ed2116d29.jpg',
+      'https://i.pinimg.com/736x/63/0e/06/630e06a8a2d25c858a92c9f584b1e01f.jpg'
     ],
     amenities: ['Crystal Lagoon Access', 'Private Pool', 'Lagoon Boardwalk', 'Gated Security'],
     rating: 4.9,
     coordinates: { lat: 25.1635, lng: 55.2985 },
-    agent: { name: 'Rashid Al-Maktoum', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Rashid Al-Maktoum', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-09T15:00:00Z'
   }
 ];

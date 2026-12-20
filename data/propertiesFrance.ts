@@ -15,16 +15,16 @@ export const FRANCE_PROPERTIES: Property[] = [
     sqft: 3800,
     type: 'apartment',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/18/dc/a4/18dca4ed37366255a723d468f058ac18.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/76/9e/de/769ede762004d47b85a5bdbed8d94045.jpg',
+      'https://i.pinimg.com/736x/59/73/3b/59733b1fa1504c597b7b3320dbebdbd3.jpg',
+      'https://i.pinimg.com/736x/cd/36/a9/cd36a9ffb54c1805e0eda6adabf65d66.jpg'
     ],
     amenities: ['Eiffel Tower View', 'Staff Studio', 'Gilded Moldings', 'Concierge', 'Wine Cellar'],
     rating: 5.0,
     coordinates: { lat: 48.8665, lng: 2.3085 },
-    agent: { name: 'Jean-Luc Dubois', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Jean-Luc Dubois', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-16T11:00:00Z',
     isFeatured: true
   },
@@ -41,16 +41,16 @@ export const FRANCE_PROPERTIES: Property[] = [
     sqft: 6800,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/77/be/83/77be8390f9b19fc65ae69cf1524f7287.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600607687644-c7171b42498b?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/7d/97/a1/7d97a1c3c70c1c08dd72cd4b4b45e8e2.jpg',
+      'https://i.pinimg.com/736x/fc/5f/42/fc5f4211f16772d8e36900f0c1809e01.jpg',
+      'https://i.pinimg.com/736x/c7/e9/43/c7e94301e2093e3107b86a538a8a9215.jpg'
     ],
     amenities: ['Private Sea Access', 'Infinity Pool', 'Caretaker House', 'Helipad Access'],
     rating: 4.9,
     coordinates: { lat: 43.5515, lng: 7.1325 },
-    agent: { name: 'Camille Laurent', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Camille Laurent', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-20T15:30:00Z'
   },
   {
@@ -66,16 +66,16 @@ export const FRANCE_PROPERTIES: Property[] = [
     sqft: 5200,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/a2/1b/d8/a21bd8c06bf29bf920a8a83ecae340f7.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/2f/fc/b5/2ffcb5e572670feb06e2adae650bb581.jpg',
+      'https://i.pinimg.com/736x/a1/a9/2b/a1a92b3504189d84ef85a5954559cceb.jpg',
+      'https://i.pinimg.com/736x/78/97/83/789783d3d5954c020a5667f85d9bcb64.jpg'
     ],
     amenities: ['Mont Blanc Views', 'Indoor Pool', 'Hammam', 'Cinema', 'Ski Room'],
     rating: 4.9,
     coordinates: { lat: 45.9385, lng: 6.8855 },
-    agent: { name: 'Henri Moreau', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Henri Moreau', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-25T10:00:00Z'
   },
   {
@@ -91,15 +91,16 @@ export const FRANCE_PROPERTIES: Property[] = [
     sqft: 2200,
     type: 'penthouse',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/d0/fe/da/d0feda210ff19a713506c5ff5d0eea9b.jpg',
     images: [
-      'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/1b/c3/26/1bc32674d71f9e64d8bada511e09314b.jpg',
+      'https://i.pinimg.com/736x/51/6f/66/516f66fb13404f36374875a7faccf320.jpg',
+      'https://i.pinimg.com/736x/bc/fa/e5/bcfae5d28f573e625f35a014098675cb.jpg'
     ],
     amenities: ['Atelier Glass Ceiling', 'Terrace', 'Air Conditioning', 'Elevator'],
     rating: 4.8,
     coordinates: { lat: 48.8545, lng: 2.3365 },
-    agent: { name: 'Jean-Luc Dubois', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Jean-Luc Dubois', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-01T14:20:00Z'
   },
   {
@@ -115,15 +116,16 @@ export const FRANCE_PROPERTIES: Property[] = [
     sqft: 5100,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1523217582562-09d0def993a6?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/c4/e8/25/c4e825c664dbcfc8894b61800aee7026.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/bb/2a/4a/bb2a4aad18d0d189ac190a21e0c8658f.jpg',
+      'https://i.pinimg.com/736x/58/ba/4d/58ba4dcdfe87cadfe0e1234cd9dc068a.jpg',
+      'https://i.pinimg.com/736x/31/61/2c/31612c1545ac17a3b40b6b2a86a9ae6f.jpg'
     ],
     amenities: ['Lavender Fields', 'Heated Pool', 'Olive Grove', 'AOC Vineyard'],
     rating: 5.0,
     coordinates: { lat: 43.9115, lng: 5.2015 },
-    agent: { name: 'Camille Laurent', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Camille Laurent', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-29T12:00:00Z'
   },
   {
@@ -139,15 +141,16 @@ export const FRANCE_PROPERTIES: Property[] = [
     sqft: 1850,
     type: 'apartment',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1567496898669-ee935f5f647a?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/0b/66/cc/0b66cc97ecaa33a9d912d61148399d61.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/5c/64/b9/5c64b9e990ee051c1ef766366926dbe6.jpg',
+      'https://i.pinimg.com/736x/07/9e/d7/079ed735264d75f7c5758edc04140dee.jpg',
+      'https://i.pinimg.com/736x/e3/05/da/e305da59ab2cfe8087bc40b3c0d21fa9.jpg'
     ],
     amenities: ['Seafront Balcony', 'Croisette Location', '24h Concierge', 'Garage'],
     rating: 4.8,
     coordinates: { lat: 43.5505, lng: 7.0255 },
-    agent: { name: 'Camille Laurent', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Camille Laurent', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-05T09:30:00Z'
   },
   {
@@ -163,15 +166,16 @@ export const FRANCE_PROPERTIES: Property[] = [
     sqft: 4400,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/66/03/80/6603802ba708abc49931bf293faed278.jpg',
     images: [
-      'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/c2/1f/1e/c21f1e696bc24bb36758e861be0b3dcd.jpg',
+      'https://i.pinimg.com/736x/ac/a5/1d/aca51d673302871fc91fc7bafda1e453.jpg',
+      'https://i.pinimg.com/736x/83/5d/e6/835de689fd00b87982d90c2cee348277.jpg'
     ],
     amenities: ['Courtyard Garden', 'Vaulted Cellar', 'Period Moldings', 'Garage'],
     rating: 4.7,
     coordinates: { lat: 44.8425, lng: -0.5785 },
-    agent: { name: 'Marc Delacroix', phone: '5241372520', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Marc Delacroix', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-22T16:00:00Z'
   },
   {
@@ -187,15 +191,16 @@ export const FRANCE_PROPERTIES: Property[] = [
     sqft: 1900,
     type: 'loft',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1502005229762-ee1b2b8ab98f?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/e5/ff/3c/e5ff3c00d963dcc9d7b49e624f7f59f8.jpg',
     images: [
-      'https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/78/82/7f/78827fbbdc0226713709e122ad225f0d.jpg',
+      'https://i.pinimg.com/736x/ab/7a/f8/ab7af88b90c1d36c899603c805bf2f8a.jpg',
+      'https://i.pinimg.com/736x/d7/6f/e7/d76fe74b7cc21e0fe16354eaf6ff9f0f.jpg'
     ],
     amenities: ['Silk Atelier Heritage', 'River Views', 'High Ceilings', 'Mezzanine'],
     rating: 4.8,
     coordinates: { lat: 45.7705, lng: 4.8315 },
-    agent: { name: 'Marc Delacroix', phone: '5241372520', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Marc Delacroix', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-08T11:45:00Z'
   },
   {
@@ -211,15 +216,16 @@ export const FRANCE_PROPERTIES: Property[] = [
     sqft: 3600,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1613490493576-2f5033197093?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/b0/c5/0e/b0c50e8ae7de969201f7b3bfc9687801.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600596542815-60c37c663d1e?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/59/23/e6/5923e6a786671a7e512d1ed20793d121.jpg',
+      'https://i.pinimg.com/736x/da/c7/d0/dac7d053dd6e1e453891ae00772c5c35.jpg',
+      'https://i.pinimg.com/736x/59/70/cc/5970cc18475de7e909d9196435063814.jpg'
     ],
     amenities: ['Walk to Club 55', 'Heated Pool', 'Guest House', 'Security System'],
     rating: 4.9,
     coordinates: { lat: 43.2455, lng: 6.6625 },
-    agent: { name: 'Camille Laurent', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Camille Laurent', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-03T13:10:00Z'
   },
   {
@@ -235,15 +241,16 @@ export const FRANCE_PROPERTIES: Property[] = [
     sqft: 2800,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1572120360610-d971b9d7767c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/b2/c5/98/b2c59814e2a4598d554605d5d78e8135.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/0f/84/1f/0f841f2c4afdd1982062771693e58550.jpg',
+      'https://i.pinimg.com/736x/c8/ba/94/c8ba948cdd7634bec0eadb780653d1ac.jpg',
+      'https://i.pinimg.com/736x/85/53/9c/85539c89737698d98bcdfdf8346cb899.jpg'
     ],
     amenities: ['Canal Terrace', 'Half-Timbered Heritage', 'Wine Cellar', 'Fireplaces'],
     rating: 4.8,
     coordinates: { lat: 48.5815, lng: 7.7415 },
-    agent: { name: 'Henri Moreau', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Henri Moreau', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-30T10:00:00Z'
   },
 
@@ -261,15 +268,16 @@ export const FRANCE_PROPERTIES: Property[] = [
     sqft: 1600,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/22/57/5c/22575c9579cf1f7089b9017f83670cf6.jpg',
     images: [
-      'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/04/bb/cb/04bbcbef952a2e76d35015a595f8edd0.jpg',
+      'https://i.pinimg.com/736x/75/cd/1c/75cd1c95d1b5cfec321b27cc5c9d279b.jpg',
+      'https://i.pinimg.com/736x/79/43/97/794397c0238ec96b887e9896a1a979ec.jpg'
     ],
     amenities: ['Front-Row Eiffel View', 'Balcony', 'Concierge', 'Air Conditioning'],
     rating: 5.0,
     coordinates: { lat: 48.8595, lng: 2.2989 },
-    agent: { name: 'Jean-Luc Dubois', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Jean-Luc Dubois', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-04T08:00:00Z'
   },
   {
@@ -285,15 +293,16 @@ export const FRANCE_PROPERTIES: Property[] = [
     sqft: 980,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/8b/c7/93/8bc793ec837d588f792b6ce1a7963822.jpg',
     images: [
-      'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/2f/e3/f5/2fe3f5753edd3c55d12dfe08791f2a71.jpg',
+      'https://i.pinimg.com/736x/15/9f/69/159f69818034a1a080e737341b69a0a4.jpg',
+      'https://i.pinimg.com/736x/36/83/c2/3683c23bc470bb0daeb1b76854411943.jpg'
     ],
     amenities: ['Cobbled Courtyard', 'Exposed Stone', 'Designer Furnished', 'Walk to Place des Vosges'],
     rating: 4.8,
     coordinates: { lat: 48.8575, lng: 2.3615 },
-    agent: { name: 'Jean-Luc Dubois', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Jean-Luc Dubois', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-27T14:15:00Z'
   },
   {
@@ -309,15 +318,16 @@ export const FRANCE_PROPERTIES: Property[] = [
     sqft: 1100,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/4e/8f/a0/4e8fa0e96ab2050eb853e0440484cb4a.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/87/2f/ca/872fca31411875276c0388c11bb57e00.jpg',
+      'https://i.pinimg.com/736x/ec/fb/13/ecfb13eb5f0cc87d87808937aa657ccc.jpg',
+      'https://i.pinimg.com/736x/85/87/35/8587358cc1aa326740c530fb8c2ee5a2.jpg'
     ],
     amenities: ['Sea Terrace', 'Promenade des Anglais', 'Air Conditioning', 'Elevator'],
     rating: 4.9,
     coordinates: { lat: 43.6945, lng: 7.2515 },
-    agent: { name: 'Camille Laurent', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Camille Laurent', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-06T11:00:00Z'
   },
   {
@@ -333,15 +343,16 @@ export const FRANCE_PROPERTIES: Property[] = [
     sqft: 850,
     type: 'loft',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1502005229762-ee1b2b8ab98f?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/62/84/79/6284795bc8123f70cd88af631ea1a66d.jpg',
     images: [
-      'https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/00/90/26/0090261035a5b8e4b53e7b45b6752ba5.jpg',
+      'https://i.pinimg.com/736x/a9/8c/ad/a98cad553c096000f57ffaded5608f29.jpg',
+      'https://i.pinimg.com/736x/3b/0a/a8/3b0aa8db6588d6e2ccfd6995494ff8de.jpg'
     ],
     amenities: ['Rooftop Views', 'Atelier Glass', 'Historic Montmartre', 'Fireplace'],
     rating: 4.7,
     coordinates: { lat: 48.8875, lng: 2.3365 },
-    agent: { name: 'Jean-Luc Dubois', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Jean-Luc Dubois', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-24T16:40:00Z'
   },
   {
@@ -357,15 +368,16 @@ export const FRANCE_PROPERTIES: Property[] = [
     sqft: 1700,
     type: 'penthouse',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1567496898669-ee935f5f647a?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/dc/77/6a/dc776a2710c6ab2154373bd5107f37d7.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/e0/7e/a0/e07ea02a6ddd90478349f56544565cfc.jpg',
+      'https://i.pinimg.com/736x/77/4f/88/774f88c939a71ff96e280a169346327a.jpg',
+      'https://i.pinimg.com/736x/ca/af/9c/caaf9c2356f3cec2ce06deb505fa0665.jpg'
     ],
     amenities: ['Private Jacuzzi', 'Wrap-Around Deck', 'Sea Views', 'Garage'],
     rating: 4.9,
     coordinates: { lat: 43.5385, lng: 7.0375 },
-    agent: { name: 'Camille Laurent', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Camille Laurent', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-08T15:20:00Z'
   },
   {
@@ -381,15 +393,16 @@ export const FRANCE_PROPERTIES: Property[] = [
     sqft: 2600,
     type: 'house',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1448630360428-65456885c650?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/84/e9/02/84e9026ae76e2b37aa3ac395efc71b9b.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/aa/66/d9/aa66d920fbc122ba78dbc219e5fa22ef.jpg',
+      'https://i.pinimg.com/736x/3e/a2/0c/3ea20c2fa1b3d4885c8b0906c803d057.jpg',
+      'https://i.pinimg.com/736x/d3/2c/f6/d32cf6a0ac44907524daf64f8c30e6cc.jpg'
     ],
     amenities: ['Cedar Hot Tub', 'Sauna', 'Ski Storage', 'Fireplace'],
     rating: 4.8,
     coordinates: { lat: 45.8565, lng: 6.6215 },
-    agent: { name: 'Henri Moreau', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Henri Moreau', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-20T12:00:00Z'
   },
   {
@@ -405,15 +418,16 @@ export const FRANCE_PROPERTIES: Property[] = [
     sqft: 1350,
     type: 'loft',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/1f/19/e2/1f19e231c3aaae5c674ffd3e817fc9b4.jpg',
     images: [
-      'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/3c/60/f6/3c60f684188c59a787b398fecaed4ab7.jpg',
+      'https://i.pinimg.com/736x/29/47/f9/2947f964f818852a7d710704f1cb4c6a.jpg',
+      'https://i.pinimg.com/736x/7b/c4/12/7bc412f733a0563dab2f4e5440d54991.jpg'
     ],
     amenities: ['Private Plunge Pool', 'Wine Cellar', 'Chartrons District', 'Exposed Stone'],
     rating: 4.7,
     coordinates: { lat: 44.8515, lng: -0.5705 },
-    agent: { name: 'Marc Delacroix', phone: '5241372520', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Marc Delacroix', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-01T10:00:00Z'
   },
   {
@@ -429,15 +443,16 @@ export const FRANCE_PROPERTIES: Property[] = [
     sqft: 1150,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/d6/85/52/d685521d1947174fc2fdcd0dc019d877.jpg',
     images: [
-      'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/ff/56/b0/ff56b0e63ae6706e4a2a14a1f8757858.jpg',
+      'https://i.pinimg.com/736x/8c/f5/be/8cf5be344c8e34db8d6273fc7c6566b5.jpg',
+      'https://i.pinimg.com/736x/8b/2a/0e/8b2a0e824ed7cafb97656aef07b7c026.jpg'
     ],
     amenities: ['Cours Mirabeau View', 'Marble Fireplace', 'High Ceilings', 'Historic Building'],
     rating: 4.8,
     coordinates: { lat: 43.5265, lng: 5.4475 },
-    agent: { name: 'Camille Laurent', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Camille Laurent', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-29T16:00:00Z'
   },
   {
@@ -453,15 +468,16 @@ export const FRANCE_PROPERTIES: Property[] = [
     sqft: 1200,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/fa/bc/b5/fabcb555cfd3387931f4a650817d3925.jpg',
     images: [
-      'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/95/00/e8/9500e8ce8ef5b5c5e6b88834207ca181.jpg',
+      'https://i.pinimg.com/736x/10/d7/6f/10d76ffa31fe5e9c4014afd2a9cf32f4.jpg',
+      'https://i.pinimg.com/736x/f2/a2/21/f2a2212a2fa1b80b687766adbe0ae027.jpg'
     ],
     amenities: ['Seine River Frontage', 'Ile Saint-Louis', 'Historic Beams', 'Elevator'],
     rating: 5.0,
     coordinates: { lat: 48.8525, lng: 2.3585 },
-    agent: { name: 'Jean-Luc Dubois', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Jean-Luc Dubois', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-09T09:30:00Z'
   },
   {
@@ -477,15 +493,16 @@ export const FRANCE_PROPERTIES: Property[] = [
     sqft: 1800,
     type: 'house',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/d5/fd/fe/d5fdfe8b6a20cb62f04d51ccc5e4cd11.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687644-c7171b42498b?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/61/dd/7b/61dd7bd77de588505e6893430f5c3bf5.jpg',
+      'https://i.pinimg.com/736x/50/e3/1e/50e31e933bf2288df99f181b07b03da6.jpg',
+      'https://i.pinimg.com/736x/cb/b4/d0/cbb4d0b818b7f2370b7eb1d3ffa96142.jpg'
     ],
     amenities: ['Cliffside Sea View', 'Heated Pool', 'Terrace', 'Garage'],
     rating: 4.8,
     coordinates: { lat: 43.2795, lng: 5.3565 },
-    agent: { name: 'Marc Delacroix', phone: '5241372520', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Marc Delacroix', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-07T14:00:00Z'
   }
 ];

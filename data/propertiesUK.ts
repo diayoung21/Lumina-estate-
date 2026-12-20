@@ -15,16 +15,16 @@ export const UK_PROPERTIES: Property[] = [
     sqft: 4200,
     type: 'apartment',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/84/16/5f/84165fcfd9f5ffd654fb681f5219b6f8.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/6a/dd/65/6add654dc0064d42f696a3c5ecca7888.jpg',
+      'https://i.pinimg.com/736x/fe/0e/33/fe0e337033af4e38f02704a343928c44.jpg',
+      'https://i.pinimg.com/736x/f5/0a/be/f50abe1dcf8a0734633adda19f06ac74.jpg'
     ],
     amenities: ['Hyde Park Views', 'Mandarin Oriental Concierge', 'Valet', 'Pool & Spa'],
     rating: 5.0,
     coordinates: { lat: 51.5019, lng: -0.1605 },
-    agent: { name: 'Victoria Sterling', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Victoria Sterling', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-14T10:00:00Z',
     isFeatured: true
   },
@@ -41,16 +41,16 @@ export const UK_PROPERTIES: Property[] = [
     sqft: 8500,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/9a/20/dc/9a20dc412e75ff05e9c1acecdb3c5296.jpg',
     images: [
-      'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/0c/86/d7/0c86d78194d869eefdf947f7d18885e6.jpg',
+      'https://i.pinimg.com/736x/ce/4e/4a/ce4e4aeafde8e2c76bb53537e610e0c9.jpg',
+      'https://i.pinimg.com/736x/98/23/bd/9823bdf5400f893ccb81f7c959ae5399.jpg'
     ],
     amenities: ['Private Mews', 'Passenger Lift', 'Walled Garden', 'Wine Cellar'],
     rating: 4.9,
     coordinates: { lat: 51.5115, lng: -0.1545 },
-    agent: { name: 'Alistair Montgomery', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Alistair Montgomery', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-18T14:00:00Z'
   },
   {
@@ -66,16 +66,16 @@ export const UK_PROPERTIES: Property[] = [
     sqft: 7900,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/e3/41/65/e341659ed0c55b54a39f4b2dd335f21a.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/af/88/4e/af884e6ef941605cb25b95227ff8e4b7.jpg',
+      'https://i.pinimg.com/736x/95/d2/8b/95d28b43243a27f5ae1c955020ddfdcc.jpg',
+      'https://i.pinimg.com/736x/83/34/29/833429a0c8774a0d40e7522b146f45a7.jpg'
     ],
     amenities: ['15 Acres Land', 'Stables', 'Tennis Court', 'Heated Pool', 'Orchard'],
     rating: 4.9,
     coordinates: { lat: 52.0505, lng: -1.7765 },
-    agent: { name: 'Rupert Finch', phone: '5241372520', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Rupert Finch', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-22T11:30:00Z'
   },
   {
@@ -91,15 +91,16 @@ export const UK_PROPERTIES: Property[] = [
     sqft: 2850,
     type: 'apartment',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/fc/a4/88/fca48896dc0dae7756408e1346e69b4d.jpg',
     images: [
-      'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/58/ef/6a/58ef6aa8c24c3cc1d943232a0c27bbd2.jpg',
+      'https://i.pinimg.com/736x/e5/ff/db/e5ffdb89f7ab8d205b7a830c3a678cb8.jpg',
+      'https://i.pinimg.com/736x/ed/1c/19/ed1c1946c54c0eb5c0381dc0f425148e.jpg'
     ],
     amenities: ['Private Garden Key', 'Period Cornicing', 'Fireplaces', 'Castle Views'],
     rating: 4.8,
     coordinates: { lat: 55.9555, lng: -3.2015 },
-    agent: { name: 'Callum MacLeod', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Callum MacLeod', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-01T09:00:00Z'
   },
   {
@@ -115,15 +116,16 @@ export const UK_PROPERTIES: Property[] = [
     sqft: 5200,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1572120360610-d971b9d7767c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/59/26/f5/5926f5f1216d4dde811299fb329929b2.jpg',
     images: [
-      'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/15/45/ea/1545eac62d7bcbc41008d32575d7955d.jpg',
+      'https://i.pinimg.com/736x/cc/53/c0/cc53c09d5f1c023ee8dd1b1dd278b3eb.jpg',
+      'https://i.pinimg.com/736x/92/18/9c/92189cf6eac58f2522f972d033969568.jpg'
     ],
     amenities: ['Crescent Views', 'Spa Suite', 'Courtyard', 'Grade I Listed'],
     rating: 5.0,
     coordinates: { lat: 51.3875, lng: -2.3685 },
-    agent: { name: 'Fiona Campbell', phone: '5241372520', image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Fiona Campbell', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-29T15:20:00Z'
   },
   {
@@ -139,15 +141,16 @@ export const UK_PROPERTIES: Property[] = [
     sqft: 3400,
     type: 'penthouse',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/d4/5e/2a/d45e2a72ef84eb1e93d7d9a835d44b19.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/80/81/9f/80819f6ad68179f414b0a5681df8a607.jpg',
+      'https://i.pinimg.com/736x/26/a3/22/26a322c7b4fe942b1f9aa950239b5d79.jpg',
+      'https://i.pinimg.com/736x/f7/96/04/f79604ccbb3a9e2d6289a4b649785035.jpg'
     ],
     amenities: ['River Views', 'Roof Terrace', '24h Porter', 'Underground Parking'],
     rating: 4.8,
     coordinates: { lat: 51.4835, lng: -0.1685 },
-    agent: { name: 'Victoria Sterling', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Victoria Sterling', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-04T12:00:00Z'
   },
   {
@@ -163,15 +166,16 @@ export const UK_PROPERTIES: Property[] = [
     sqft: 4600,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/d4/55/46/d45546bb3c1e6f96d5132b43a5eb1238.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/17/2f/e5/172fe511e5ac3e26d086c3aa6b70ce00.jpg',
+      'https://i.pinimg.com/736x/4d/06/55/4d065536af38a4b73af26c9a0950a83f.jpg',
+      'https://i.pinimg.com/736x/44/b6/f6/44b6f681666ab402ca49644ded22c688.jpg'
     ],
     amenities: ['Coach House', 'Large Garden', 'Period Features', 'Walk to Dragon School'],
     rating: 4.7,
     coordinates: { lat: 51.7685, lng: -1.2615 },
-    agent: { name: 'George Davenport', phone: '5241372520', image: 'https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'George Davenport', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-20T10:15:00Z'
   },
   {
@@ -187,15 +191,16 @@ export const UK_PROPERTIES: Property[] = [
     sqft: 1750,
     type: 'loft',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1502005229762-ee1b2b8ab98f?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/79/46/5a/79465a46f70c876d29a01731cb746fb7.jpg',
     images: [
-      'https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/f4/7f/0b/f47f0b84e23d05a2a3da044f8825002f.jpg',
+      'https://i.pinimg.com/736x/98/be/65/98be65426c8f534b33b64a25c9247b23.jpg',
+      'https://i.pinimg.com/736x/00/82/22/00822243d464ec14a8ef292f4aa8736d.jpg'
     ],
     amenities: ['Canalside Balcony', 'Vaulted Ceilings', 'Exposed Brick', 'Secure Parking'],
     rating: 4.8,
     coordinates: { lat: 53.4755, lng: -2.2535 },
-    agent: { name: 'Liam Gallagher', phone: '5241372520', image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Liam Gallagher', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-08T16:00:00Z'
   },
   {
@@ -211,15 +216,16 @@ export const UK_PROPERTIES: Property[] = [
     sqft: 3900,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/13/bc/3c/13bc3cedfb5d895b38bdcd7e7ce6ece3.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/c0/5e/58/c05e58e39f640adb678bf0ad3db267d1.jpg',
+      'https://i.pinimg.com/736x/d2/49/92/d249923adb96e533e708dd318fbeccea.jpg',
+      'https://i.pinimg.com/736x/f3/09/72/f309724e5448998dbff66a9cbd42caba.jpg'
     ],
     amenities: ['Gorge Views', 'Italianate Garden', 'Double Garage', 'Regency Balcony'],
     rating: 4.9,
     coordinates: { lat: 51.4555, lng: -2.6265 },
-    agent: { name: 'Oliver Thorne', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Oliver Thorne', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-27T13:40:00Z'
   },
   {
@@ -235,15 +241,16 @@ export const UK_PROPERTIES: Property[] = [
     sqft: 3100,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/d3/7d/7e/d37d7ef265758179bf3bfd064ce65029.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/99/6f/ce/996fcea7923bff767206e6b5fbdc3b6f.jpg',
+      'https://i.pinimg.com/736x/43/9e/f8/439ef8fee6899608f0e7c5b89b29ba5c.jpg',
+      'https://i.pinimg.com/736x/24/b4/7c/24b47c77be370eaf4341ff947963ff73.jpg'
     ],
     amenities: ['River Frontage', 'Private Mooring', 'Garden Studio', 'Punting Access'],
     rating: 4.8,
     coordinates: { lat: 52.2135, lng: 0.1255 },
-    agent: { name: 'Edward Bennett', phone: '5241372520', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Edward Bennett', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-06T11:10:00Z'
   },
 
@@ -261,15 +268,16 @@ export const UK_PROPERTIES: Property[] = [
     sqft: 1350,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/48/66/9a/48669a32e4ad8546d04d5c99b4fd159b.jpg',
     images: [
-      'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/1b/a4/ce/1ba4ce526736c8b2d5e777f76c73b7c3.jpg',
+      'https://i.pinimg.com/736x/c2/2b/7c/c22b7c07773c42794dc379b09e0b97ce.jpg',
+      'https://i.pinimg.com/736x/73/01/72/73017203bf874c204ed458ed94878732.jpg'
     ],
     amenities: ['Uniform Porter', 'Garden Access', 'Underfloor Heating', 'Lift'],
     rating: 4.9,
     coordinates: { lat: 51.5014, lng: -0.1834 },
-    agent: { name: 'Victoria Sterling', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Victoria Sterling', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-03T09:00:00Z'
   },
   {
@@ -285,15 +293,16 @@ export const UK_PROPERTIES: Property[] = [
     sqft: 1550,
     type: 'house',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/38/6b/5d/386b5ddaa4b8a210ff3d088b1c56978d.jpg',
     images: [
-      'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/31/bb/e7/31bbe727620a8a047a27c7851888a61c.jpg',
+      'https://i.pinimg.com/736x/ea/74/e4/ea74e47cd9f2904e2f695caf3d3cddbf.jpg',
+      'https://i.pinimg.com/736x/18/b9/7f/18b97fdeaa87fb2b517c574ad826c18a.jpg'
     ],
     amenities: ['Roof Terrace', 'Private Garage', 'Cobbled Mews', 'Near Portobello'],
     rating: 4.8,
     coordinates: { lat: 51.5185, lng: -0.2045 },
-    agent: { name: 'Victoria Sterling', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Victoria Sterling', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-25T14:30:00Z'
   },
   {
@@ -309,15 +318,16 @@ export const UK_PROPERTIES: Property[] = [
     sqft: 1400,
     type: 'penthouse',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/2d/07/2d/2d072dbdaa1ba1a56ca7dd76217dbd86.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687644-c7171b42498b?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/b2/83/67/b2836782dbe78556ed122f5262bd0a5e.jpg',
+      'https://i.pinimg.com/736x/34/fb/20/34fb20978e1e4a88ecb8c4bb148ebaa4.jpg',
+      'https://i.pinimg.com/736x/fd/ae/3d/fdae3d6ed154f016eb3d34826a68dcbb.jpg'
     ],
     amenities: ['Balcony', 'Regents Park Vicinity', 'Air Conditioning', 'Lift'],
     rating: 4.7,
     coordinates: { lat: 51.5195, lng: -0.1515 },
-    agent: { name: 'Alistair Montgomery', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Alistair Montgomery', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-05T10:00:00Z'
   },
   {
@@ -333,15 +343,16 @@ export const UK_PROPERTIES: Property[] = [
     sqft: 980,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/55/04/2f/55042f88694bc07959cc041d47c75b5f.jpg',
     images: [
-      'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/c6/94/c3/c694c3a52b713621a3ffadc2497692c7.jpg',
+      'https://i.pinimg.com/736x/4a/bd/ce/4abdce8421ca1e4b75f811adad107756.jpg',
+      'https://i.pinimg.com/736x/68/53/45/6853452a4b8a72b181b697cfeb8633c6.jpg'
     ],
     amenities: ['Sky Lounge', '20m Pool', 'Concierge', 'Gym & Cinema'],
     rating: 4.6,
     coordinates: { lat: 51.5015, lng: -0.0175 },
-    agent: { name: 'Victoria Sterling', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Victoria Sterling', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-31T16:00:00Z'
   },
   {
@@ -357,15 +368,16 @@ export const UK_PROPERTIES: Property[] = [
     sqft: 1100,
     type: 'loft',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/c0/11/59/c0115916e017ecc5b44e7271616ecb0c.jpg',
     images: [
-      'https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/80/60/37/80603799b074776d8ce3260e7d031d45.jpg',
+      'https://i.pinimg.com/736x/f1/fd/98/f1fd98a002b6fedb5c14b20235810c63.jpg',
+      'https://i.pinimg.com/736x/7e/91/87/7e9187d0d1417d319ca0530872a7cafd.jpg'
     ],
     amenities: ['Crittall Glass', 'Exposed Steel', 'Roof Garden', 'Bike Storage'],
     rating: 4.8,
     coordinates: { lat: 51.5245, lng: -0.0765 },
-    agent: { name: 'Alistair Montgomery', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Alistair Montgomery', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-07T12:00:00Z'
   },
   {
@@ -381,15 +393,16 @@ export const UK_PROPERTIES: Property[] = [
     sqft: 880,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/23/6b/1c/236b1c6fb199749d70ca769ee6675d76.jpg',
     images: [
-      'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/c1/da/86/c1da860ff39c365dc0ac3ae4f4dca04e.jpg',
+      'https://i.pinimg.com/736x/1d/7f/86/1d7f86b8d1d980a902111793fa5b0805.jpg',
+      'https://i.pinimg.com/736x/d9/d3/08/d9d30819c8ef691d318b87bc016ae68a.jpg'
     ],
     amenities: ['Wood Burning Stove', 'Stockbridge Market', 'Gas Heating', 'Sash Windows'],
     rating: 4.7,
     coordinates: { lat: 55.9585, lng: -3.2085 },
-    agent: { name: 'Callum MacLeod', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Callum MacLeod', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-28T09:40:00Z'
   },
   {
@@ -405,15 +418,16 @@ export const UK_PROPERTIES: Property[] = [
     sqft: 1050,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/c8/12/38/c8123889fad3b740248af9cfe529e169.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/42/08/88/4208886bdc864ce6049257e488889b11.jpg',
+      'https://i.pinimg.com/736x/8b/98/64/8b9864bf8c95359cdfecffe04b52fc79.jpg',
+      'https://i.pinimg.com/736x/a8/3e/38/a83e3840b8b37d02c1f7092439c087f9.jpg'
     ],
     amenities: ['Sea Views', 'South-Facing Balcony', 'High Ceilings', 'Period Detail'],
     rating: 4.8,
     coordinates: { lat: 50.8195, lng: -0.1345 },
-    agent: { name: 'Fiona Campbell', phone: '5241372520', image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Fiona Campbell', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-02T15:10:00Z'
   },
   {
@@ -429,15 +443,16 @@ export const UK_PROPERTIES: Property[] = [
     sqft: 1150,
     type: 'loft',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/ba/10/a0/ba10a06f27844e14a05043b747de10d6.jpg',
     images: [
-      'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/a4/63/21/a46321d6908f3f66b3342980fb355863.jpg',
+      'https://i.pinimg.com/736x/80/5c/35/805c356ba93333c7c03a516b3ae5e8f8.jpg',
+      'https://i.pinimg.com/736x/f8/70/ab/f870abb6164cfd8d4ad65f5672b48e4c.jpg'
     ],
     amenities: ['Dock Views', '24h Concierge', 'Grade I Listed', 'Secure Parking'],
     rating: 4.6,
     coordinates: { lat: 53.4015, lng: -2.9925 },
-    agent: { name: 'Liam Gallagher', phone: '5241372520', image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Liam Gallagher', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-26T11:00:00Z'
   },
   {
@@ -453,15 +468,16 @@ export const UK_PROPERTIES: Property[] = [
     sqft: 1600,
     type: 'house',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/a3/03/40/a303406da061e582762d6bd6dffd18ae.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/31/65/71/316571ee2dfaeea3f1e4ebdf81736e6c.jpg',
+      'https://i.pinimg.com/736x/36/cb/87/36cb875177318740d941a814de2a6d3e.jpg',
+      'https://i.pinimg.com/736x/ba/e2/0f/bae20fcb605f4ca0815e73cc2d03b109.jpg'
     ],
     amenities: ['Walled Garden', 'Richmond Green', 'Near Station', 'Fireplace'],
     rating: 4.9,
     coordinates: { lat: 51.4615, lng: -0.3065 },
-    agent: { name: 'Victoria Sterling', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Victoria Sterling', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-09T13:00:00Z'
   },
   {
@@ -477,15 +493,16 @@ export const UK_PROPERTIES: Property[] = [
     sqft: 1300,
     type: 'house',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/ca/bf/de/cabfde3a3c04ec8fa63ae85d1672cad0.jpg',
     images: [
-      'https://images.unsplash.com/photo-1605146769289-440113cc3d00?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/9e/5f/54/9e5f54a5baef53f520699a130ddf4019.jpg',
+      'https://i.pinimg.com/736x/22/33/5e/22335e7c8de6e4221f13ea26110a2674.jpg',
+      'https://i.pinimg.com/736x/9c/b0/ea/9cb0eae528771679b6f7def42c600fb2.jpg'
     ],
     amenities: ['Glass Extension', 'Courtyard Garden', 'Near Colleges', 'Walk to Cafes'],
     rating: 4.7,
     coordinates: { lat: 51.7585, lng: -1.2655 },
-    agent: { name: 'George Davenport', phone: '5241372520', image: 'https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'George Davenport', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-08T10:20:00Z'
   }
 ];

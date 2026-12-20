@@ -15,16 +15,16 @@ export const SPAIN_PROPERTIES: Property[] = [
     sqft: 3800,
     type: 'penthouse',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/af/30/b9/af30b9045e63c7ed845f7b01ab42d261.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600607687644-c7171b42498b?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/bc/41/59/bc4159f29ac437b56b6d4f9c567aca42.jpg',
+      'https://i.pinimg.com/736x/80/e6/c9/80e6c9df0d28d798e0263d4ee77252ac.jpg',
+      'https://i.pinimg.com/736x/2c/23/4a/2c234a55e164a955ce5914746cea16e1.jpg'
     ],
     amenities: ['Casa Batlló Views', 'Rooftop Plunge Pool', 'Modernist Details', '24h Concierge'],
     rating: 5.0,
     coordinates: { lat: 41.3915, lng: 2.1645 },
-    agent: { name: 'Elena Gomez', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Elena Gomez', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-16T10:00:00Z',
     isFeatured: true
   },
@@ -41,15 +41,16 @@ export const SPAIN_PROPERTIES: Property[] = [
     sqft: 11200,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1613490493576-2f5033197093?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/c2/9d/e3/c29de3287aaa233d4eba016aaabc3c86.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600596542815-60c37c663d1e?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/4f/24/7d/4f247dbaa47506b6b06e51a9815ec6c4.jpg',
+      'https://i.pinimg.com/736x/8a/a6/a1/8aa6a16a73683ae9843baeceb49e3ce9.jpg',
+      'https://i.pinimg.com/736x/c7/ec/a2/c7eca24ce9604294d3c98ea2371844e5.jpg'
     ],
     amenities: ['Direct Beach Access', 'Heated Pool', 'Guest Villa', 'Wine Cellar', 'Spa'],
     rating: 5.0,
     coordinates: { lat: 36.5085, lng: -4.9125 },
-    agent: { name: 'Carlos Mendez', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Carlos Mendez', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-21T15:00:00Z'
   },
   {
@@ -65,15 +66,16 @@ export const SPAIN_PROPERTIES: Property[] = [
     sqft: 6800,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1512918760539-994c5097f3b1?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/7a/85/e0/7a85e0391473152619a6d3c2d3099407.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/be/fd/4e/befd4eaa20d2bf8d167700f7997e170c.jpg',
+      'https://i.pinimg.com/736x/8b/f2/0f/8bf20faa36e7539f24519c5cafa03013.jpg',
+      'https://i.pinimg.com/736x/95/06/76/9506763c038c12797b216a04c1bfa0bf.jpg'
     ],
     amenities: ['Formentera Sea Views', 'Sunset Roof Deck', 'Infinity Pool', 'Tourist Rental License'],
     rating: 4.9,
     coordinates: { lat: 38.8685, lng: 1.3145 },
-    agent: { name: 'Elena Gomez', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Elena Gomez', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-29T12:00:00Z'
   },
   {
@@ -89,15 +91,16 @@ export const SPAIN_PROPERTIES: Property[] = [
     sqft: 4100,
     type: 'apartment',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/80/b6/49/80b6496d26505de32745f96c2c791ae8.jpg',
     images: [
-      'https://images.unsplash.com/photo-1505693314120-0d443867891e?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/ba/e7/b2/bae7b2a4b00dd7f9d10c92962933e9fe.jpg',
+      'https://i.pinimg.com/736x/45/c7/a3/45c7a371c4a9a1ad3f9ed1c9ef01f313.jpg',
+      'https://i.pinimg.com/736x/ea/78/93/ea789377cf56944efaf574a78b3701b4.jpg'
     ],
     amenities: ['Salamanca Golden Mile', 'Molded Ceilings', 'Parking Space', 'Concierge'],
     rating: 4.8,
     coordinates: { lat: 40.4285, lng: -3.6875 },
-    agent: { name: 'Carlos Mendez', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Carlos Mendez', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-02T16:00:00Z'
   },
   {
@@ -113,15 +116,16 @@ export const SPAIN_PROPERTIES: Property[] = [
     sqft: 7900,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/13/15/94/1315947a58f6bee3fb42de75aab1bed1.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/e3/d5/ce/e3d5ce75ed624797c9117a813906f290.jpg',
+      'https://i.pinimg.com/736x/99/c8/78/99c878343a801ee599e94ffebc27d20f.jpg',
+      'https://i.pinimg.com/736x/64/7d/38/647d3855d850c2c4f3816634802a61fe.jpg'
     ],
     amenities: ['Palma Bay Views', 'Son Vida Golf Access', 'Indoor & Outdoor Pools', 'Bodega'],
     rating: 4.9,
     coordinates: { lat: 39.5965, lng: 2.6005 },
-    agent: { name: 'Elena Gomez', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Elena Gomez', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-25T11:30:00Z'
   },
   {
@@ -137,15 +141,16 @@ export const SPAIN_PROPERTIES: Property[] = [
     sqft: 4900,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/e3/e9/d8/e3e9d8b4f3058135ec5141c31d8800dd.jpg',
     images: [
-      'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/6c/d3/2e/6cd32e8a7ba412415bd5cfcc30fe8a7b.jpg',
+      'https://i.pinimg.com/736x/1b/7e/fb/1b7efbd40a6cb9bd28ca06ef436bebc6.jpg',
+      'https://i.pinimg.com/736x/26/92/86/269286725759a0e5c231e7bfc4a37edb.jpg'
     ],
     amenities: ['Mudejar Courtyard', 'Rooftop Plunge Pool', 'Giralda Views', 'Seville Tilework'],
     rating: 4.9,
     coordinates: { lat: 37.3875, lng: -5.9905 },
-    agent: { name: 'Carlos Mendez', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Carlos Mendez', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-06T10:00:00Z'
   },
   {
@@ -161,15 +166,16 @@ export const SPAIN_PROPERTIES: Property[] = [
     sqft: 2600,
     type: 'penthouse',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/78/7a/a1/787aa10580eda08245276413ad648302.jpg',
     images: [
-      'https://images.unsplash.com/photo-1574362848149-11496d93a7c7?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/c9/8d/fd/c98dfde30373d68741ce52ec9163f10c.jpg',
+      'https://i.pinimg.com/736x/66/b2/55/66b255d8b8860a0a59d14922c57e4924.jpg',
+      'https://i.pinimg.com/736x/99/b2/7e/99b27e410eb11bff3a4f4a4eca1334f6.jpg'
     ],
     amenities: ['Calatrava Architecture Views', 'Jacuzzi Terrace', 'Turia Gardens Frontage', '2 Parking Spots'],
     rating: 4.7,
     coordinates: { lat: 39.4585, lng: -0.3545 },
-    agent: { name: 'Elena Gomez', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Elena Gomez', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-27T14:15:00Z'
   },
   {
@@ -185,15 +191,16 @@ export const SPAIN_PROPERTIES: Property[] = [
     sqft: 2200,
     type: 'apartment',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/0c/d7/86/0cd78678445c4a446eb3124fc5f97aeb.jpg',
     images: [
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/8e/0c/7e/8e0c7e9ddf00fe0b93a11851148eb983.jpg',
+      'https://i.pinimg.com/736x/12/69/33/12693387bf8823000da91b7b54aae6c6.jpg',
+      'https://i.pinimg.com/736x/14/42/e9/1442e9ac098e365097641fd1c1d99f3e.jpg'
     ],
     amenities: ['La Concha Bay Views', 'Promenade Frontage', 'Balcony', 'Elevator'],
     rating: 4.9,
     coordinates: { lat: 43.3175, lng: -1.9875 },
-    agent: { name: 'Carlos Mendez', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Carlos Mendez', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-04T12:00:00Z'
   },
   {
@@ -209,15 +216,16 @@ export const SPAIN_PROPERTIES: Property[] = [
     sqft: 1950,
     type: 'loft',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1502005229762-ee1b2b8ab98f?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/57/b8/da/57b8dade41b3842f7f847d41a97e5ae4.jpg',
     images: [
-      'https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/d8/71/78/d87178d1d5d36d77de690ccb37a73e4d.jpg',
+      'https://i.pinimg.com/736x/6f/72/c1/6f72c1cf7988c971912c0aae5ac8d622.jpg',
+      'https://i.pinimg.com/736x/87/dd/0f/87dd0fb38d069fd69beb6834daebcf42.jpg'
     ],
     amenities: ['Catalan Vaults', 'Historic Stone Arches', 'El Born District', 'Courtyard'],
     rating: 4.8,
     coordinates: { lat: 41.3855, lng: 2.1815 },
-    agent: { name: 'Elena Gomez', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Elena Gomez', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-08T13:30:00Z'
   },
   {
@@ -233,15 +241,16 @@ export const SPAIN_PROPERTIES: Property[] = [
     sqft: 4500,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1523217582562-09d0def993a6?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/b5/66/47/b5664700644bc4ce9fc1bebdc161eb73.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/db/63/fb/db63fbfdb8606ac5dbac5d373490a0fb.jpg',
+      'https://i.pinimg.com/736x/94/d6/93/94d693e2ab719df4c48d80dee1f2b506.jpg',
+      'https://i.pinimg.com/736x/24/74/38/2474386c287f8149d7c4bb9af9fa1712.jpg'
     ],
     amenities: ['Sea Access Steps', 'Aiguablava Cove Views', 'Saltwater Pool', 'Pine Forest'],
     rating: 4.9,
     coordinates: { lat: 41.9365, lng: 3.2185 },
-    agent: { name: 'Elena Gomez', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Elena Gomez', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-30T11:00:00Z'
   },
 
@@ -259,15 +268,16 @@ export const SPAIN_PROPERTIES: Property[] = [
     sqft: 1400,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/99/8e/79/998e793085ddfa1055b4343c12bfe7ac.jpg',
     images: [
-      'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/21/a2/52/21a25275e8d5b93721a75f4a390b07d9.jpg',
+      'https://i.pinimg.com/736x/2e/73/d5/2e73d56dabcd8b18d8e2a3b4c3e35d1d.jpg',
+      'https://i.pinimg.com/736x/13/f9/16/13f9166a55fa3c8262b829aaee8b519d.jpg'
     ],
     amenities: ['Hydraulic Tile Floors', 'Sunroom Gallery', 'Air Conditioning', 'Elevator'],
     rating: 4.9,
     coordinates: { lat: 41.3935, lng: 2.1635 },
-    agent: { name: 'Elena Gomez', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Elena Gomez', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-04T09:00:00Z'
   },
   {
@@ -283,15 +293,16 @@ export const SPAIN_PROPERTIES: Property[] = [
     sqft: 1800,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/71/bc/c2/71bcc282c2f2cebc821971bf76c62023.jpg',
     images: [
-      'https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/fa/1a/8b/fa1a8b81da24acb725bdaab570b47759.jpg',
+      'https://i.pinimg.com/736x/0f/45/a1/0f45a1b5e5605a8b72ba020889cba67a.jpg',
+      'https://i.pinimg.com/736x/76/43/dc/7643dc66ffcd8db83cc0c01f5ecb49fd.jpg'
     ],
     amenities: ['Retiro Park Frontage', '24h Porter', 'Balcony', 'Air Conditioning'],
     rating: 4.8,
     coordinates: { lat: 40.4155, lng: -3.6895 },
-    agent: { name: 'Carlos Mendez', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Carlos Mendez', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-26T12:00:00Z'
   },
   {
@@ -307,15 +318,16 @@ export const SPAIN_PROPERTIES: Property[] = [
     sqft: 1200,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1567496898669-ee935f5f647a?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/db/c7/40/dbc740e72ead9f21ac66b7f6e0b4e4b3.jpg',
     images: [
-      'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/da/de/55/dade55a66b4d9ef65cd0a13ace7a6e90.jpg',
+      'https://i.pinimg.com/736x/d7/8a/b0/d78ab0331d7d42f9eb9b85d36e1c52c3.jpg',
+      'https://i.pinimg.com/736x/b8/b4/52/b8b45228b9917fbe7845443170454bce.jpg'
     ],
     amenities: ['Marina Botafoch Views', 'Dalt Vila Castle Views', 'Pool', 'Garage'],
     rating: 4.9,
     coordinates: { lat: 38.9165, lng: 1.4425 },
-    agent: { name: 'Elena Gomez', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Elena Gomez', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-01T15:00:00Z'
   },
   {
@@ -331,15 +343,16 @@ export const SPAIN_PROPERTIES: Property[] = [
     sqft: 1750,
     type: 'penthouse',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/2e/05/b7/2e05b73e542806c18cc7f09642347dd4.jpg',
     images: [
-      'https://images.unsplash.com/photo-1574362848149-11496d93a7c7?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/91/fa/67/91fa6737bc0c53844ab72d45aa90bdd1.jpg',
+      'https://i.pinimg.com/736x/2e/de/cd/2edecd9968048cc9951189e18ee86704.jpg',
+      'https://i.pinimg.com/736x/4e/0f/61/4e0f61846fd71ec769e3464b2fc1bfda.jpg'
     ],
     amenities: ['Puerto Banús Frontline', 'Rooftop Jacuzzi', 'Yacht Views', 'Garage'],
     rating: 4.8,
     coordinates: { lat: 36.4865, lng: -4.9535 },
-    agent: { name: 'Carlos Mendez', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Carlos Mendez', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-07T10:00:00Z'
   },
   {
@@ -355,15 +368,16 @@ export const SPAIN_PROPERTIES: Property[] = [
     sqft: 1100,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/2a/43/9f/2a439fbd602e72d90b8317d305c1e86b.jpg',
     images: [
-      'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/c3/69/63/c36963fb3398205594447d42792822b9.jpg',
+      'https://i.pinimg.com/736x/16/79/84/167984a99687f7802788518938f10e6c.jpg',
+      'https://i.pinimg.com/736x/21/55/61/215561b0266ff0a286e90a7105d29f86.jpg'
     ],
     amenities: ['Cathedral Vicinity', 'Rooftop Terrace', 'Wooden Beams', 'Air Conditioning'],
     rating: 4.7,
     coordinates: { lat: 39.5665, lng: 2.6515 },
-    agent: { name: 'Elena Gomez', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Elena Gomez', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-28T16:30:00Z'
   },
   {
@@ -379,15 +393,16 @@ export const SPAIN_PROPERTIES: Property[] = [
     sqft: 950,
     type: 'loft',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1534349762913-9249d4d935b1?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/70/04/b4/7004b4fb1c0fea7ddb8213492753e3e1.jpg',
     images: [
-      'https://images.unsplash.com/photo-1596277271372-b7e8006d6499?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/e0/64/40/e06440878d96f8fb98a80892e7b2ffae.jpg',
+      'https://i.pinimg.com/736x/ef/cb/ff/efcbff6b7843ad73a8a3f1b84eb78b96.jpg',
+      'https://i.pinimg.com/736x/68/d8/f7/68d8f79a59989537e048a77df4943a27.jpg'
     ],
     amenities: ['Exposed Brick', 'Malasaña Vibe', 'High Ceilings', 'Designer Furnished'],
     rating: 4.7,
     coordinates: { lat: 40.4245, lng: -3.7065 },
-    agent: { name: 'Carlos Mendez', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Carlos Mendez', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-03T11:00:00Z'
   },
   {
@@ -403,15 +418,16 @@ export const SPAIN_PROPERTIES: Property[] = [
     sqft: 800,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/25/ae/a3/25aea31a29a973f13a35400d8ab647f7.jpg',
     images: [
-      'https://images.unsplash.com/photo-1484154218962-a1c002085d2f?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/12/49/6b/12496b562473dde7e65981c9d2759c4b.jpg',
+      'https://i.pinimg.com/736x/4b/b4/d0/4bb4d02925d85f24a7a08b3117575ea9.jpg',
+      'https://i.pinimg.com/736x/55/bc/17/55bc17b68b7b4072b73d67b6fe96a396.jpg'
     ],
     amenities: ['Direct Sea Views', 'Boardwalk Frontage', 'Balcony', 'Air Conditioning'],
     rating: 4.8,
     coordinates: { lat: 41.3805, lng: 2.1935 },
-    agent: { name: 'Elena Gomez', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Elena Gomez', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-23T13:00:00Z'
   },
   {
@@ -427,15 +443,16 @@ export const SPAIN_PROPERTIES: Property[] = [
     sqft: 900,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/c3/d1/83/c3d183b24a59b08fab9e6bf587afe797.jpg',
     images: [
-      'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/01/9e/a1/019ea1848858842d654d5cf00f4966a3.jpg',
+      'https://i.pinimg.com/736x/ab/39/c3/ab39c3c3ff8ae8709463dc84fe21087f.jpg',
+      'https://i.pinimg.com/736x/12/30/25/123025fd5c27168325e12067e4c68190.jpg'
     ],
     amenities: ['Torre del Oro Views', 'River Frontage', 'Calle Betis Dining', 'Balcony'],
     rating: 4.7,
     coordinates: { lat: 37.3825, lng: -6.0005 },
-    agent: { name: 'Carlos Mendez', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Carlos Mendez', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-05T14:20:00Z'
   },
   {
@@ -451,15 +468,16 @@ export const SPAIN_PROPERTIES: Property[] = [
     sqft: 950,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/52/ce/3a/52ce3a05e2774b4ee81a6488945c73a5.jpg',
     images: [
-      'https://images.unsplash.com/photo-1605146769289-440113cc3d00?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/30/6a/d1/306ad157cd9ab755a43b32cd59348a9a.jpg',
+      'https://i.pinimg.com/736x/28/1c/05/281c054b8b4f9d90d25425a6911483fa.jpg',
+      'https://i.pinimg.com/736x/42/30/5b/42305bf11c4f62695805badd8b36997d.jpg'
     ],
     amenities: ['Ruzafa Vibe', 'Two Balconies', 'Plaster Rosettes', 'Air Conditioning'],
     rating: 4.6,
     coordinates: { lat: 39.4625, lng: -0.3725 },
-    agent: { name: 'Elena Gomez', phone: '5241372520', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Elena Gomez', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-31T09:40:00Z'
   },
   {
@@ -475,15 +493,16 @@ export const SPAIN_PROPERTIES: Property[] = [
     sqft: 3100,
     type: 'house',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/5f/3b/c3/5f3bc3d90f742585b10eb8d2c08d2ce0.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/08/38/68/0838689bb25d9f5b05b29f92595eeede.jpg',
+      'https://i.pinimg.com/736x/f1/83/f5/f183f5e319fbb25044523a6957f76b03.jpg',
+      'https://i.pinimg.com/736x/f0/8e/5e/f08e5e03457073efaab26360da1f6f1d.jpg'
     ],
     amenities: ['Golf Valley Location', 'Private Pool', 'BBQ Lounge', 'Garage'],
     rating: 4.9,
     coordinates: { lat: 36.5055, lng: -4.9625 },
-    agent: { name: 'Carlos Mendez', phone: '5241372520', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Carlos Mendez', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-09T16:00:00Z'
   }
 ];

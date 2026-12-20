@@ -15,16 +15,16 @@ export const ITALY_PROPERTIES: Property[] = [
     sqft: 8200,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/9c/d9/bb/9cd9bb3c981211ba876a507c55943a8a.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600607687644-c7171b42498b?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/9b/92/6c/9b926c525f71c92e7f9002f9ced76ad9.jpg',
+      'https://i.pinimg.com/736x/12/bc/ae/12bcae6c0af7eec0f1cedc466196043f.jpg',
+      'https://i.pinimg.com/736x/5b/93/c6/5b93c631bc0e36d139ccbcefaf5fe524.jpg'
     ],
     amenities: ['Private Boat Dock', 'Boathouse', 'Lake Como Frontage', 'Infinity Pool', 'Helipad Access'],
     rating: 5.0,
     coordinates: { lat: 45.9865, lng: 9.2625 },
-    agent: { name: 'Matteo Rossi', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Matteo Rossi', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-14T08:30:00Z',
     isFeatured: true
   },
@@ -41,15 +41,16 @@ export const ITALY_PROPERTIES: Property[] = [
     sqft: 3900,
     type: 'penthouse',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/2c/98/72/2c98723debba184037f6be066c82ca0f.jpg',
     images: [
-      'https://images.unsplash.com/photo-1505693314120-0d443867891e?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/19/1b/68/191b68aec04a1482a78a131344a0520d.jpg',
+      'https://i.pinimg.com/736x/25/94/56/259456a9bcdb952192431744fe818d7c.jpg',
+      'https://i.pinimg.com/736x/c2/c5/87/c2c5879573896767c2d65dc823cf4f5b.jpg'
     ],
     amenities: ['Piazza Navona Views', 'Renaissance Frescoes', 'Rooftop Terrace', 'Private Elevator'],
     rating: 5.0,
     coordinates: { lat: 41.8995, lng: 12.4735 },
-    agent: { name: 'Chiara Moretti', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Chiara Moretti', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-20T10:00:00Z'
   },
   {
@@ -65,15 +66,16 @@ export const ITALY_PROPERTIES: Property[] = [
     sqft: 3100,
     type: 'apartment',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/5d/98/44/5d98448b85b6c6a7db5f0bbdd7b36f2a.jpg',
     images: [
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/4a/de/10/4ade10b922fa73f7493e3821a62f2873.jpg',
+      'https://i.pinimg.com/736x/c1/79/64/c179644cd4095d2e1d1d318924ef97cd.jpg',
+      'https://i.pinimg.com/736x/8b/59/37/8b5937bed6f71bf6480fb379adeae992.jpg'
     ],
     amenities: ['Quadrilatero Fashion District', 'Boffi Kitchen', '24h Concierge', 'Garage'],
     rating: 4.9,
     coordinates: { lat: 45.4685, lng: 9.1965 },
-    agent: { name: 'Matteo Rossi', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Matteo Rossi', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-27T14:00:00Z'
   },
   {
@@ -89,15 +91,16 @@ export const ITALY_PROPERTIES: Property[] = [
     sqft: 3600,
     type: 'apartment',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/dd/a2/ef/dda2ef83ab4b733c7ef26c993ffb8a5b.jpg',
     images: [
-      'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/c3/ff/2b/c3ff2b6e750ccb776b648e601e701252.jpg',
+      'https://i.pinimg.com/736x/39/b6/72/39b672dcd396ec2f8689f6304ba90e22.jpg',
+      'https://i.pinimg.com/736x/64/4e/a1/644ea104a365beb1c9f098865dc4b7cd.jpg'
     ],
     amenities: ['Ponte Vecchio Views', 'Piano Nobile', 'Coffered Ceilings', 'Elevator'],
     rating: 5.0,
     coordinates: { lat: 43.7685, lng: 11.2545 },
-    agent: { name: 'Chiara Moretti', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Chiara Moretti', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-02T11:00:00Z'
   },
   {
@@ -113,15 +116,16 @@ export const ITALY_PROPERTIES: Property[] = [
     sqft: 4800,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1512918760539-994c5097f3b1?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/46/d0/38/46d03801bd89eaaac7942fc5e80b8131.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/19/5c/72/195c72b6a5eb06e66a7770f718298474.jpg',
+      'https://i.pinimg.com/736x/6c/59/ba/6c59ba203c13f4cc48ae9605577c6597.jpg',
+      'https://i.pinimg.com/736x/26/3b/3d/263b3dc7d37c76d5b12e2552875e8107.jpg'
     ],
     amenities: ['Cliffside Infinity Pool', 'Amalfi Coast Views', 'Private Funicular', 'Lemon Grove'],
     rating: 5.0,
     coordinates: { lat: 40.6285, lng: 14.4855 },
-    agent: { name: 'Matteo Rossi', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Matteo Rossi', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-25T16:20:00Z'
   },
   {
@@ -137,15 +141,16 @@ export const ITALY_PROPERTIES: Property[] = [
     sqft: 3400,
     type: 'apartment',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/77/fa/7a/77fa7a2775924527560084d4091fb012.jpg',
     images: [
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/27/c1/25/27c1255578aaeb4140c90866c52627bc.jpg',
+      'https://i.pinimg.com/736x/10/ec/68/10ec689461cb6240d72f4593e9cc64d7.jpg',
+      'https://i.pinimg.com/736x/dd/e7/49/dde74996de1b54fd9b1d1a499890261d.jpg'
     ],
     amenities: ['Grand Canal Water Gate', 'Venetian Terrazzo', 'Gothic Balcony', 'Murano Glass'],
     rating: 4.9,
     coordinates: { lat: 45.4375, lng: 12.3335 },
-    agent: { name: 'Chiara Moretti', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Chiara Moretti', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-05T13:00:00Z'
   },
   {
@@ -161,15 +166,16 @@ export const ITALY_PROPERTIES: Property[] = [
     sqft: 8500,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1523217582562-09d0def993a6?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/98/0d/4a/980d4ac091f9ae3fa1aa4eddefc30e2f.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/8c/21/42/8c2142d2c11725229e472c9798126040.jpg',
+      'https://i.pinimg.com/736x/d2/54/b6/d254b633516500d8ed01518b7f157e15.jpg',
+      'https://i.pinimg.com/736x/6c/32/2e/6c322e620172e07bde2329c0a8c2b991.jpg'
     ],
     amenities: ['25 Hectares Vineyard', 'DOCG Chianti Cellar', 'Infinity Pool', 'Olive Groves'],
     rating: 4.9,
     coordinates: { lat: 43.4665, lng: 11.4335 },
-    agent: { name: 'Matteo Rossi', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Matteo Rossi', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-31T09:00:00Z'
   },
   {
@@ -185,15 +191,16 @@ export const ITALY_PROPERTIES: Property[] = [
     sqft: 3800,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1613490493576-2f5033197093?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/83/b5/40/83b540d29552add60238e31ed270fc0e.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600596542815-60c37c663d1e?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/27/d6/d5/27d6d578f55e7db6056d9172f61e4d38.jpg',
+      'https://i.pinimg.com/736x/bc/3e/f2/bc3ef28c95245fe4b7c4668b55701d09.jpg',
+      'https://i.pinimg.com/736x/3b/64/da/3b64da7fe26b55b882dd48eba40ad3f7.jpg'
     ],
     amenities: ['Portofino Harbor Views', 'Private Elevator', 'Terraced Garden', 'Outdoor Kitchen'],
     rating: 5.0,
     coordinates: { lat: 44.3035, lng: 9.2095 },
-    agent: { name: 'Chiara Moretti', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Chiara Moretti', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-07T12:00:00Z'
   },
   {
@@ -209,15 +216,16 @@ export const ITALY_PROPERTIES: Property[] = [
     sqft: 2500,
     type: 'loft',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1502005229762-ee1b2b8ab98f?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/78/91/43/789143aca196aa594830ef5d3fb584af.jpg',
     images: [
-      'https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/56/57/66/565766dab161bba6818ae41370913d4f.jpg',
+      'https://i.pinimg.com/736x/21/9b/62/219b62704b759a94cccacac1481c9716.jpg',
+      'https://i.pinimg.com/736x/88/9e/77/889e772359f2f6972ce8bbff50f6c831.jpg'
     ],
     amenities: ['Foundry Heritage', 'Plunge Pool', 'Internal Garden', 'Double Garage'],
     rating: 4.8,
     coordinates: { lat: 45.4495, lng: 9.1675 },
-    agent: { name: 'Matteo Rossi', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Matteo Rossi', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-28T15:00:00Z'
   },
   {
@@ -233,15 +241,16 @@ export const ITALY_PROPERTIES: Property[] = [
     sqft: 4200,
     type: 'house',
     listingType: 'buy',
-    imageUrl: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/de/e7/bd/dee7bd3acc683b1bde869259d4ac31ed.jpg',
     images: [
-      'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/bb/3a/a8/bb3aa886db8947a9aaa8e9d4e3169c30.jpg',
+      'https://i.pinimg.com/736x/c1/43/ac/c143ac1ffe5329af36fef08d640df266.jpg',
+      'https://i.pinimg.com/736x/04/8e/54/048e5412628d47cf4dabee5813036a0a.jpg'
     ],
     amenities: ['Vesuvius & Capri Views', 'Sea Descent', 'Pool', 'Posillipo Hill'],
     rating: 4.8,
     coordinates: { lat: 40.8085, lng: 14.2125 },
-    agent: { name: 'Chiara Moretti', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Chiara Moretti', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-09T10:00:00Z'
   },
 
@@ -259,15 +268,16 @@ export const ITALY_PROPERTIES: Property[] = [
     sqft: 1100,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/a6/fe/e2/a6fee25cd46dea868b53b981c4f7cc5c.jpg',
     images: [
-      'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/a9/fb/f5/a9fbf5f79ca9dd412c5dbca4ae15312d.jpg',
+      'https://i.pinimg.com/736x/88/d1/65/88d165e0e2a4be118b107b104c54ed6e.jpg',
+      'https://i.pinimg.com/736x/e1/38/6d/e1386d31fd40f224e29e34d062871723.jpg'
     ],
     amenities: ['Jasmine Rooftop Terrace', 'Trastevere Heart', 'Fireplace', 'Air Conditioning'],
     rating: 4.9,
     coordinates: { lat: 41.8905, lng: 12.4685 },
-    agent: { name: 'Chiara Moretti', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Chiara Moretti', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-04T10:00:00Z'
   },
   {
@@ -283,15 +293,16 @@ export const ITALY_PROPERTIES: Property[] = [
     sqft: 1250,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/59/7c/8b/597c8bb7ce0ac72005c8e27b4f41602f.jpg',
     images: [
-      'https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/15/e2/18/15e218d7c5ae6fe67571354c28c9a865.jpg',
+      'https://i.pinimg.com/736x/b8/35/8a/b8358aa46449a80a95407b6c10493626.jpg',
+      'https://i.pinimg.com/736x/73/64/f1/7364f12ff4580804d8b0bf0bb4cb0759.jpg'
     ],
     amenities: ['Brera Arts Quarter', 'Green Balcony', 'Designer Furnishings', 'Elevator'],
     rating: 4.8,
     coordinates: { lat: 45.4715, lng: 9.1875 },
-    agent: { name: 'Matteo Rossi', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Matteo Rossi', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-26T14:30:00Z'
   },
   {
@@ -307,15 +318,16 @@ export const ITALY_PROPERTIES: Property[] = [
     sqft: 1150,
     type: 'loft',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1534349762913-9249d4d935b1?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/d3/0d/8e/d30d8ee71561b0bcb91cf39594cd14cd.jpg',
     images: [
-      'https://images.unsplash.com/photo-1596277271372-b7e8006d6499?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/0b/8b/09/0b8b09c52d4033e6dd8e433b2f57d4b3.jpg',
+      'https://i.pinimg.com/736x/f0/5c/ff/f05cff3c9f272c13bda6d5804ecb27a7.jpg',
+      'https://i.pinimg.com/736x/b2/6c/86/b26c860a68a5092e866e36cb87b967c8.jpg'
     ],
     amenities: ['Santo Spirito Views', 'Wood Beams', 'Stone Arches', 'Oltrarno Vibe'],
     rating: 4.7,
     coordinates: { lat: 43.7675, lng: 11.2485 },
-    agent: { name: 'Chiara Moretti', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Chiara Moretti', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-01T11:00:00Z'
   },
   {
@@ -331,15 +343,16 @@ export const ITALY_PROPERTIES: Property[] = [
     sqft: 1300,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1567496898669-ee935f5f647a?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/91/10/7e/91107e2755a77a579b234750af5da6c5.jpg',
     images: [
-      'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/c9/da/cc/c9daccb7df3be185b0b6437e3209f3e7.jpg',
+      'https://i.pinimg.com/736x/16/60/62/166062b4a298b2dbe961ab18d541af6e.jpg',
+      'https://i.pinimg.com/736x/44/7c/5c/447c5cba1664fbb0830243fd87152f4d.jpg'
     ],
     amenities: ['Lakefront Terrace', 'Swimming Pool', 'Bellagio Views', 'Parking Space'],
     rating: 4.9,
     coordinates: { lat: 45.9835, lng: 9.2275 },
-    agent: { name: 'Matteo Rossi', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Matteo Rossi', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-07T15:00:00Z'
   },
   {
@@ -355,15 +368,16 @@ export const ITALY_PROPERTIES: Property[] = [
     sqft: 1200,
     type: 'house',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1512918760539-994c5097f3b1?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/a2/c7/04/a2c704bda97eb77208de89d8261a6ea3.jpg',
     images: [
-      'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/a5/4c/fb/a54cfba40a2b88ea5ce2d67503442826.jpg',
+      'https://i.pinimg.com/736x/8c/8e/6e/8c8e6ee2a6ccaa266e00d59522917db7.jpg',
+      'https://i.pinimg.com/736x/28/42/c5/2842c53824c37394a564d17aebac18a3.jpg'
     ],
     amenities: ['Faraglioni Views', 'Marina Piccola Access', 'Lemon Pergola', 'Sun Terrace'],
     rating: 5.0,
     coordinates: { lat: 40.5485, lng: 14.2385 },
-    agent: { name: 'Chiara Moretti', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Chiara Moretti', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-29T16:00:00Z'
   },
   {
@@ -379,15 +393,16 @@ export const ITALY_PROPERTIES: Property[] = [
     sqft: 1650,
     type: 'penthouse',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/4d/2b/96/4d2b960caadc9f8d428bba6f53b0c17e.jpg',
     images: [
-      'https://images.unsplash.com/photo-1574362848149-11496d93a7c7?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/98/1f/59/981f59a29bc89d0b6c389086639d5d44.jpg',
+      'https://i.pinimg.com/736x/83/91/f4/8391f46ae60d15751af79c8193a3fc5d.jpg',
+      'https://i.pinimg.com/736x/dc/d0/b6/dcd0b613d41629ef218766d2d3e64dbc.jpg'
     ],
     amenities: ['Spanish Steps Vicinity', 'Private Terrace', 'Private Elevator', 'Marble Baths'],
     rating: 4.9,
     coordinates: { lat: 41.9075, lng: 12.4805 },
-    agent: { name: 'Chiara Moretti', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Chiara Moretti', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-03T12:00:00Z'
   },
   {
@@ -403,15 +418,16 @@ export const ITALY_PROPERTIES: Property[] = [
     sqft: 1200,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/e8/c6/13/e8c613416a60b4d040712515b53fbb7a.jpg',
     images: [
-      'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/cc/9d/a1/cc9da1591c9c3311125c6abed4a6404d.jpg',
+      'https://i.pinimg.com/736x/c0/71/a5/c071a51dff120fb06ac6909a58b7c43a.jpg',
+      'https://i.pinimg.com/736x/6f/d4/e7/6fd4e7bc212f1308d4b23cc917ac4fce.jpg'
     ],
     amenities: ['Piazza San Carlo Frontage', 'Frescoed Ceilings', 'Concierge', 'Balcony'],
     rating: 4.7,
     coordinates: { lat: 45.0675, lng: 7.6825 },
-    agent: { name: 'Matteo Rossi', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Matteo Rossi', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-24T10:00:00Z'
   },
   {
@@ -427,15 +443,16 @@ export const ITALY_PROPERTIES: Property[] = [
     sqft: 1050,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1505691938895-1cd58fb3b433?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/9d/7d/b8/9d7db87adc14fe1e10508050059aecf0.jpg',
     images: [
-      'https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/77/30/3e/77303eaddefed1c812002248c581e9a1.jpg',
+      'https://i.pinimg.com/736x/6b/04/3c/6b043cf2714ae69f97818d3afd6bcbe8.jpg',
+      'https://i.pinimg.com/736x/9a/8e/6e/9a8e6ee487f0d7f7a66feb9b47a562d4.jpg'
     ],
     amenities: ['Giudecca Canal Views', 'Sunny Zattere Frontage', 'Terrazzo Floors', 'Near Guggenheim'],
     rating: 4.8,
     coordinates: { lat: 45.4295, lng: 12.3275 },
-    agent: { name: 'Chiara Moretti', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Chiara Moretti', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-06T09:15:00Z'
   },
   {
@@ -451,15 +468,16 @@ export const ITALY_PROPERTIES: Property[] = [
     sqft: 900,
     type: 'apartment',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/97/fb/9a/97fb9abba62e0f5f09e991c2c3832ef7.jpg',
     images: [
-      'https://images.unsplash.com/photo-1605146769289-440113cc3d00?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/92/c7/34/92c734fff3fe0dab1cae72faa5e91af7.jpg',
+      'https://i.pinimg.com/736x/8d/9e/a8/8d9ea8fbe71ad4850470a442bc2cb0a6.jpg',
+      'https://i.pinimg.com/736x/25/c0/ec/25c0ec01fc2105329c6b6e8b611c1266.jpg'
     ],
     amenities: ['River Adige Views', 'Castelvecchio Vicinity', 'Balcony', 'Air Conditioning'],
     rating: 4.7,
     coordinates: { lat: 45.4395, lng: 10.9885 },
-    agent: { name: 'Matteo Rossi', phone: '5241372520', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Matteo Rossi', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-01-30T13:00:00Z'
   },
   {
@@ -475,15 +493,16 @@ export const ITALY_PROPERTIES: Property[] = [
     sqft: 1800,
     type: 'house',
     listingType: 'rent',
-    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://i.pinimg.com/736x/a5/f1/b9/a5f1b9a69c6440b81b7f73533dc69b33.jpg',
     images: [
-      'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80'
+      'https://i.pinimg.com/736x/66/ec/39/66ec39401fbe6d055f9898b0c4f4cfe3.jpg',
+      'https://i.pinimg.com/736x/dd/d0/a3/ddd0a3c902b80207f28e8e980395fff4.jpg',
+      'https://i.pinimg.com/736x/2a/18/e2/2a18e20c2f68b5f0abd3d13a9d771533.jpg'
     ],
     amenities: ['Bay of Naples Views', 'Organic Lemon Grove', 'Pizza Oven', 'Swimming Pool'],
     rating: 4.9,
     coordinates: { lat: 40.6275, lng: 14.3645 },
-    agent: { name: 'Chiara Moretti', phone: '5241372520', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
+    agent: { name: 'Chiara Moretti', phone: '+1(548)3938726', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80' },
     postedAt: '2024-02-08T14:40:00Z'
   }
 ];

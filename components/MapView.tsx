@@ -95,7 +95,7 @@ const MapView: React.FC<MapViewProps> = ({ properties }) => {
       
       popupNode.innerHTML = `
         <div class="block relative group h-36 w-full overflow-hidden bg-slate-100 cursor-pointer popup-trigger">
-          <img src="${property.imageUrl}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="${property.title}" />
+          <img src="${property.imageUrl}" referrerpolicy="no-referrer" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="${property.title}" />
           <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
           <div class="absolute top-2 left-2 bg-white/90 backdrop-blur-sm px-2 py-1 rounded text-[10px] font-bold uppercase tracking-wider text-slate-800 shadow-sm z-10">
             ${property.listingType === 'buy' ? 'For Sale' : 'For Rent'}

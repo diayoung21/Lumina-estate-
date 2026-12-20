@@ -131,12 +131,6 @@ export const ShareModal: React.FC<ShareModalProps> = ({ isOpen, onClose, propert
       shareUrl: `https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(propertyUrl)}`,
     },
     {
-      name: 'Signal',
-      icon: <Smartphone className="w-4 h-4" />,
-      bgClass: 'bg-[#2C6BED] hover:bg-[#1E58D2] text-white',
-      shareUrl: `https://signal.me/#eu/6cP4k7FZy7keYG_FQ4UnhptgOlsK5ATjj_F_r7nA5Ef1Y5QBmpNKV7XaxnjjDMd8`,
-    },
-    {
       name: 'Facebook',
       icon: (
         <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
@@ -209,6 +203,7 @@ export const ShareModal: React.FC<ShareModalProps> = ({ isOpen, onClose, propert
             <img 
               src={property.imageUrl} 
               alt={property.title}
+              referrerPolicy="no-referrer"
               className="w-14 h-14 rounded-xl object-cover shrink-0" 
             />
             <div className="min-w-0 flex-1">

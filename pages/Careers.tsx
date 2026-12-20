@@ -76,8 +76,8 @@ const Careers: React.FC = () => {
           
           <div className="mt-16 text-center p-12 bg-slate-900 rounded-3xl text-white">
              <h3 className="text-2xl font-serif font-bold mb-4">Don't see a fit?</h3>
-             <p className="text-slate-400 mb-8">We are always looking for talented individuals. Send your resume to <span className="text-primary-400 font-bold">careers@lumina.com</span></p>
-             <button className="bg-primary-600 hover:bg-primary-700 text-white px-8 py-3 rounded-xl font-bold transition-all">Join our Talent Pool</button>
+             <p className="text-slate-400 mb-8">We are always looking for talented individuals. Send your resume to <a href="mailto:luminaestateofficial@gmail.com" className="text-primary-400 font-bold hover:underline">luminaestateofficial@gmail.com</a></p>
+             <a href="mailto:luminaestateofficial@gmail.com?subject=Lumina%20Estates%20Talent%20Pool" className="inline-block bg-primary-600 hover:bg-primary-700 text-white px-8 py-3 rounded-xl font-bold transition-all">Join our Talent Pool</a>
           </div>
         </div>
       </section>

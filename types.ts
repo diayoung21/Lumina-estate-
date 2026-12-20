@@ -30,6 +30,7 @@ export interface Property {
   };
   postedAt: string;
   isFeatured?: boolean;
+  isPremium?: boolean;
 }
 
 export interface SearchFilters {
@@ -49,6 +50,16 @@ export interface AIResponse {
 }
 
 export type CryptoNetwork = 'TRC20' | 'ERC20' | 'BEP20' | 'POLYGON' | 'SOLANA' | 'ARBITRUM';
+export type PaymentMethod = 'card' | 'crypto_wallet' | 'lumina_wallet';
+export type TransactionCategory = 'deposit' | 'property_purchase' | 'property_rent' | 'advertising';
+export type TransactionStatus = 'pending' | 'received' | 'declined';
+export type PropertyPaymentPlan = 'full_purchase' | 'earnest_deposit' | 'monthly_rent_plus_deposit';
+
+export interface CardTokenPayload {
+  cardBrand: string;
+  cardLast4: string;
+  cardholderName: string;
+}
 
 export interface AdTier {
   id: string;
@@ -74,13 +85,19 @@ export interface AdCampaign {
   buttonText?: string;
   description: string;
   amountUSDT?: number;
+  amountUSD?: number;
   priceUSDT: number;
   durationDays?: number;
+  paymentMethod?: PaymentMethod;
   cryptoNetwork?: CryptoNetwork;
   network: CryptoNetwork;
   walletAddress: string;
   transactionHash?: string;
   txHash: string;
+  cardBrand?: string;
+  cardLast4?: string;
+  cardholderName?: string;
+  transactionId?: string;
   paymentStatus: 'pending' | 'confirmed' | 'declined';
   status: 'active' | 'paused' | 'expired' | 'pending' | 'declined';
   declineReason?: string;
@@ -93,3 +110,67 @@ export interface AdCampaign {
   expiresAt: string;
   createdAt: string;
 }
+
+export interface PaymentTransaction {
+  id: string;
+  category: TransactionCategory;
+  userId: string;
+  userEmail: string;
+  userName: string;
+  title: string;
+  description: string;
+  amountUSD: number;
+  paymentMethod: PaymentMethod;
+  status: TransactionStatus;
+  propertyId?: string;
+  propertyTitle?: string;
+  propertyLocation?: string;
+  listingType?: ListingType;
+  paymentPlan?: PropertyPaymentPlan;
+  campaignId?: string;
+  network?: CryptoNetwork;
+  walletAddress?: string;
+  txHash?: string;
+  cardBrand?: string;
+  cardLast4?: string;
+  cardholderName?: string;
+  declineReason?: string;
+  reviewedAt?: string;
+  reviewedBy?: string;
+  createdAt: string;
+}
+
+export interface AdminAccountConfig {
+  accountHolderName: string;
+  bankName: string;
+  routingOrSwift: string;
+  accountMask: string;
+  cryptoWallet: string;
+  cryptoNetwork: CryptoNetwork;
+  updatedAt: string;
+}
+
+export interface AdminWithdrawal {
+  id: string;
+  amountUSD: number;
+  destinationType: 'bank_account' | 'crypto_wallet';
+  destinationLabel: string;
+  destinationDetails: string;
+  referenceCode: string;
+  adminEmail: string;
+  adminName: string;
+  status: 'completed';
+  createdAt: string;
+}
+
+export interface TreasurySummary {
+  availableTreasuryUSD: number;
+  totalExternalReceivedUSD: number;
+  totalPendingUSD: number;
+  totalWithdrawnUSD: number;
+  totalPropertyVolumeUSD: number;
+  totalDepositVolumeUSD: number;
+  totalAdRevenueUSD: number;
+  pendingCount: number;
+}
+

@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { Building2, Search, Menu, X, Heart, Clock, User, LogOut, Shield, Megaphone, Globe, ChevronDown, Check } from 'lucide-react';
+import { Building2, Search, Menu, X, Heart, Clock, User, LogOut, Shield, Megaphone, Globe, ChevronDown, Check, Wallet } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 import { useProperties } from '../context/PropertyContext';
 import { Property } from '../types';
@@ -18,7 +18,7 @@ const Navbar: React.FC = () => {
   const dropdownRef = useRef<HTMLDivElement>(null);
   const langDropdownRef = useRef<HTMLDivElement>(null);
   
-  const { user, isAuthenticated, openModal, logout } = useAuth();
+  const { user, isAuthenticated, canAccessPayments, openModal, logout } = useAuth();
 
   const isActive = (path: string) => location.pathname === path;
 
@@ -81,20 +81,25 @@ const Navbar: React.FC = () => {
               <Building2 className="h-8 w-8 text-primary-600" />
               <span className="font-serif text-2xl font-bold text-slate-900 tracking-tight">Lumina</span>
             </Link>
-            <div className="hidden sm:ml-8 sm:flex sm:space-x-8">
-              <Link to="/" className={`inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium ${isActive('/') ? 'border-primary-500 text-slate-900' : 'border-transparent text-slate-500 hover:border-slate-300 hover:text-slate-700'}`}>
+            <div className="hidden sm:ml-8 sm:flex sm:space-x-6 lg:space-x-8">
+              <Link to="/" className={`inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium whitespace-nowrap shrink-0 ${isActive('/') ? 'border-primary-500 text-slate-900' : 'border-transparent text-slate-500 hover:border-slate-300 hover:text-slate-700'}`}>
                 {t('nav.home')}
               </Link>
-              <Link to="/explore" className={`inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium ${isActive('/explore') ? 'border-primary-500 text-slate-900' : 'border-transparent text-slate-500 hover:border-slate-300 hover:text-slate-700'}`}>
+              <Link to="/explore" className={`inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium whitespace-nowrap shrink-0 ${isActive('/explore') ? 'border-primary-500 text-slate-900' : 'border-transparent text-slate-500 hover:border-slate-300 hover:text-slate-700'}`}>
                 {t('nav.explore')}
               </Link>
-              <Link to="/advertise" className={`inline-flex items-center gap-1.5 px-1 pt-1 border-b-2 text-sm font-medium ${isActive('/advertise') ? 'border-emerald-500 text-slate-900' : 'border-transparent text-slate-500 hover:border-emerald-300 hover:text-slate-700'}`}>
+              {canAccessPayments && (
+                <Link to="/payments" className={`inline-flex items-center gap-1.5 px-1 pt-1 border-b-2 text-sm font-medium whitespace-nowrap shrink-0 ${isActive('/payments') ? 'border-primary-500 text-slate-900' : 'border-transparent text-slate-500 hover:border-slate-300 hover:text-slate-700'}`}>
+                  <Wallet className="w-3.5 h-3.5 text-primary-600" />
+                  <span>{t('nav.payments')}</span>
+                </Link>
+              )}
+              <Link to="/advertise" className={`inline-flex items-center gap-1.5 px-1 pt-1 border-b-2 text-sm font-medium whitespace-nowrap shrink-0 ${isActive('/advertise') ? 'border-emerald-500 text-slate-900' : 'border-transparent text-slate-500 hover:border-emerald-300 hover:text-slate-700'}`}>
                 <Megaphone className="w-3.5 h-3.5 text-emerald-600" />
                 <span>{t('nav.advertise')}</span>
-                <span className="px-1.5 py-0.2 bg-emerald-100 text-emerald-800 text-[10px] font-bold rounded-full">USDT</span>
               </Link>
               {user?.role === 'admin' && (
-                <Link to="/admin" className={`inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium ${isActive('/admin') ? 'border-primary-500 text-slate-900' : 'border-transparent text-slate-500 hover:border-slate-300 hover:text-slate-700'}`}>
+                <Link to="/admin" className={`inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium whitespace-nowrap shrink-0 ${isActive('/admin') ? 'border-primary-500 text-slate-900' : 'border-transparent text-slate-500 hover:border-slate-300 hover:text-slate-700'}`}>
                   {t('nav.admin')}
                 </Link>
               )}
@@ -173,7 +178,7 @@ const Navbar: React.FC = () => {
                     ) : (
                       recentItems.map(item => (
                         <Link to={`/property/${item.id}`} key={item.id} onClick={() => setShowRecent(false)} className="flex gap-3 group hover:bg-slate-50 p-2 rounded-lg transition-colors">
-                          <img src={item.imageUrl} alt="" className="w-16 h-12 object-cover rounded-md" />
+                          <img src={item.imageUrl} alt="" referrerPolicy="no-referrer" className="w-16 h-12 object-cover rounded-md" />
                           <div className="flex-1 min-w-0">
                             <h4 className="text-sm font-medium text-slate-900 truncate group-hover:text-primary-600">{item.title}</h4>
                             <p className="text-xs text-slate-500 mt-0.5">{item.location}</p>
@@ -286,6 +291,11 @@ const Navbar: React.FC = () => {
             <Link to="/explore" onClick={() => setIsOpen(false)} className={`block pl-3 pr-4 py-2 border-l-4 text-base font-medium ${isActive('/explore') ? 'bg-primary-50 border-primary-500 text-primary-700' : 'border-transparent text-slate-500 hover:bg-slate-50 hover:border-slate-300 hover:text-slate-700'}`}>
               {t('nav.explore')}
             </Link>
+            {canAccessPayments && (
+              <Link to="/payments" onClick={() => setIsOpen(false)} className={`block pl-3 pr-4 py-2 border-l-4 text-base font-medium ${isActive('/payments') ? 'bg-primary-50 border-primary-500 text-primary-700' : 'border-transparent text-slate-500 hover:bg-slate-50 hover:border-slate-300 hover:text-slate-700'}`}>
+                {t('nav.payments')}
+              </Link>
+            )}
             <Link to="/advertise" onClick={() => setIsOpen(false)} className={`block pl-3 pr-4 py-2 border-l-4 text-base font-medium ${isActive('/advertise') ? 'bg-emerald-50 border-emerald-500 text-emerald-700' : 'border-transparent text-slate-500 hover:bg-slate-50 hover:border-slate-300 hover:text-slate-700'}`}>
               {t('nav.advertisingRoom')}
             </Link>
@@ -304,7 +314,7 @@ const Navbar: React.FC = () => {
               <div className="space-y-3 px-4">
                 {recentItems.map(item => (
                   <Link key={item.id} to={`/property/${item.id}`} onClick={() => setIsOpen(false)} className="flex items-center gap-3 py-2">
-                    <img src={item.imageUrl} alt="" className="w-12 h-12 object-cover rounded-lg" />
+                    <img src={item.imageUrl} alt="" referrerPolicy="no-referrer" className="w-12 h-12 object-cover rounded-lg" />
                     <div className="flex-1 min-w-0">
                       <p className="text-sm font-medium text-slate-900 truncate">{item.title}</p>
                       <p className="text-xs text-primary-600 font-semibold">{formatPrice(item.price)}</p>
