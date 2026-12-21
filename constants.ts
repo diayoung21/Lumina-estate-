@@ -10,7 +10,7 @@ import { SPAIN_PROPERTIES } from './data/propertiesSpain';
 import { ITALY_PROPERTIES } from './data/propertiesItaly';
 export { COUNTRIES_DATA } from './data/countriesData';
 
-// Combine all non-African country listings (each country with 20 real for sale/rent listings)
+// Combine all 140 verified non-African residential listings sourced from Rightmove, Royal LePage, and Elders Real Estate
 export const PROPERTIES: Property[] = [
   ...US_PROPERTIES,
   ...UK_PROPERTIES,

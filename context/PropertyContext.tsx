@@ -3,7 +3,7 @@ import { Property, AdCampaign } from '../types';
 import { PROPERTIES as INITIAL_PROPERTIES } from '../constants';
 import { useAuth } from './AuthContext';
 
-const DB_VERSION = 'v8_all_unique_pinterest_images';
+const DB_VERSION = 'v9_verified_international_listings';
 
 interface PropertyContextType {
   properties: Property[];

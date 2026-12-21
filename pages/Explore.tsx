@@ -5,9 +5,10 @@ import MapView from '../components/MapView';
 import { AdBanner } from '../components/AdBanner';
 import { SearchFilters, PropertyType } from '../types';
 import { COUNTRIES_DATA } from '../constants';
+import { PINTEREST_INSPIRATION } from '../data/pinterestInspiration';
 import { 
   SlidersHorizontal, Map as MapIcon, Grid, ArrowUpDown, 
-  X, Check, Search, Globe, Sparkles, Building2
+  X, Check, Search, Globe, Info
 } from 'lucide-react';
 
 interface ExploreProps {
@@ -52,11 +53,12 @@ const Explore: React.FC<ExploreProps> = ({ initialFilters }) => {
   const filteredProperties = properties.filter(property => {
     // Country Filter (Non-African selection)
     if (selectedCountry !== 'all') {
+      const propCountry = (property.country || '').toLowerCase();
       const propLoc = (property.location || '').toLowerCase();
       const propAddr = (property.address || '').toLowerCase();
       const targetCountry = selectedCountry.toLowerCase();
       
-      const matchesCountry = propLoc.includes(targetCountry) || propAddr.includes(targetCountry);
+      const matchesCountry = propCountry === targetCountry || propLoc.includes(targetCountry) || propAddr.includes(targetCountry);
       if (!matchesCountry) return false;
     }
 
@@ -87,7 +89,7 @@ const Explore: React.FC<ExploreProps> = ({ initialFilters }) => {
     switch (filters.sortBy) {
       case 'price_asc': return a.price - b.price;
       case 'price_desc': return b.price - a.price;
-      case 'rating': return b.rating - a.rating;
+      case 'rating': return (b.rating ?? 0) - (a.rating ?? 0);
       case 'newest':
       default: return new Date(b.postedAt).getTime() - new Date(a.postedAt).getTime();
     }
@@ -188,7 +190,7 @@ const Explore: React.FC<ExploreProps> = ({ initialFilters }) => {
             </button>
 
             {COUNTRIES_DATA.map(country => {
-              const count = properties.filter(p => p.location.includes(country.name) || p.address.includes(country.name)).length;
+              const count = properties.filter(p => p.country === country.name || p.location.includes(country.name) || p.address.includes(country.name)).length;
               const isSelected = selectedCountry === country.name;
               return (
                 <button
@@ -203,7 +205,7 @@ const Explore: React.FC<ExploreProps> = ({ initialFilters }) => {
                   <span className="text-base">{country.flag}</span>
                   <span>{country.name}</span>
                   <span className={`px-1.5 py-0.5 rounded-full text-[10px] ${isSelected ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-500'}`}>
-                    {count || 20}
+                    {count}
                   </span>
                 </button>
               );
@@ -304,6 +306,53 @@ const Explore: React.FC<ExploreProps> = ({ initialFilters }) => {
         ) : (
           <MapView properties={filteredProperties} />
         )}
+
+        {/* Clearly Separated Design Inspiration Section (NOT Available Listings) */}
+        <section className="mt-16 pt-12 border-t border-slate-200">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+            <div>
+              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-[11px] font-bold uppercase tracking-wider mb-3">
+                <Info className="h-3.5 w-3.5" /> Inspiration Only · Not Available Listings
+              </div>
+              <h2 className="text-2xl md:text-3xl font-serif font-bold text-slate-900">
+                Design &amp; Interior Inspiration
+              </h2>
+              <p className="text-sm text-slate-500 mt-1 max-w-2xl">
+                Curated residential reference photographs for visual inspiration only. These images are not active homes for sale or rent — verified available listings appear in the catalog above.
+              </p>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+            {PINTEREST_INSPIRATION.map((item) => (
+              <div
+                key={item.id}
+                className="group bg-white rounded-xl overflow-hidden border border-slate-200/80 shadow-sm flex flex-col"
+              >
+                <div className="relative aspect-[4/3] bg-slate-100 overflow-hidden">
+                  <img
+                    src={item.imageUrl}
+                    alt={item.title}
+                    loading="lazy"
+                    referrerPolicy="no-referrer"
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <span className="absolute top-2 left-2 px-2 py-0.5 bg-slate-900/75 backdrop-blur-sm text-white text-[10px] font-bold rounded">
+                    {item.category}
+                  </span>
+                </div>
+                <div className="p-3 flex-1 flex flex-col justify-between">
+                  <p className="text-xs font-bold text-slate-800 line-clamp-1">
+                    {item.title}
+                  </p>
+                  <p className="text-[10px] text-slate-400 mt-1">
+                    Inspiration only
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
       </div>
     </div>
   );

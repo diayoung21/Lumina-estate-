@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { useProperties } from '../context/PropertyContext';
-import { MapPin, Bed, Bath, Expand, Check, ChevronLeft, Star, X, ZoomIn, ZoomOut, ChevronRight, Maximize2, Trash2, Edit3, ShieldAlert, MessageCircle, Share2, Wallet, Lock, Loader2, ExternalLink } from 'lucide-react';
+import { MapPin, Bed, Bath, Expand, Check, ChevronLeft, Star, X, ZoomIn, ZoomOut, ChevronRight, Maximize2, Trash2, Edit3, ShieldAlert, MessageCircle, Share2, Wallet, Lock, Loader2, ExternalLink, ShieldCheck, Building2 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { AdBanner } from '../components/AdBanner';
 import { ShareModal } from '../components/ShareModal';
@@ -233,14 +233,32 @@ const PropertyDetails: React.FC = () => {
           <div className="max-w-7xl mx-auto">
              <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
                 <div className="text-white">
-                  <div className="flex items-center gap-2 mb-2">
+                  <div className="flex flex-wrap items-center gap-2 mb-2">
                      <span className="px-3 py-1 bg-primary-600 rounded-full text-xs font-bold uppercase tracking-wider">{property.listingType === 'buy' ? 'For Sale' : 'For Rent'}</span>
-                     <span className="px-3 py-1 bg-white/20 backdrop-blur-sm rounded-full text-xs font-bold uppercase tracking-wider flex items-center gap-1"><Star className="h-3 w-3 fill-yellow-400 text-yellow-400" /> {property.rating}</span>
+                     {property.listingStatus === 'verified' ? (
+                       <span className="px-3 py-1 bg-emerald-600/90 backdrop-blur-sm rounded-full text-xs font-bold tracking-wide flex items-center gap-1.5">
+                         <ShieldCheck className="h-3.5 w-3.5" /> Verified Listing
+                       </span>
+                     ) : typeof property.rating === 'number' ? (
+                       <span className="px-3 py-1 bg-white/20 backdrop-blur-sm rounded-full text-xs font-bold uppercase tracking-wider flex items-center gap-1"><Star className="h-3 w-3 fill-yellow-400 text-yellow-400" /> {property.rating}</span>
+                     ) : null}
                   </div>
                   <h1 className="text-3xl md:text-5xl font-serif font-bold mb-2 pointer-events-auto">{property.title}</h1>
-                  <div className="flex items-center text-slate-300 text-lg"><MapPin className="h-5 w-5 mr-2" /> {property.address}, {property.location}</div>
+                  <div className="flex items-center text-slate-300 text-lg"><MapPin className="h-5 w-5 mr-2 flex-shrink-0" /> {property.address}, {property.location}{property.country && !property.location.includes(property.country) && !property.address.includes(property.country) ? `, ${property.country}` : ''}</div>
                 </div>
-                <div className="text-white md:text-right pointer-events-auto"><p className="text-3xl md:text-5xl font-bold">{formatPrice(property.price)}<span className="text-lg md:text-2xl font-normal opacity-80">{property.listingType === 'rent' && '/mo'}</span></p></div>
+                <div className="text-white md:text-right pointer-events-auto">
+                  <p className="text-3xl md:text-5xl font-bold">
+                    {property.displayPrice || formatPrice(property.price)}
+                    {property.listingType === 'rent' && !(property.displayPrice || '').toLowerCase().includes('pcm') && !(property.displayPrice || '').toLowerCase().includes('/mo') && (
+                      <span className="text-lg md:text-2xl font-normal opacity-80">/mo</span>
+                    )}
+                  </p>
+                  {property.currency && property.currency !== 'USD' && (
+                    <p className="text-sm text-slate-300 mt-1 font-medium">
+                      ≈ {formatPrice(property.price)} USD{property.listingType === 'rent' ? '/mo' : ''} (approx.)
+                    </p>
+                  )}
+                </div>
              </div>
           </div>
         </div>
@@ -251,12 +269,26 @@ const PropertyDetails: React.FC = () => {
             <div className="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 flex justify-between">
                <div className="text-center flex-1 border-r border-slate-100 last:border-0"><div className="flex items-center justify-center gap-2 text-slate-400 mb-1"><Bed className="h-5 w-5" /> Beds</div><span className="text-2xl font-bold text-slate-900">{property.bedrooms}</span></div>
                <div className="text-center flex-1 border-r border-slate-100 last:border-0"><div className="flex items-center justify-center gap-2 text-slate-400 mb-1"><Bath className="h-5 w-5" /> Baths</div><span className="text-2xl font-bold text-slate-900">{property.bathrooms}</span></div>
-               <div className="text-center flex-1 border-r border-slate-100 last:border-0"><div className="flex items-center justify-center gap-2 text-slate-400 mb-1"><Expand className="h-5 w-5" /> Sqft</div><span className="text-2xl font-bold text-slate-900">{property.sqft}</span></div>
+               {property.sqft > 0 || property.displaySize ? (
+                 <div className="text-center flex-1 border-r border-slate-100 last:border-0"><div className="flex items-center justify-center gap-2 text-slate-400 mb-1"><Expand className="h-5 w-5" /> Size</div><span className="text-2xl font-bold text-slate-900">{property.displaySize || `${property.sqft.toLocaleString()} sqft`}</span></div>
+               ) : (
+                 <div className="text-center flex-1 border-r border-slate-100 last:border-0"><div className="flex items-center justify-center gap-2 text-slate-400 mb-1"><ShieldCheck className="h-5 w-5 text-emerald-500" /> Status</div><span className="text-lg font-bold text-slate-900">Verified</span></div>
+               )}
             </div>
-            <div className="bg-white rounded-2xl p-8 shadow-sm border border-slate-100"><h2 className="text-xl font-bold text-slate-900 mb-4 font-serif">About this home</h2><p className="text-slate-600 leading-relaxed text-lg">{property.description}</p></div>
+            <div className="bg-white rounded-2xl p-8 shadow-sm border border-slate-100">
+              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-4">
+                <h2 className="text-xl font-bold text-slate-900 font-serif">About this home</h2>
+                {property.verifiedAt && (
+                  <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200/70">
+                    <ShieldCheck className="h-3.5 w-3.5" /> Checked {property.verifiedAt}
+                  </span>
+                )}
+              </div>
+              <p className="text-slate-600 leading-relaxed text-lg">{property.description}</p>
+            </div>
             <div className="bg-white rounded-2xl p-8 shadow-sm border border-slate-100"><h2 className="text-xl font-bold text-slate-900 mb-6 font-serif">Amenities</h2><div className="grid grid-cols-2 md:grid-cols-3 gap-4">{property.amenities.map((amenity, idx) => (<div key={idx} className="flex items-center gap-3 text-slate-600"><div className="h-8 w-8 rounded-full bg-primary-50 flex items-center justify-center text-primary-600"><Check className="h-4 w-4" /></div><span>{amenity}</span></div>))}</div></div>
              <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
-                {property.images?.map((img, idx) => (<div key={idx} className="relative rounded-xl overflow-hidden h-48 group cursor-pointer" onClick={() => openLightbox(idx + 1)}><img src={img} alt="" referrerPolicy="no-referrer" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" /><div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center"><Maximize2 className="text-white h-6 w-6" /></div></div>))}
+                {property.images?.map((img, idx) => (<div key={idx} className="relative rounded-xl overflow-hidden h-48 group cursor-pointer" onClick={() => openLightbox(idx + 1)}><img src={img} alt={`${property.title} photo ${idx + 2}`} referrerPolicy="no-referrer" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" /><div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center"><Maximize2 className="text-white h-6 w-6" /></div></div>))}
              </div>
           </div>
           <div className="lg:col-span-1 space-y-6">
@@ -264,9 +296,15 @@ const PropertyDetails: React.FC = () => {
               <div>
                 <h3 className="text-lg font-bold text-slate-900 mb-4 font-serif">Listing Agent</h3>
                 <div className="flex items-center gap-4 mb-5">
-                  <img src={property.agent.image} alt="" referrerPolicy="no-referrer" className="w-16 h-16 rounded-full object-cover border-2 border-slate-100 shadow-sm" />
-                  <div>
-                    <h4 className="font-bold text-slate-900">{property.agent.name}</h4>
+                  {property.agent.image ? (
+                    <img src={property.agent.image} alt={property.agent.name} referrerPolicy="no-referrer" className="w-16 h-16 rounded-full object-cover border-2 border-slate-100 shadow-sm flex-shrink-0" />
+                  ) : (
+                    <div className="w-16 h-16 rounded-full bg-slate-100 border-2 border-slate-200 flex items-center justify-center text-slate-500 flex-shrink-0">
+                      <Building2 className="h-7 w-7" />
+                    </div>
+                  )}
+                  <div className="min-w-0">
+                    <h4 className="font-bold text-slate-900 truncate">{property.agent.name}</h4>
                     <p className="text-xs text-slate-500">Certified Luxury Specialist</p>
                     <div className="inline-flex items-center gap-1.5 mt-1.5 text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200/60">
                       <Lock className="h-3 w-3 text-emerald-600" />

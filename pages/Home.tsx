@@ -94,7 +94,7 @@ const Home: React.FC = () => {
                 Explore Premier Destinations
               </h2>
               <p className="text-slate-500 text-sm mt-1">
-                At least 20 active live rentals and purchases in each global region
+                Verified active residential listings across global destinations
               </p>
             </div>
             <Link 
@@ -107,7 +107,7 @@ const Home: React.FC = () => {
 
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4 gap-4">
             {COUNTRIES_DATA.map(country => {
-              const count = properties.filter(p => p.location.includes(country.name) || p.address.includes(country.name)).length;
+              const count = properties.filter(p => p.country === country.name || p.location.includes(country.name) || p.address.includes(country.name)).length;
               return (
                 <div
                   key={country.name}
@@ -117,7 +117,7 @@ const Home: React.FC = () => {
                   <div className="flex items-center justify-between mb-3">
                     <span className="text-3xl">{country.flag}</span>
                     <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-primary-50 text-primary-700">
-                      {count || 20} Listings
+                      {count} Listings
                     </span>
                   </div>
                   <h3 className="font-serif font-bold text-slate-900 text-base group-hover:text-primary-600 transition-colors">

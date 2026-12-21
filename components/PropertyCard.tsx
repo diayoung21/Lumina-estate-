@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Property } from '../types';
-import { MapPin, Bed, Bath, Expand, Heart, Star, Share2 } from 'lucide-react';
+import { MapPin, Bed, Bath, Expand, Heart, Star, Share2, ShieldCheck } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { ShareModal } from './ShareModal';
@@ -119,10 +119,17 @@ const PropertyCard: React.FC<PropertyCardProps> = ({ property }) => {
           </div>
 
           <div className="absolute bottom-4 left-4 z-20">
-            <div className="bg-slate-900/80 backdrop-blur-sm px-2 py-1 rounded-lg text-white flex items-center gap-1 text-xs">
-              <Star className="h-3 w-3 fill-yellow-400 text-yellow-400" />
-              <span className="font-bold">{property.rating}</span>
-            </div>
+            {property.listingStatus === 'verified' ? (
+              <div className="bg-slate-900/85 backdrop-blur-sm px-2.5 py-1 rounded-lg text-white flex items-center gap-1.5 text-[11px]">
+                <ShieldCheck className="h-3.5 w-3.5 text-emerald-400 flex-shrink-0" />
+                <span className="font-semibold">Verified</span>
+              </div>
+            ) : typeof property.rating === 'number' ? (
+              <div className="bg-slate-900/80 backdrop-blur-sm px-2 py-1 rounded-lg text-white flex items-center gap-1 text-xs">
+                <Star className="h-3 w-3 fill-yellow-400 text-yellow-400" />
+                <span className="font-bold">{property.rating}</span>
+              </div>
+            ) : null}
           </div>
         </div>
 
@@ -148,17 +155,31 @@ const PropertyCard: React.FC<PropertyCardProps> = ({ property }) => {
                 <Bath className="h-4 w-4 mr-1.5 text-slate-400" />
                 <span className="text-sm font-medium">{property.bathrooms}</span>
               </div>
-              <div className="flex items-center text-slate-600">
-                <Expand className="h-4 w-4 mr-1.5 text-slate-400" />
-                <span className="text-sm font-medium">{property.sqft}</span>
-              </div>
+              {property.sqft > 0 ? (
+                <div className="flex items-center text-slate-600">
+                  <Expand className="h-4 w-4 mr-1.5 text-slate-400" />
+                  <span className="text-sm font-medium">{property.displaySize || property.sqft.toLocaleString()}</span>
+                </div>
+              ) : property.displaySize ? (
+                <div className="flex items-center text-slate-600">
+                  <Expand className="h-4 w-4 mr-1.5 text-slate-400" />
+                  <span className="text-sm font-medium">{property.displaySize}</span>
+                </div>
+              ) : null}
             </div>
             
             <div className="text-right">
-              <p className="text-lg font-bold text-primary-600">
-                {formatPrice(property.price)}
-                {property.listingType === 'rent' && <span className="text-xs font-normal text-slate-400 ml-0.5">/mo</span>}
+              <p className="text-base sm:text-lg font-bold text-primary-600 leading-tight">
+                {property.displayPrice || formatPrice(property.price)}
+                {property.listingType === 'rent' && !(property.displayPrice || '').toLowerCase().includes('pcm') && !(property.displayPrice || '').toLowerCase().includes('/mo') && (
+                  <span className="text-xs font-normal text-slate-400 ml-0.5">/mo</span>
+                )}
               </p>
+              {property.currency && property.currency !== 'USD' && (
+                <p className="text-[11px] text-slate-400 font-medium">
+                  ≈ {formatPrice(property.price)} USD{property.listingType === 'rent' ? '/mo' : ''}
+                </p>
+              )}
             </div>
           </div>
         </div>

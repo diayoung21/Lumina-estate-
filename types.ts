@@ -7,18 +7,22 @@ export interface Property {
   title: string;
   description: string;
   price: number;
+  originalPrice?: number;
+  currency?: string;
+  displayPrice?: string;
   country: string;
   location: string;
   address: string;
   bedrooms: number;
   bathrooms: number;
   sqft: number;
+  displaySize?: string;
   type: PropertyType;
   listingType: ListingType;
   imageUrl: string;
   images: string[];
   amenities: string[];
-  rating: number;
+  rating?: number;
   coordinates: {
     lat: number;
     lng: number;
@@ -31,6 +35,20 @@ export interface Property {
   postedAt: string;
   isFeatured?: boolean;
   isPremium?: boolean;
+  sourcePlatform?: string;
+  originalUrl?: string;
+  listingStatus?: 'verified' | 'inspiration' | 'pending';
+  verifiedAt?: string;
+}
+
+export interface InspirationItem {
+  id: string;
+  title: string;
+  category: 'Exterior' | 'Kitchen' | 'Living Room' | 'Bedroom' | 'Interior' | 'Walkthrough';
+  imageUrl: string;
+  sourceUrl: string;
+  sourceLabel: string;
+  note: string;
 }
 
 export interface SearchFilters {
